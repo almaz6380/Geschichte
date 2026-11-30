@@ -22,6 +22,7 @@ import urllib.error
 import urllib.request
 
 BASE = 'https://api.appstoreconnect.apple.com'
+WEB = 'https://almaz6380.github.io/Geschichte/'
 BUNDLE = os.environ.get('ASC_BUNDLE_ID') or 'de.almaz.weltgeschichte'
 EDITABLE = {'PREPARE_FOR_SUBMISSION', 'DEVELOPER_REJECTED', 'REJECTED', 'METADATA_REJECTED',
             'INVALID_BINARY', 'WAITING_FOR_EXPORT_COMPLIANCE'}
@@ -223,6 +224,10 @@ def main():
         if t:
             attrs['description'] = t['description']
             attrs['promotionalText'] = t['promo']
+        # Website im Store-Eintrag: Google sucht dort app-ads.txt (AdMob). Die alte
+        # geschichte-gilt.vercel.app ist seit der Vercel-Sperre tot; almaz6380.github.io trägt die Datei.
+        attrs['marketingUrl'] = WEB
+        attrs['supportUrl'] = WEB + 'impressum.html'
         for k, v in attrs.items():
             print(f'  {k} {code}: {v[:60]!r}…{tag}')
         if write and attrs:
