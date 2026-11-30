@@ -69,7 +69,8 @@ Bei neuer Version: Versionshinweise in `docs/store-texte.md` und `store/whatsnew
   `geschichte-gilt.vercel.app`, deshalb fand Google die `app-ads.txt` nicht (AdMob „Einrichtung abschließen“ scheiterte).
   `scripts/asc-submit.py` setzt jetzt bei jeder Einreichung `marketingUrl` = `https://almaz6380.github.io/Geschichte/`
   (dort liegt `almaz6380.github.io/app-ads.txt`) und `supportUrl` = Impressum. Bei Apple hängen beide an der Version,
-  ändern geht also nur mit einem Update. Android bleibt 1.5.2; die Play-Website wird in der Console gesetzt.
+  ändern geht also nur mit einem Update. Android bleibt 1.5.2 (Play-Website stand schon auf `https://almaz6380.github.io`).
+  iOS Build 31 (`ios.yml` Lauf 46407247408) **als 1.5.3 eingereicht**, reviewSubmission `85bce108-7ae0-45b2-bec7-c13def678780`.
 - **1.5.2 (25.11.2026):** bringt „Mehr von WellApps“ (seit b5e1e69 nur im Web) in die Store-Apps.
   Versionshinweise `store/whatsnew-1.5.2.json` (15 Sprachen). Android **versionCode 20 in Produktion an alle**
   (`android.yml` Lauf 45676919372). ⚠ Der Lauf endet rot: Nach dem Commit des Releases bricht der
