@@ -65,6 +65,15 @@ Bei neuer Version: Versionshinweise in `docs/store-texte.md` und `store/whatsnew
 
 ## Release-Stand
 
+- **1.5.3 neu eingereicht (01.12.2026, nur iOS):** Apple hat Build 31 am 01.12. abgelehnt. (1) 5.1.1(iv): Der DSGVO-Dialog
+  (UMP) bat nach abgelehnter Tracking-Abfrage noch einmal um Einwilligung. Jetzt wartet `js/ads.js` auf iOS zuerst auf die
+  ATT-Antwort und zeigt den UMP-Dialog nur nach „Erlauben“ (`consentFormAllowed`, Test in `test/ads.test.mjs`).
+  (2) 2.1: China (Festland) verlangt eine Verlagslizenz → `asc-submit.py` nimmt `CHN` vor jeder Einreichung aus dem
+  Vertrieb (`NICHT_ANGEBOTEN`), `asc-store.py --alle-laender` schaltet es nicht wieder ein. Hinweise für die Prüfung
+  stehen in `store/review-notes.txt` (Eingabe `review_notes_file` in `ios-submit.yml`).
+  iOS Build 32 (`ios.yml` Lauf 46648203202) **als 1.5.3 eingereicht**, dieselbe reviewSubmission
+  `85bce108-7ae0-45b2-bec7-c13def678780` wiederverwendet. Android unverändert 1.5.2 (Änderung betrifft nur iOS).
+  Apples Mail ITMS-90725 zu Build 32 ist nur ein Hinweis: ab April 2027 muss mit Xcode 27 / iOS-27-SDK gebaut werden.
 - **1.5.3 (30.11.2026, nur iOS):** reines Store-Release. Die Website im App-Store-Eintrag stand noch auf der toten
   `geschichte-gilt.vercel.app`, deshalb fand Google die `app-ads.txt` nicht (AdMob „Einrichtung abschließen“ scheiterte).
   `scripts/asc-submit.py` setzt jetzt bei jeder Einreichung `marketingUrl` = `https://almaz6380.github.io/Geschichte/`
