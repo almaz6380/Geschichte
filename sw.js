@@ -1,5 +1,5 @@
 /* Service Worker: Precache aller App-Dateien, cache-first mit Netz-Fallback. */
-const VERSION = 'wg-v17';
+const VERSION = 'wg-v18';
 const PRECACHE = [
   './',
   './index.html',

@@ -9,8 +9,10 @@ Seit 1.2.0 finanziert sich die App über Google-Werbung. Code: `js/ads.js` (alle
 | Apps | Belohntes Video | Freiwillig, 50:50-Joker im normalen Quiz (einmal pro Runde). Nicht im Duell und in der Tageschallenge, sonst wären Ergebnisse nicht vergleichbar |
 | Web | AdSense-Anzeige unter dem Inhalt | Wie das Banner nicht in Spielen; neuer Block beim Seitenwechsel höchstens jede Minute |
 
-Einwilligung: Google UMP (DSGVO-Dialog) beim Start, auf iOS zusätzlich die Tracking-Abfrage (ATT) nativ im
-`AppDelegate.swift`. Ändern unter „Mehr“ → „Datenschutz bei Werbung“.
+Einwilligung: Google UMP (DSGVO-Dialog) beim Start. Auf iOS kommt **zuerst** die Tracking-Abfrage (ATT) nativ aus
+`AppDelegate.swift`, der DSGVO-Dialog erscheint danach **nur nach „Erlauben“** (`consentFormAllowed` in `js/ads.js`).
+Wer das Tracking ablehnt, wird nicht noch einmal gefragt und bekommt nicht personalisierte Anzeigen — Apple lehnt
+sonst nach 5.1.1(iv) ab (1.5.3 Build 31, 01.12.2026). Ändern unter „Mehr“ → „Datenschutz bei Werbung“.
 
 **Schalter:** `USE_TEST_ADS` in `js/ads.js`. Solange `true`, laufen Googles Testanzeigen, und in
 `AndroidManifest.xml`/`Info.plist` dürfen Googles Test-App-IDs stehen. `test/ads.test.mjs` verhindert, dass
