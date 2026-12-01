@@ -1,0 +1,9 @@
+Changes in this build in response to the rejection of 1.5.3 (31), submission 85bce108-7ae0-45b2-bec7-c13def678780:
+
+Guideline 5.1.1(iv) – App Tracking Transparency and GDPR prompt
+The order and logic of the two prompts were changed. The App Tracking Transparency request is now always shown first (about one second after launch). The GDPR consent message (Google UMP, shown only in the EEA, UK and Switzerland) appears only if the user tapped "Allow" on the ATT request. If the user selects "Ask App Not to Track", or tracking is disabled in the iOS settings, the GDPR prompt is NOT shown, the user is not asked again, and no tracking takes place: ads are then not personalised and the app has no access to the IDFA. The user can open the privacy choices at any time on their own initiative under More > "Ad privacy".
+
+Guideline 2.1 – China mainland
+The app has been removed from sale in China mainland (Pricing and Availability). It is no longer intended for distribution there, so no Internet Publishing License applies.
+
+No login is required. The app behaves the same in all regions except that the GDPR consent message is only shown in the EEA, UK and Switzerland.

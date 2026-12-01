@@ -24,6 +24,7 @@ import urllib.request
 BASE = 'https://api.appstoreconnect.apple.com'
 WEB = 'https://almaz6380.github.io/Geschichte/'
 BUNDLE = os.environ.get('ASC_BUNDLE_ID') or 'de.almaz.weltgeschichte'
+NICHT_ANGEBOTEN = {'CHN'}
 EDITABLE = {'PREPARE_FOR_SUBMISSION', 'DEVELOPER_REJECTED', 'REJECTED', 'METADATA_REJECTED',
             'INVALID_BINARY', 'WAITING_FOR_EXPORT_COMPLIANCE'}
 
@@ -122,6 +123,48 @@ def zurueckziehen(tok, app_id, write):
             print('  -> CANCELING')
 
 
+def laender_aus(tok, app_id, write):
+    # Länder, in denen die App NICHT angeboten wird. China (Festland) verlangt für Apps mit
+    # „Buch- oder Zeitschrifteninhalten“ eine Internet-Verlagslizenz (网络出版服务许可证), die es
+    # nur für chinesische Firmen gibt — Apple hat 1.5.3 (Build 31) deshalb nach 2.1 angehalten.
+    tag = '' if write else '  [Probelauf, nichts geschrieben]'
+    av = call(tok, 'GET', f'/v1/apps/{app_id}/appAvailabilityV2')['data']
+    path = f"/v2/appAvailabilities/{av['id']}/territoryAvailabilities?limit=200&include=territory"
+    for t in call(tok, 'GET', path)['data']:
+        land = ((t.get('relationships', {}).get('territory', {}) or {}).get('data') or {}).get('id')
+        if land in NICHT_ANGEBOTEN and t['attributes'].get('available'):
+            print(f'Land {land} aus dem Vertrieb nehmen …{tag}')
+            if write:
+                call(tok, 'PATCH', f"/v1/territoryAvailabilities/{t['id']}", {
+                    'data': {'type': 'territoryAvailabilities', 'id': t['id'],
+                             'attributes': {'available': False}}})
+        elif land in NICHT_ANGEBOTEN:
+            print(f'Land {land}: schon nicht im Vertrieb')
+
+
+def pruefhinweise(tok, vid, text, write):
+    # Hinweise für die App-Prüfung („App Review Information“ → Notes) an der Version.
+    tag = '' if write else '  [Probelauf, nichts geschrieben]'
+    print(f'Hinweise für die Prüfung ({len(text)} Zeichen) …{tag}')
+    if not write:
+        return
+    try:
+        det = call(tok, 'GET', f'/v1/appStoreVersions/{vid}/appStoreReviewDetail').get('data')
+    except SystemExit:
+        det = None
+    try:
+        if det:
+            call(tok, 'PATCH', f'/v1/appStoreReviewDetails/{det["id"]}', {
+                'data': {'type': 'appStoreReviewDetails', 'id': det['id'], 'attributes': {'notes': text}}})
+        else:
+            call(tok, 'POST', '/v1/appStoreReviewDetails', {
+                'data': {'type': 'appStoreReviewDetails', 'attributes': {'notes': text},
+                         'relationships': {'appStoreVersion': {'data': {'type': 'appStoreVersions', 'id': vid}}}}})
+    except SystemExit as e:
+        # Darf die Einreichung nicht aufhalten.
+        print(f'  Hinweise nicht gesetzt: {e}')
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--status', action='store_true', help='nur anzeigen')
@@ -129,6 +172,7 @@ def main():
     ap.add_argument('--build', help='Build-Nummer; leer = neuester VALID-Build dieser Version')
     ap.add_argument('--notes-file', help='JSON: {"de-DE": "…", "en-US": "…"}')
     ap.add_argument('--texte-file', help='JSON wie store/store-texte.json: Beschreibung und Werbetext je Sprache setzen')
+    ap.add_argument('--review-notes-file', help='Text für „Hinweise für die Prüfung“ (englisch)')
     ap.add_argument('--submit', action='store_true', help='wirklich schreiben und einreichen')
     ap.add_argument('--zurueckziehen', action='store_true', help='laufende Einreichung zurückziehen (mit --submit echt)')
     args = ap.parse_args()
@@ -233,6 +277,12 @@ def main():
         if write and attrs:
             call(tok, 'PATCH', f'/v1/appStoreVersionLocalizations/{loc["id"]}', {
                 'data': {'type': 'appStoreVersionLocalizations', 'id': loc['id'], 'attributes': attrs}})
+
+    # --- Länder und Hinweise für die Prüfung ---
+    laender_aus(tok, app_id, write)
+    if args.review_notes_file:
+        with open(args.review_notes_file, encoding='utf-8') as fh:
+            pruefhinweise(tok, vid, fh.read().strip(), write)
 
     # --- Build zuweisen ---
     print(f'Build zuweisen …{tag}')

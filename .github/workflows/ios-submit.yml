@@ -23,6 +23,10 @@ on:
         description: 'Beschreibung und Werbetext je Sprache (leer = nicht ändern)'
         type: string
         default: 'store/store-texte.json'
+      review_notes_file:
+        description: 'Hinweise für die App-Prüfung (leer = nicht ändern)'
+        type: string
+        default: 'store/review-notes.txt'
       submit:
         description: 'Wirklich einreichen? (aus = Probelauf)'
         type: boolean
@@ -57,6 +61,7 @@ jobs:
           B: ${{ inputs.build }}
           NOTES: ${{ inputs.notes_file }}
           TEXTE: ${{ inputs.texte_file }}
+          HINWEISE: ${{ inputs.review_notes_file }}
           SUBMIT: ${{ inputs.submit }}
           NUR_STATUS: ${{ inputs.nur_status }}
           ZURUECK: ${{ inputs.zurueckziehen }}
@@ -75,5 +80,6 @@ jobs:
           ARGS=(--version "$V" --notes-file "$NOTES")
           [ -n "$B" ] && ARGS+=(--build "$B")
           [ -n "$TEXTE" ] && ARGS+=(--texte-file "$TEXTE")
+          [ -n "$HINWEISE" ] && ARGS+=(--review-notes-file "$HINWEISE")
           [ "$SUBMIT" = "true" ] && ARGS+=(--submit)
           "$PY" scripts/asc-submit.py "${ARGS[@]}"

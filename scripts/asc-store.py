@@ -249,8 +249,10 @@ def standardsprache(tok, app_id, ziel, schreiben):
 def alle_laender(tok, app_id, schreiben):
     av = call(tok, 'GET', f'/v1/apps/{app_id}/appAvailabilityV2')['data']
     terr = alle(tok, f"/v2/appAvailabilities/{av['id']}/territoryAvailabilities?limit=200&include=territory")
-    aus = [t for t in terr if not t['attributes'].get('available')]
-    print(f'Länder: {len(terr) - len(aus)} von {len(terr)} verfügbar, {len(aus)} werden eingeschaltet')
+    # China (Festland) bleibt aus: Verlagslizenz nötig, siehe NICHT_ANGEBOTEN in asc-submit.py.
+    land = lambda t: ((t.get('relationships', {}).get('territory', {}) or {}).get('data') or {}).get('id')
+    aus = [t for t in terr if not t['attributes'].get('available') and land(t) not in sub.NICHT_ANGEBOTEN]
+    print(f'Länder: {sum(1 for t in terr if t["attributes"].get("available"))} von {len(terr)} verfügbar, {len(aus)} werden eingeschaltet')
     if schreiben:
         for t in aus:
             try:

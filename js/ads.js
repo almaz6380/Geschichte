@@ -75,20 +75,24 @@ export async function initAds() {
 async function initNative() {
   const ad = AdMob();
   if (!ad) return;
+  // iOS: Zuerst die Tracking-Abfrage (ATT). Der AppDelegate stellt sie selbst, kurz nach dem
+  // Start; hier nur auf die Antwort warten. Erst danach kommt der DSGVO-Dialog, und nur nach
+  // einem Ja (siehe consentFormAllowed).
+  let tracking = null;
+  if (platform() === 'ios') tracking = await waitForTracking(ad);
   // DSGVO-Einwilligung (Google UMP). Die Nachricht selbst wird in AdMob unter
   // „Datenschutz und Mitteilungen“ angelegt; ohne sie meldet UMP NOT_REQUIRED.
   try {
     const info = await ad.requestConsentInfo();
-    if (info.isConsentFormAvailable && info.status === 'REQUIRED') await ad.showConsentForm();
+    if (info.isConsentFormAvailable && info.status === 'REQUIRED' && consentFormAllowed(platform(), tracking)) {
+      await ad.showConsentForm();
+    }
     const after = await ad.requestConsentInfo();
     privacyOptions = after.privacyOptionsRequirementStatus === 'REQUIRED';
   } catch (e) {
     // Kein Netz o. Ä.: UMP fragt beim nächsten Start erneut.
     console.warn('Einwilligung fehlgeschlagen:', e);
   }
-  // iOS: Die Tracking-Abfrage (ATT) stellt der AppDelegate selbst, kurz nach dem Start.
-  // Hier nur auf die Antwort warten, damit die erste Anzeige sie schon kennt.
-  if (platform() === 'ios') await waitForTracking(ad);
   try {
     await ad.initialize({ initializeForTesting: USE_TEST_ADS });
   } catch (e) {
@@ -104,15 +108,31 @@ async function initNative() {
   if (wantBanner) updateBanner();
 }
 
+// Darf der DSGVO-Dialog von selbst erscheinen?
+// iOS: nur, wenn die Tracking-Abfrage mit „Erlauben“ beantwortet wurde. Wer dort ablehnt (oder
+// Tracking in den iOS-Einstellungen gesperrt hat), wird nicht ein zweites Mal um eine Einwilligung
+// in personalisierte Werbung gebeten — Apple hat 1.5.3 (Build 31) genau deshalb nach 5.1.1(iv)
+// abgelehnt. Ohne Einwilligung liefert Google im EWR nur eingeschränkte Anzeigen ohne Kennung.
+// Von sich aus ändern kann man die Wahl weiter unter „Mehr“ → „Datenschutz bei Werbung“.
+// status === null: iOS ohne ATT (vor 14.5), dort gibt es keine Abfrage, der man widersprechen könnte.
+export function consentFormAllowed(plat, status) {
+  if (plat !== 'ios') return true;
+  return status === 'authorized' || status === null;
+}
+
+// Wartet auf die Antwort der Tracking-Abfrage und gibt den Status zurück
+// ('authorized' | 'denied' | 'restricted' | 'notDetermined'), null ohne ATT.
 async function waitForTracking(ad) {
   const until = Date.now() + 20_000;
+  let status = 'notDetermined';
   try {
     while (Date.now() < until) {
-      const { status } = await ad.trackingAuthorizationStatus();
-      if (status !== 'notDetermined') return;
+      ({ status } = await ad.trackingAuthorizationStatus());
+      if (status !== 'notDetermined') break;
       await new Promise((r) => setTimeout(r, 250));
     }
-  } catch { /* älteres iOS ohne ATT */ }
+  } catch { return null; /* älteres iOS ohne ATT */ }
+  return status;
 }
 
 // ---------- Banner ----------
