@@ -74,6 +74,9 @@ Bei neuer Version: Versionshinweise in `docs/store-texte.md` und `store/whatsnew
   iOS Build 32 (`ios.yml` Lauf 46648203202) **als 1.5.3 eingereicht**, dieselbe reviewSubmission
   `85bce108-7ae0-45b2-bec7-c13def678780` wiederverwendet. Android unverändert 1.5.2 (Änderung betrifft nur iOS).
   Apples Mail ITMS-90725 zu Build 32 ist nur ein Hinweis: ab April 2027 muss mit Xcode 27 / iOS-27-SDK gebaut werden.
+  **Freigegeben 03.12.2026: 1.5.3 READY_FOR_SALE.** Dazu kam eine Mitteilung von Apple (Richtlinie 5.0): Die App wird
+  dauerhaft aus dem China App Store entfernt (auch TestFlight in China), weil Bücher-/Zeitschrifteninhalte dort eine
+  Lizenz brauchen. Gilt für alle Versionen und unabhängig von der Länderauswahl, also nichts zu tun.
 - **1.5.3 (30.11.2026, nur iOS):** reines Store-Release. Die Website im App-Store-Eintrag stand noch auf der toten
   `geschichte-gilt.vercel.app`, deshalb fand Google die `app-ads.txt` nicht (AdMob „Einrichtung abschließen“ scheiterte).
   `scripts/asc-submit.py` setzt jetzt bei jeder Einreichung `marketingUrl` = `https://almaz6380.github.io/Geschichte/`
