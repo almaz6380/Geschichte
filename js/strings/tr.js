@@ -296,6 +296,7 @@ export default {
   'more.imprint': 'Yasal bilgiler',
 
   'wellapps.title': 'WellApps\'ten daha fazlası',
+  'wellapps.sub.wellapps': 'Tüm oyunlarımız tarayıcıda ücretsiz',
   'wellapps.sub.mahjong': 'Mahjong solitaire, düellolar ve Riichi',
   'wellapps.sub.fixthemix': 'Meyve suyu barında renk sıralama',
   'wellapps.sub.anigosha': 'Anime bilgi yarışması ve düellolar',

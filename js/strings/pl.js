@@ -316,6 +316,7 @@ export default {
   'more.imprint': 'Nota prawna',
 
   'wellapps.title': 'Więcej od WellApps',
+  'wellapps.sub.wellapps': 'Wszystkie nasze gry za darmo w przeglądarce',
   'wellapps.sub.mahjong': 'Mahjong pasjans, pojedynki i Riichi',
   'wellapps.sub.fixthemix': 'Sortowanie kolorów w barze z sokami',
   'wellapps.sub.anigosha': 'Quiz o anime i pojedynki',

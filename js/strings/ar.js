@@ -337,6 +337,7 @@ export default {
   'more.imprint': 'البيانات القانونية',
 
   'wellapps.title': 'المزيد من WellApps',
+  'wellapps.sub.wellapps': 'جميع ألعابنا مجانًا في متصفحك',
   'wellapps.sub.mahjong': 'ماهجونغ سوليتير ومبارزات وريتشي',
   'wellapps.sub.fixthemix': 'فرز الألوان في بار العصائر',
   'wellapps.sub.anigosha': 'مسابقة أنمي ومبارزات',

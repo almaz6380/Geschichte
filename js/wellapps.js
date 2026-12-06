@@ -5,13 +5,17 @@
 // gleiche Store-IDs). Neue App: Zeile hier ergänzen, Symbol (144×144 WebP) nach
 // icons/apps/<id>.webp legen, in sw.js in PRECACHE eintragen und die Kurzzeile
 // „wellapps.sub.<id>“ in ALLEN Sprachdateien unter js/strings/ anlegen.
+// Der Eintrag „WELLapps“ (Web-Spieleportal https://wellapps.app/) steht in jeder
+// App an erster Stelle.
 //
 // Kein Tracking, kein Werbenetz: Es sind gewöhnliche Links in den Store.
 
 export const OWN_APP = 'weltgeschichte';
 
 // name: Anzeigename, wird nicht übersetzt. sub: Schlüssel der Kurzzeile.
+// url (optional): fester Link für iOS und Android statt der Store-Seite.
 export const WELLAPPS = [
+  { id: 'wellapps', name: 'WELLapps', url: 'https://wellapps.app/', sub: 'wellapps.sub.wellapps' },
   { id: 'mahjong', name: 'Mahjong Royale', ios: '6787721454', android: 'com.mahjongroyale.app', sub: 'wellapps.sub.mahjong' },
   { id: 'fixthemix', name: 'FixTheMix', ios: '6818787934', android: 'at.gallab.fixthemix', sub: 'wellapps.sub.fixthemix' },
   { id: 'anigosha', name: 'Anigosha', ios: '6797757350', android: 'at.gallab.animequiz', sub: 'wellapps.sub.anigosha' },
@@ -36,6 +40,7 @@ export function isIos(env = globalThis) {
 }
 
 export function storeUrl(app, ios = isIos()) {
+  if (app.url) return app.url;
   return ios
     ? `https://apps.apple.com/app/id${app.ios}`
     : `https://play.google.com/store/apps/details?id=${app.android}`;

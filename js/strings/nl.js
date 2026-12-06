@@ -296,6 +296,7 @@ export default {
   'more.imprint': 'Colofon',
 
   'wellapps.title': 'Meer van WellApps',
+  'wellapps.sub.wellapps': 'Al onze spellen gratis in je browser',
   'wellapps.sub.mahjong': 'Mahjong solitaire, duels en Riichi',
   'wellapps.sub.fixthemix': 'Kleuren sorteren in de sapbar',
   'wellapps.sub.anigosha': 'Animequiz en duels',

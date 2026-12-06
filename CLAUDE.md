@@ -34,6 +34,8 @@ Sprache im Projekt und mit dem Nutzer: **Deutsch**. Überblick über Inhalte und
   Rechtslinks, öffnet in der nativen App außerhalb der WebView. Kein Tracking, kein Plugin.
 - Neue App: Zeile in `js/wellapps.js`, Symbol (144×144 WebP), `PRECACHE` + `VERSION` in `sw.js`,
   Kurzzeile in allen Sprachen. **Die Liste wird in allen sieben Apps gleich gepflegt.**
+- Erster Eintrag in jeder App: „WELLapps“ (Web-Spieleportal), optionales Feld `url` statt Store-Link
+  (`https://wellapps.app/` für iOS und Android), Symbol `icons/apps/wellapps.webp`.
 
 ## Version
 

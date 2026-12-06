@@ -297,6 +297,7 @@ export default {
   'more.imprint': 'Informasi hukum',
 
   'wellapps.title': 'Lainnya dari WellApps',
+  'wellapps.sub.wellapps': 'Semua game kami gratis di browser',
   'wellapps.sub.mahjong': 'Mahjong solitaire, duel & Riichi',
   'wellapps.sub.fixthemix': 'Menyortir warna di bar jus',
   'wellapps.sub.anigosha': 'Kuis anime & duel',

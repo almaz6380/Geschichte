@@ -298,6 +298,7 @@ export default {
   'more.imprint': 'Impressum',
 
   'wellapps.title': 'Mehr von WellApps',
+  'wellapps.sub.wellapps': 'Alle unsere Spiele gratis im Browser',
   'wellapps.sub.mahjong': 'Mahjong-Solitaire, Duelle & Riichi',
   'wellapps.sub.fixthemix': 'Farben sortieren in der Saftbar',
   'wellapps.sub.anigosha': 'Anime-Quiz & Duelle',

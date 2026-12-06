@@ -296,6 +296,7 @@ export default {
   'more.imprint': 'Aviso legal',
 
   'wellapps.title': 'Mais da WellApps',
+  'wellapps.sub.wellapps': 'Todos os nossos jogos grátis no navegador',
   'wellapps.sub.mahjong': 'Mahjong solitário, duelos e Riichi',
   'wellapps.sub.fixthemix': 'Organize cores no bar de sucos',
   'wellapps.sub.anigosha': 'Quiz de anime e duelos',

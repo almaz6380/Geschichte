@@ -1,5 +1,5 @@
 /* Service Worker: Precache aller App-Dateien, cache-first mit Netz-Fallback. */
-const VERSION = 'wg-v18';
+const VERSION = 'wg-v19';
 const PRECACHE = [
   './',
   './index.html',
@@ -178,6 +178,7 @@ const PRECACHE = [
   './icons/icon-512.png',
   './icons/icon-maskable-512.png',
   './icons/apple-touch-icon.png',
+  './icons/apps/wellapps.webp',
   './icons/apps/mahjong.webp',
   './icons/apps/fixthemix.webp',
   './icons/apps/anigosha.webp',

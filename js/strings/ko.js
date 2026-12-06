@@ -296,6 +296,7 @@ export default {
   'more.imprint': '법적 고지',
 
   'wellapps.title': 'WellApps의 다른 앱',
+  'wellapps.sub.wellapps': '모든 게임을 브라우저에서 무료로',
   'wellapps.sub.mahjong': '마작 솔리테어, 대결, 리치 마작',
   'wellapps.sub.fixthemix': '주스 바에서 색깔 정리하기',
   'wellapps.sub.anigosha': '애니메이션 퀴즈와 대결',

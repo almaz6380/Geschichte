@@ -296,6 +296,7 @@ export default {
   'more.imprint': '法的情報',
 
   'wellapps.title': 'WellApps のほかのアプリ',
+  'wellapps.sub.wellapps': 'すべてのゲームをブラウザで無料プレイ',
   'wellapps.sub.mahjong': '麻雀ソリティア、対戦、リーチ麻雀',
   'wellapps.sub.fixthemix': 'ジュースバーで色を仕分け',
   'wellapps.sub.anigosha': 'アニメクイズと対戦',

@@ -306,6 +306,7 @@ export default {
   'more.imprint': 'Выходные данные',
 
   'wellapps.title': 'Ещё от WellApps',
+  'wellapps.sub.wellapps': 'Все наши игры бесплатно в браузере',
   'wellapps.sub.mahjong': 'Маджонг-пасьянс, дуэли и риичи',
   'wellapps.sub.fixthemix': 'Сортировка цветов в сок-баре',
   'wellapps.sub.anigosha': 'Аниме-викторина и дуэли',

@@ -296,6 +296,7 @@ export default {
   'more.imprint': '法律声明',
 
   'wellapps.title': '更多 WellApps 应用',
+  'wellapps.sub.wellapps': '我们的所有游戏，在浏览器中免费畅玩',
   'wellapps.sub.mahjong': '麻将接龙、对战与立直麻将',
   'wellapps.sub.fixthemix': '在果汁吧给颜色分类',
   'wellapps.sub.anigosha': '动漫问答与对战',
