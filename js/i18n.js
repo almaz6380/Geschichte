@@ -24,7 +24,11 @@ export const LANGS = [
 
 export const DEFAULT_LANG = 'de';
 export const LANG_CODES = LANGS.map((l) => l.code);
-export const READY_LANGS = LANGS.filter((l) => l.ready);
+// WELLapps erlaubt höchstens 30 MB je Spiel; alle 15 Sprachen sind auch verkleinert etwas mehr.
+// Diese Sprachen fehlen deshalb in der WELLapps-Fassung (build-web.mjs --wellapps lässt ihre Daten weg).
+export const NICHT_AUF_WELLAPPS = ['ru'];
+const AUF_WELLAPPS = typeof location !== 'undefined' && /(^|\.)wellapps\.app$/.test(location.hostname);
+export const READY_LANGS = LANGS.filter((l) => l.ready && !(AUF_WELLAPPS && NICHT_AUF_WELLAPPS.includes(l.code)));
 export const READY_CODES = READY_LANGS.map((l) => l.code);
 
 let current = DEFAULT_LANG;

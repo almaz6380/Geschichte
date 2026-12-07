@@ -3,6 +3,7 @@ import { esc, epochTile, themeTile, regionTile, formatRange, regionChip, epochCh
 import { getQuizProgress, isInstallHintDismissed, dismissInstallHint, getDaily } from '../store.js';
 import { dateKey, currentStreak, playedToday, EMPTY_DAILY } from '../daily.js';
 import { t, plural } from '../i18n.js';
+import { AUF_WELLAPPS } from '../version.js';
 
 // Nur ein Listener für "App installierbar", egal wie oft die Startseite gezeichnet wird.
 let onInstallable = null;
@@ -24,8 +25,8 @@ export function render(el, params, ctx) {
 
   const isIOS = /iPad|iPhone|iPod/.test(navigator.userAgent) && !window.MSStream;
   const standalone = window.matchMedia('(display-mode: standalone)').matches || navigator.standalone === true;
-  const showIosHint = !window.wgIsNative && isIOS && !standalone && !isInstallHintDismissed();
-  const showAndroidHint = !standalone && !isInstallHintDismissed() && window.wgInstall?.available();
+  const showIosHint = !window.wgIsNative && !AUF_WELLAPPS && isIOS && !standalone && !isInstallHintDismissed();
+  const showAndroidHint = !AUF_WELLAPPS && !standalone && !isInstallHintDismissed() && window.wgInstall?.available();
 
   el.innerHTML = `
     <section class="intro">
@@ -64,7 +65,7 @@ export function render(el, params, ctx) {
       <h3>${esc(doneToday ? t('home.daily.done') : t('home.daily.title'))}</h3>
       <div class="btn-row" style="margin-bottom:0">
         <a class="btn ${doneToday ? '' : 'btn-primary '}btn-small" href="#/taeglich">${esc(doneToday ? t('daily.title') : t('home.daily.action'))}</a>
-        <a class="btn btn-small" href="#/duell">${esc(t('home.daily.duel'))}</a>
+        ${AUF_WELLAPPS ? '' : `<a class="btn btn-small" href="#/duell">${esc(t('home.daily.duel'))}</a>`}
       </div>
     </section>
 

@@ -1,6 +1,7 @@
 // Stellt die Web-Fassung fuer oeffentliches Hosting in web/ zusammen.
 //
-//   node scripts/build-web.mjs
+//   node scripts/build-web.mjs              → web/ (GitHub Pages)
+//   node scripts/build-web.mjs --wellapps   → wg/  (Upload auf WELLapps, ohne <noscript>-Umleitung)
 //
 // --- Wofuer (28.09.2026) -----------------------------------------------------
 //
@@ -18,12 +19,15 @@
 // (Capacitor) und laesst den Service Worker bewusst weg, weil dort alle
 // Dateien lokal liegen. Hier wird er gebraucht — die Web-Fassung soll offline
 // funktionieren. Und der Marker data-native wird hier NICHT gesetzt.
-import { rmSync, mkdirSync, cpSync, copyFileSync, writeFileSync, readFileSync, existsSync } from 'node:fs';
+import { rmSync, mkdirSync, cpSync, copyFileSync, writeFileSync, readFileSync, existsSync, readdirSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import path from 'node:path';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
-const OUT = path.join(ROOT, 'web');
+// --wellapps: Fassung fuer das Spieleportal WELLapps (07.12.2026). Gleicher Inhalt wie web/, aber ohne den
+// <noscript>-Refresh auf wellapps.app/spiel/4 (die JS-Umleitung in index.html greift dort ohnehin nicht).
+const WELLAPPS = process.argv.includes('--wellapps');
+const OUT = path.join(ROOT, WELLAPPS ? 'wg' : 'web');
 
 const ORDNER = ['css', 'js', 'data', 'icons', 'brand'];
 const DATEIEN = [
@@ -56,7 +60,7 @@ if (fehlend.length) {
 // Umleitung auf WELLapps (07.12.2026): Das Skript dafuer steht in index.html und
 // greift nur auf almaz6380.github.io. Hier kommt NUR fuer web/ der Fallback ohne
 // JavaScript dazu (meta refresh in <noscript>) — www/ (native Apps) bekommt ihn nie.
-{
+if (!WELLAPPS) {
   const idx = path.join(OUT, 'index.html');
   const html = readFileSync(idx, 'utf8');
   const meta = '<noscript><meta http-equiv="refresh" content="0; url=https://wellapps.app/spiel/4"></noscript>';
@@ -64,9 +68,28 @@ if (fehlend.length) {
   writeFileSync(idx, html.replace('<meta charset="utf-8">', '<meta charset="utf-8">\n  ' + meta));
 }
 
+// WELLapps-Fassung: Die Plattform nimmt hoechstens 30 MB je Spiel. Deshalb JSON ohne Einrueckung,
+// das ungenutzte Quellbild icons/icon-source.png weg und die Sprachen aus NICHT_AUF_WELLAPPS (js/i18n.js)
+// ohne Daten (die App bietet sie auf wellapps.app nicht an). Der Service Worker cacht nur, was da ist.
+if (WELLAPPS) {
+  const { NICHT_AUF_WELLAPPS } = await import('../js/i18n.js');
+  for (const l of NICHT_AUF_WELLAPPS) rmSync(path.join(OUT, 'data', l), { recursive: true, force: true });
+  rmSync(path.join(OUT, 'icons', 'icon-source.png'), { force: true });
+  for (const l of readdirSync(path.join(OUT, 'data'))) {
+    for (const f of readdirSync(path.join(OUT, 'data', l))) {
+      const p = path.join(OUT, 'data', l, f);
+      if (f.endsWith('.json')) writeFileSync(p, JSON.stringify(JSON.parse(readFileSync(p, 'utf8'))));
+    }
+  }
+  const swPfad = path.join(OUT, 'sw.js');
+  const sw = readFileSync(swPfad, 'utf8').split('\n')
+    .filter((z) => { const m = z.match(/^\s*'\.\/(.+)',\s*$/); return !m || existsSync(path.join(OUT, m[1])); });
+  writeFileSync(swPfad, sw.join('\n'));
+}
+
 // ⚠ Ohne .nojekyll ignoriert GitHub Pages alle Ordner, die mit _ beginnen, und
 // verarbeitet die Seite durch Jekyll. Beides will hier niemand.
-writeFileSync(path.join(OUT, '.nojekyll'), '');
+if (!WELLAPPS) writeFileSync(path.join(OUT, '.nojekyll'), '');
 
 // Gegenprobe: Nichts Privates darf mitgekommen sein. Signiermaterial, native
 // Projekte und Uebersetzungs-Zwischenstaende bleiben im privaten Repository.
@@ -79,4 +102,4 @@ for (const v of VERBOTEN) {
 }
 
 const pkg = JSON.parse(readFileSync(path.join(ROOT, 'package.json'), 'utf8'));
-console.log(`web/ erstellt (Version ${pkg.version}) — ${DATEIEN.length} Seiten, ${ORDNER.length} Ordner.`);
+console.log(`${WELLAPPS ? 'wg' : 'web'}/ erstellt (Version ${pkg.version}) — ${DATEIEN.length} Seiten, ${ORDNER.length} Ordner.`);

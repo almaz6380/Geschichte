@@ -6,6 +6,7 @@ import { currentStreak, playedToday, dateKey, EMPTY_DAILY } from '../daily.js';
 import { runSession, reviewList, focusScore, bindQuizKeys } from './quizrunner.js';
 import { render as notFound } from './notfound.js';
 import { t, plural } from '../i18n.js';
+import { AUF_WELLAPPS } from '../version.js';
 
 export const REVIEW = 'fehler';
 
@@ -52,7 +53,7 @@ function renderModes(el) {
       <h2>${esc(t('games.section'))}</h2>
       <div class="card-grid game-grid">
         ${gameCard('#/taeglich', t('daily.title'), playedToday(daily, today) ? t('daily.doneToday') : t('daily.sub'), streak ? `🔥 ${esc(plural(streak, 'unit.day'))}` : '', '📅')}
-        ${gameCard('#/duell', t('duel.title'), t('duel.sub'), '', '⚔️')}
+        ${AUF_WELLAPPS ? '' : gameCard('#/duell', t('duel.title'), t('duel.sub'), '', '⚔️')}
         ${gameCard('#/duell/lokal', t('hotseat.title'), t('hotseat.sub'), '', '👥')}
         ${gameCard('#/spiel/zeitleiste', t('sort.title'), t('sort.sub'), bestLine('sort'), '↕️')}
         ${gameCard('#/spiel/jahr', t('year.game.title'), t('year.game.sub'), bestLine('year'), '🎯')}

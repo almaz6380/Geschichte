@@ -63,6 +63,13 @@ Hostnamen und nie nativ (`data-native`/Capacitor). `build-web.mjs` ergänzt nur 
 Rechtsseiten (`*.html`) bleiben erreichbar. `sw.js` holt die App-Shell zuerst aus dem Netz und lädt beim Aktivieren
 offene Fenster neu. Duell-Links (`WEB_URL`) landen dadurch auch auf WELLapps.
 
+**WELLapps-Fassung (Spiel 4, `g4.wellapps.app`, CSP ohne fremde Server):** bauen mit `node scripts/build-web.mjs --wellapps`
+→ `wg/` (ohne `<noscript>`-Umleitung, JSON verkleinert, ohne `icons/icon-source.png`, ohne Daten der Sprachen in
+`NICHT_AUF_WELLAPPS` in `js/i18n.js` – derzeit `ru`, weil die Plattform höchstens 30 MB je Spiel nimmt). Laufzeit-Schalter
+`AUF_WELLAPPS` (`js/version.js`): kein Duell per Link (Karte im Quiz und Knopf auf der Startseite weg, `#/duell` zeigt das
+Duell an einem Gerät), keine Installationshinweise, Teilen-Link der Tageschallenge = `https://wellapps.app/spiel/4`.
+Hochladen über `brainstorm/plattform/tools/einstellen.mjs` mit `UPDATE=4` (Josef gibt frei).
+
 Secrets (nur in GitHub, nie in den Chat): `PLAY_SERVICE_ACCOUNT_JSON` (Dienstkonto
 `play-upload@wellbooked-501311…`, dasselbe wie bei mahjong-app), Upload-Keystore-Secrets,
 `APPSTORE_KEY_ID`/`APPSTORE_ISSUER_ID`/`APPSTORE_PRIVATE_KEY`/`APPLE_TEAM_ID`.

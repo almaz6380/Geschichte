@@ -24,6 +24,7 @@ import * as hotseat from './views/hotseat.js';
 import * as games from './views/games.js';
 import * as daily from './views/daily.js';
 import * as cards from './views/cards.js';
+import { AUF_WELLAPPS } from './version.js';
 
 
 
@@ -52,7 +53,8 @@ addRoute('/glossar/:id', glossary.render);
 addRoute('/regionen', regions.renderList);
 addRoute('/region/:id', regions.renderDetail);
 addRoute('/mehr', more.render);
-addRoute('/duell', duel.render);
+// Auf WELLapps kein Duell per Link: Die Route führt zum Duell an einem Gerät.
+addRoute('/duell', AUF_WELLAPPS ? hotseat.render : duel.render);
 addRoute('/duell/lokal', hotseat.render);
 addRoute('/spiel/zeitleiste', games.renderSort);
 addRoute('/spiel/jahr', games.renderYear);
@@ -210,7 +212,8 @@ function setupLangPicker() {
 }
 
 async function main() {
-  setLang(getLangPref() || detectLang());
+  const pref = getLangPref();
+  setLang(READY_LANGS.some((l) => l.code === pref) ? pref : detectLang());
   applyStaticTexts();
   setupTheme();
   setupInstall();

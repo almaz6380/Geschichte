@@ -1,10 +1,12 @@
 // Teilen: natives Teilen-Menü (App oder Browser), sonst Zwischenablage, sonst Kopierfeld.
-import { WEB_URL } from './version.js';
+import { WEB_URL, AUF_WELLAPPS, WELLAPPS_URL } from './version.js';
 import { showToast } from './ui.js';
 import { t } from './i18n.js';
 
 // Absoluter Link zu einer Route ("#/duell?d=…"); in den Apps auf die Web-Version.
 export function appLink(hash) {
+  // Auf WELLapps auf die Spielseite des Portals (die Unterseite g4.wellapps.app ist nur der iframe).
+  if (AUF_WELLAPPS) return WELLAPPS_URL;
   const base = window.wgIsNative || !/^https?:$/.test(location.protocol)
     ? WEB_URL
     : location.origin + location.pathname;
