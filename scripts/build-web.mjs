@@ -53,6 +53,17 @@ if (fehlend.length) {
   process.exit(1);
 }
 
+// Umleitung auf WELLapps (07.12.2026): Das Skript dafuer steht in index.html und
+// greift nur auf almaz6380.github.io. Hier kommt NUR fuer web/ der Fallback ohne
+// JavaScript dazu (meta refresh in <noscript>) — www/ (native Apps) bekommt ihn nie.
+{
+  const idx = path.join(OUT, 'index.html');
+  const html = readFileSync(idx, 'utf8');
+  const meta = '<noscript><meta http-equiv="refresh" content="0; url=https://wellapps.app/spiel/4"></noscript>';
+  if (!html.includes('<meta charset="utf-8">')) { console.error('FEHLER: index.html ohne <meta charset>.'); process.exit(1); }
+  writeFileSync(idx, html.replace('<meta charset="utf-8">', '<meta charset="utf-8">\n  ' + meta));
+}
+
 // ⚠ Ohne .nojekyll ignoriert GitHub Pages alle Ordner, die mit _ beginnen, und
 // verarbeitet die Seite durch Jekyll. Beides will hier niemand.
 writeFileSync(path.join(OUT, '.nojekyll'), '');

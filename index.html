@@ -3,6 +3,26 @@
 <head>
   <meta name="google-adsense-account" content="ca-pub-8860791993288062">
   <meta charset="utf-8">
+  <script>
+    // Web-Fassung auf WELLapps umleiten (mit Zustimmung des Besitzers, 07.12.2026).
+    // Greift NUR auf der eigenen Web-Adresse (GitHub Pages), nie in den Store-Apps
+    // (Capacitor, data-native) und nie auf wellapps.app selbst (sonst Endlosschleife).
+    // Rechtsseiten (datenschutz/impressum/privacy/imprint.html) sind eigene Dateien und bleiben.
+    (function () {
+      var ziel = 'https://wellapps.app/spiel/4';
+      var cap = window.Capacitor;
+      var nativ = (cap && cap.isNativePlatform && cap.isNativePlatform()) || document.documentElement.getAttribute('data-native') === '1';
+      if (nativ || location.hostname !== 'almaz6380.github.io') return;
+      location.replace(ziel);
+      document.addEventListener('DOMContentLoaded', function () {
+        var a = document.createElement('a');
+        a.href = ziel;
+        a.textContent = 'Weltgeschichte jetzt auf WELLapps spielen: ' + ziel;
+        a.style.cssText = 'position:fixed;inset:0;z-index:2000;display:flex;align-items:center;justify-content:center;padding:24px;text-align:center;background:#14161b;color:#8ff7ff;font:18px system-ui,sans-serif';
+        document.body.appendChild(a);
+      });
+    })();
+  </script>
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Weltgeschichte</title>
   <meta name="description" data-i18n-content="app.description" content="Weltgeschichte von der Urgeschichte bis zur Gegenwart: Epochen, Querschnittsthemen, Zeitleiste, Glossar, Quiz, Suche und Lesezeichen. Funktioniert offline.">

@@ -57,6 +57,12 @@ die der Nutzer selbst tun muss, immer konkret Schritt für Schritt.
 | iOS bauen | Workflow `ios.yml` (macos, fastlane): Archiv → App Store Connect/TestFlight. |
 | iOS einreichen | Workflow `ios-submit.yml` + `scripts/asc-submit.py`: zuerst `nur_status`, dann `version` + `submit=true`. Nimmt den neuesten VALID-Build der Version, legt die Version an, setzt „Was ist neu“ aus `store/whatsnew-<version>.json`, weist den Build zu, reicht ein. Build muss erst von Apple verarbeitet sein (10–30 min nach dem Upload). |
 
+**Web → WELLapps (seit 07.12.2026, Wunsch des Besitzers):** Die Startseite auf `almaz6380.github.io/Geschichte/`
+leitet per JS (`index.html`, ganz oben im `<head>`) auf `https://wellapps.app/spiel/4` um, nur bei genau diesem
+Hostnamen und nie nativ (`data-native`/Capacitor). `build-web.mjs` ergänzt nur in `web/` einen `<noscript>`-Refresh.
+Rechtsseiten (`*.html`) bleiben erreichbar. `sw.js` holt die App-Shell zuerst aus dem Netz und lädt beim Aktivieren
+offene Fenster neu. Duell-Links (`WEB_URL`) landen dadurch auch auf WELLapps.
+
 Secrets (nur in GitHub, nie in den Chat): `PLAY_SERVICE_ACCOUNT_JSON` (Dienstkonto
 `play-upload@wellbooked-501311…`, dasselbe wie bei mahjong-app), Upload-Keystore-Secrets,
 `APPSTORE_KEY_ID`/`APPSTORE_ISSUER_ID`/`APPSTORE_PRIVATE_KEY`/`APPLE_TEAM_ID`.

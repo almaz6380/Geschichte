@@ -1,5 +1,5 @@
 /* Service Worker: Precache aller App-Dateien, cache-first mit Netz-Fallback. */
-const VERSION = 'wg-v19';
+const VERSION = 'wg-v20';
 const PRECACHE = [
   './',
   './index.html',
@@ -198,6 +198,16 @@ self.addEventListener('activate', (event) => {
     caches.keys()
       .then((keys) => Promise.all(keys.filter((k) => k.startsWith('wg-') && k !== VERSION).map((k) => caches.delete(k))))
       .then(() => self.clients.claim())
+      // Umleitung auf WELLapps (07.12.2026): Offene Fenster mit der alten App-Shell neu laden,
+      // damit sie die neue index.html (mit Umleitung) bekommen. Nur auf der eigenen Web-Adresse,
+      // Rechtsseiten (*.html) bleiben, wie sie sind.
+      // ⚠ NICHT auf navigate() warten: Fetch-Events warten aufs Ende von activate → Verklemmung.
+      .then(() => {
+        if (self.location.hostname !== 'almaz6380.github.io') return;
+        self.clients.matchAll({ type: 'window' }).then((list) => list
+          .filter((c) => !/\/[^/]+\.html$/.test(new URL(c.url).pathname) || new URL(c.url).pathname.endsWith('/index.html'))
+          .forEach((c) => setTimeout(() => c.navigate(c.url).catch(() => {}), 0)));
+      })
   );
 });
 
@@ -209,12 +219,20 @@ self.addEventListener('fetch', (event) => {
 
   // Navigationsanfragen: Eigene HTML-Seiten (Datenschutz, Impressum) direkt liefern,
   // sonst die App-Shell (Hash-Routing braucht keine Server-Routen).
+  // Seit der Umleitung auf WELLapps (07.12.2026): Die App-Shell kommt zuerst aus dem Netz,
+  // damit nie eine alte index.html ohne Umleitung aus dem Cache ausgeliefert wird.
+  // Andere Pfade (z. B. /datenschutz ohne .html) gehen ans Netz statt an die App-Shell.
   if (req.mode === 'navigate') {
-    const isPage = /\/[^/]+\.html$/.test(url.pathname) && !url.pathname.endsWith('/index.html');
+    const scope = new URL(self.registration.scope).pathname;
+    const isShell = url.pathname === scope || url.pathname === scope + 'index.html';
+    const isPage = /\/[^/]+\.html$/.test(url.pathname) && !isShell;
+    const offline = () => caches.match(req, { ignoreSearch: true })
+      .then((cached) => cached || (isPage ? Response.error() : caches.match('./index.html')))
+      .then((res) => res || Response.error());
     event.respondWith(
       isPage
         ? caches.match(req, { ignoreSearch: true }).then((cached) => cached || fetch(req))
-        : caches.match('./index.html').then((cached) => cached || fetch(req))
+        : fetch(req).catch(offline)
     );
     return;
   }
