@@ -9,6 +9,7 @@
 import { rundeBeendet } from './review.js';
 import { showToast, esc } from './ui.js';
 import { t } from './i18n.js';
+import { isAdFree } from './store.js';
 
 const USE_TEST_ADS = false;
 
@@ -150,8 +151,10 @@ async function listenBanner(ad) {
 }
 
 // Vom Router bei jedem Seitenwechsel aufgerufen.
+let lastPath = [];
 export function onRoute(path) {
-  wantBanner = bannerAllowed(path);
+  lastPath = path;
+  wantBanner = bannerAllowed(path) && !isAdFree();
   if (isNative()) updateBanner();
   else if (webReady) updateWebAd();
 }
@@ -195,7 +198,7 @@ function prepareInterstitial() {
 // Danach fragt rundeBeendet() (review.js) höchstens, wenn keine Vollbildanzeige kam.
 export function roundFinished() {
   rounds++;
-  const zeigt = ready && interstitialReady && rounds >= INTERSTITIAL_FIRST_ROUND
+  const zeigt = !isAdFree() && ready && interstitialReady && rounds >= INTERSTITIAL_FIRST_ROUND
     && Date.now() - lastInterstitial >= INTERSTITIAL_GAP_MS;
   rundeBeendet(zeigt);
   if (!zeigt) return;
@@ -207,7 +210,12 @@ export function roundFinished() {
 // ---------- Belohntes Video ----------
 
 export function rewardAvailable() {
-  return ready && !!ids().rewarded;
+  return isAdFree() || (ready && !!ids().rewarded);
+}
+
+// Nach „App teilen“: Banner sofort ausblenden (die Pause gilt 24 Stunden).
+export function adFreeChanged() {
+  onRoute(lastPath);
 }
 
 // 'earned' | 'aborted' | 'unavailable'.
@@ -216,6 +224,8 @@ export function rewardAvailable() {
 // (Fehler aus der Mahjong-App: „Video gesehen, nichts passiert“).
 let rewardBusy = false;
 export async function requestReward() {
+  // Während der Werbepause gibt es die Belohnung ohne Video.
+  if (isAdFree()) return 'earned';
   if (!rewardAvailable() || rewardBusy) return 'unavailable';
   rewardBusy = true;
   const ad = AdMob();

@@ -24,10 +24,18 @@ export const WELLAPPS = [
   { id: 'weltgeschichte', name: 'Weltgeschichte', ios: '6811862606', android: 'de.almaz.weltgeschichte', sub: null },
   { id: 'watten', name: 'Watten & Schnapsen', ios: '6800774882', android: 'at.doppeldeutsch.karten', sub: 'wellapps.sub.watten' },
   { id: 'fullrep', name: 'FullRep', ios: '6788461300', android: 'at.gallab.mypeak', sub: 'wellapps.sub.fullrep' },
+  { id: 'batak', name: 'Kahvehane Batak', ios: '6845198319', android: 'com.kahvehanebatak.app', sub: 'wellapps.sub.batak' },
+  { id: 'schach', name: 'Chess University', nameKey: 'wellapps.name.schach', ios: '6846095638', android: 'at.gallab.schach', sub: 'wellapps.sub.schach' },
+  { id: 'wormattack', name: 'Worm Attack', ios: '6842128809', android: 'io.github.almaz6380.wormattack', sub: 'wellapps.sub.wormattack' },
+  { id: 'loonpop', name: 'LoonPop', ios: '6818854983', android: 'at.gallab.loonpop', sub: 'wellapps.sub.loonpop' },
+  { id: 'calcumeter', name: 'Calcumeter', ios: '6821628971', android: 'com.almaz6380.calcumeter', sub: 'wellapps.sub.calcumeter' },
+  // Tagebuch gibt es (noch) nicht im App Store: auf iPhone/iPad ausgeblendet.
+  { id: 'tagebuch', name: 'Daily Journal', nameKey: 'wellapps.name.tagebuch', android: 'io.github.almaz6380.tagebuch', sub: 'wellapps.sub.tagebuch' },
 ];
 
-export function otherApps() {
-  return WELLAPPS.filter((a) => a.id !== OWN_APP);
+// Apps ohne Link für die Plattform (z. B. ohne iOS-ID auf dem iPhone) werden ausgeblendet.
+export function otherApps(ios = isIos()) {
+  return WELLAPPS.filter((a) => a.id !== OWN_APP && (a.url || (ios ? a.ios : a.android)));
 }
 
 // iOS: native App oder iPhone/iPad-Browser. iPadOS meldet sich als „MacIntel“ mit Touch.

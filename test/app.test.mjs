@@ -91,19 +91,23 @@ test('CSS spiegelt sich für Arabisch: keine physischen Links/Rechts-Abstände',
   }
 });
 
-test('Mehr von WellApps: WELLapps-Portal zuerst, sechs andere Apps, Symbole offline, Store-Links je Plattform', async () => {
+test('Mehr von WellApps: WELLapps-Portal zuerst, zwölf andere Apps, Symbole offline, Store-Links je Plattform', async () => {
   const { existsSync } = await import('node:fs');
   const { otherApps, storeUrl, isIos, OWN_APP } = await import('../js/wellapps.js');
   const de = (await import('../js/strings/de.js')).default;
   const sw = read('sw.js');
-  const apps = otherApps();
-  assert.equal(apps.length, 7);
+  const apps = otherApps(false);
+  assert.equal(apps.length, 13);
+  // Tagebuch hat keine iOS-ID: auf iPhone/iPad nicht in der Liste.
+  assert.equal(otherApps(true).length, 12);
+  assert.ok(!otherApps(true).some((a) => a.id === 'tagebuch'));
   assert.equal(apps[0].id, 'wellapps');
   assert.ok(!apps.some((a) => a.id === OWN_APP));
   for (const a of apps) {
     assert.ok(existsSync(new URL(`../icons/apps/${a.id}.webp`, import.meta.url)), `Symbol fehlt: ${a.id}`);
     assert.ok(sw.includes(`'./icons/apps/${a.id}.webp'`), `nicht vorab gespeichert: ${a.id}`);
     assert.ok(de[a.sub], `Kurzzeile fehlt: ${a.sub}`);
+    if (a.nameKey) assert.ok(de[a.nameKey], `Name fehlt: ${a.nameKey}`);
   }
   assert.equal(storeUrl(apps[0], true), 'https://wellapps.app/');
   assert.equal(storeUrl(apps[0], false), 'https://wellapps.app/');

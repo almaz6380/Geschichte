@@ -1,11 +1,14 @@
 import { DB } from '../data.js';
 import { esc, setTitle } from '../ui.js';
-import { getQuizProgress, getBookmarks, resetQuizProgress, resetAllData, getTheme } from '../store.js';
+import { getQuizProgress, getBookmarks, resetQuizProgress, resetAllData, getTheme, getAdFreeUntil, isAdFree, getShareDay, grantShareReward } from '../store.js';
 import { cycleTheme, themeLabel, applyTheme } from '../theme.js';
 import { showToast } from '../ui.js';
 import { APP_VERSION } from '../version.js';
 import { t, plural, getLang } from '../i18n.js';
-import { hasPrivacyOptions, showPrivacyOptions } from '../ads.js';
+import { hasPrivacyOptions, showPrivacyOptions, adFreeChanged } from '../ads.js';
+import { share } from '../share.js';
+import { today } from '../cards.js';
+import { AUF_WELLAPPS } from '../version.js';
 import { otherApps, storeUrl } from '../wellapps.js';
 
 // ⚠ Adresse der Web-Fassung, auf die die native App fuer Datenschutz und
@@ -31,7 +34,7 @@ function legalLink(de, en, label) {
 function wellAppRow(app) {
   return `<li><a class="wellapp" href="${storeUrl(app)}" target="_blank" rel="noopener">
     <img src="./icons/apps/${app.id}.webp" alt="" width="48" height="48" loading="lazy">
-    <span><span class="title">${esc(app.name)}</span><span class="sub">${esc(t(app.sub))}</span></span>
+    <span><span class="title">${esc(app.nameKey ? t(app.nameKey) : app.name)}</span><span class="sub">${esc(t(app.sub))}</span></span>
   </a></li>`;
 }
 
@@ -41,6 +44,23 @@ function bookmarkTotal() {
   return bm.epoch.filter((id) => DB.epochsById.has(id)).length
     + bm.event.filter((id) => DB.eventsById.has(id)).length
     + bm.person.filter((id) => DB.personsById.has(id)).length;
+}
+
+// „App teilen“: nur in den Store-Apps (dort gibt es Werbung, die pausieren kann).
+const SHARE_URL = 'https://almaz6380.github.io/Geschichte/get.html';
+function shareSection() {
+  if (!window.wgIsNative || AUF_WELLAPPS) return '';
+  const done = getShareDay() === today();
+  const status = isAdFree()
+    ? t('share.app.active', { time: new Date(getAdFreeUntil()).toLocaleTimeString(undefined, { hour: '2-digit', minute: '2-digit' }) })
+    : (done ? t('share.app.tomorrow') : t('share.app.sub'));
+  return `<section class="section">
+      <h2 class="section-title">${esc(t('share.app.title'))}</h2>
+      <div class="card"><div class="setting-row">
+        <span><span class="title">${esc(t('share.app.headline'))}</span><span class="sub">${esc(status)}</span></span>
+        <button type="button" class="btn btn-small btn-primary" id="more-share">${esc(t('share.app.action'))}</button>
+      </div></div>
+    </section>`;
 }
 
 export function render(el) {
@@ -90,6 +110,8 @@ export function render(el) {
       </div>
     </section>
 
+    ${shareSection()}
+
     <section class="section">
       <h2 class="section-title">${esc(t('wellapps.title'))}</h2>
       <ul class="card wellapps">${otherApps().map(wellAppRow).join('')}</ul>
@@ -132,6 +154,17 @@ export function render(el) {
     render(el);
   });
   el.querySelector('#more-ads')?.addEventListener('click', () => showPrivacyOptions());
+  el.querySelector('#more-share')?.addEventListener('click', async () => {
+    const r = await share({ title: t('app.name'), text: t('share.app.text'), url: SHARE_URL });
+    // Belohnt wird nur echtes Teilen bzw. Kopieren des Links, einmal am Tag.
+    if (r === 'cancelled' || r === 'prompt') return;
+    if (getShareDay() !== today()) {
+      grantShareReward(today());
+      adFreeChanged();
+      showToast(t('share.app.thanks'));
+    }
+    render(el);
+  });
   el.querySelector('#more-refresh')?.addEventListener('click', async () => {
     // Ohne Verbindung würde das Löschen der Caches die App bis zum nächsten Online-Gang unbrauchbar machen.
     const online = navigator.onLine && await fetch('./index.html', { cache: 'no-store' }).then((r) => r.ok, () => false);

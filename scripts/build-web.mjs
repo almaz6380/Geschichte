@@ -40,6 +40,7 @@ const DATEIEN = [
   'impressum.html',
   'privacy.html',
   'imprint.html',
+  'get.html',
 ];
 
 rmSync(OUT, { recursive: true, force: true });

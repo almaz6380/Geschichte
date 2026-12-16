@@ -185,6 +185,12 @@ const PRECACHE = [
   './icons/apps/swaply.webp',
   './icons/apps/watten.webp',
   './icons/apps/fullrep.webp',
+  './icons/apps/batak.webp',
+  './icons/apps/schach.webp',
+  './icons/apps/wormattack.webp',
+  './icons/apps/loonpop.webp',
+  './icons/apps/calcumeter.webp',
+  './icons/apps/tagebuch.webp',
 ];
 
 self.addEventListener('install', (event) => {

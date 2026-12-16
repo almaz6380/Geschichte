@@ -141,3 +141,15 @@ export function resetAllData() {
   }
   emit('reset');
 }
+
+// App teilen (seit 1.6): einmal am Ortstag 24 Stunden ohne Werbung. Belohnt wird nur das Teilen
+// selbst, nie eine Installation oder Bewertung (Store-Regeln).
+export const AD_FREE_MS = 24 * 60 * 60 * 1000;
+export function getAdFreeUntil() { const v = read('adFreeUntil', 0); return typeof v === 'number' ? v : 0; }
+export function isAdFree(now = Date.now()) { return now < getAdFreeUntil(); }
+export function getShareDay() { return read('shareDay', null); }
+export function grantShareReward(day, now = Date.now()) {
+  write('adFreeUntil', now + AD_FREE_MS);
+  write('shareDay', day);
+  emit('adfree');
+}
