@@ -265,24 +265,24 @@
     "difficulty": 2,
     "answer": 2,
     "de": {
-      "question": "Zu welchem Hafen in Mexiko fuhr die Manila-Galeone?",
+      "question": "Wie hieß die französische Kolonie, die ab 1862 im Süden Vietnams entstand?",
       "choices": [
-        "Veracruz",
-        "Havanna",
-        "Acapulco",
-        "Cartagena"
+        "Tonkin",
+        "Annam",
+        "Cochinchina",
+        "Laos"
       ],
-      "explanation": "Bis 1815 fuhr die Galeone von Manila nach Acapulco und tauschte chinesische Seide und Porzellan gegen amerikanisches Silber."
+      "explanation": "1862 musste der Nguyễn-Hof drei Südprovinzen abtreten, aus denen die Kolonie Cochinchina wurde."
     },
     "en": {
-      "question": "To which port in Mexico did the Manila galleon sail?",
+      "question": "What was the French colony created in southern Vietnam from 1862 called?",
       "choices": [
-        "Veracruz",
-        "Havana",
-        "Acapulco",
-        "Cartagena"
+        "Tonkin",
+        "Annam",
+        "Cochinchina",
+        "Laos"
       ],
-      "explanation": "Until 1815 the galleon sailed from Manila to Acapulco, trading Chinese silk and porcelain for American silver."
+      "explanation": "In 1862 the Nguyễn court had to cede three southern provinces, which became the colony of Cochinchina."
     }
   },
   {

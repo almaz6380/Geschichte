@@ -1,0 +1,730 @@
+[
+  {
+    "id": "q-asiatische-grossreiche-53",
+    "epochId": "asiatische-grossreiche",
+    "difficulty": 1,
+    "answer": 2,
+    "de": {
+      "question": "Wie heißt die japanische Stadt Edo, Sitz der Tokugawa-Shogune, heute?",
+      "choices": [
+        "Kyoto",
+        "Osaka",
+        "Tokio",
+        "Nagasaki"
+      ],
+      "explanation": "Tokugawa Ieyasu baute um die Burg Edo seine Machtbasis auf; die Stadt ist das heutige Tokio."
+    },
+    "en": {
+      "question": "What is the Japanese city of Edo, seat of the Tokugawa shoguns, called today?",
+      "choices": [
+        "Kyoto",
+        "Osaka",
+        "Tokyo",
+        "Nagasaki"
+      ],
+      "explanation": "Tokugawa Ieyasu built his power base around Edo Castle; the city is today's Tokyo."
+    }
+  },
+  {
+    "id": "q-asiatische-grossreiche-54",
+    "epochId": "asiatische-grossreiche",
+    "difficulty": 1,
+    "answer": 1,
+    "de": {
+      "question": "In welcher indischen Stadt steht das Taj Mahal?",
+      "choices": [
+        "In Delhi",
+        "In Agra",
+        "In Lahore",
+        "In Mumbai"
+      ],
+      "explanation": "Ab 1632 entstand das Mausoleum am Ufer der Yamuna in Agra."
+    },
+    "en": {
+      "question": "In which Indian city does the Taj Mahal stand?",
+      "choices": [
+        "Delhi",
+        "Agra",
+        "Lahore",
+        "Mumbai"
+      ],
+      "explanation": "From 1632 the mausoleum was built on the bank of the Yamuna in Agra."
+    }
+  },
+  {
+    "id": "q-asiatische-grossreiche-55",
+    "epochId": "asiatische-grossreiche",
+    "difficulty": 1,
+    "answer": 0,
+    "de": {
+      "question": "Für welche Frau ließ Shah Jahan das Taj Mahal errichten?",
+      "choices": [
+        "Mumtaz Mahal",
+        "Nur Jahan",
+        "Sorghaghtani Beki",
+        "Jahanara"
+      ],
+      "explanation": "Mumtaz Mahal, die Lieblingsfrau Shah Jahans, starb 1631; im Jahr darauf begann der Bau ihres Grabmals."
+    },
+    "en": {
+      "question": "For which woman did Shah Jahan build the Taj Mahal?",
+      "choices": [
+        "Mumtaz Mahal",
+        "Nur Jahan",
+        "Sorghaghtani Beki",
+        "Jahanara"
+      ],
+      "explanation": "Mumtaz Mahal, Shah Jahan's favorite wife, died in 1631; construction of her tomb began the following year."
+    }
+  },
+  {
+    "id": "q-asiatische-grossreiche-56",
+    "epochId": "asiatische-grossreiche",
+    "difficulty": 1,
+    "answer": 3,
+    "de": {
+      "question": "Welche heutige Stadt wurde unter der Joseon-Dynastie Hauptstadt Koreas?",
+      "choices": [
+        "Busan",
+        "Pjöngjang",
+        "Kaesong",
+        "Seoul"
+      ],
+      "explanation": "Yi Seong-gye verlegte die Hauptstadt nach Hanyang, dem heutigen Seoul."
+    },
+    "en": {
+      "question": "Which present-day city became the capital of Korea under the Joseon dynasty?",
+      "choices": [
+        "Busan",
+        "Pyongyang",
+        "Kaesong",
+        "Seoul"
+      ],
+      "explanation": "Yi Seong-gye moved the capital to Hanyang, today's Seoul."
+    }
+  },
+  {
+    "id": "q-asiatische-grossreiche-57",
+    "epochId": "asiatische-grossreiche",
+    "difficulty": 1,
+    "answer": 2,
+    "de": {
+      "question": "Welche Ware kaufte Großbritannien im 18. Jahrhundert in großen Mengen in China?",
+      "choices": [
+        "Kaffee",
+        "Baumwolle",
+        "Tee",
+        "Zucker"
+      ],
+      "explanation": "Großbritannien kaufte große Mengen Tee, durfte aber nur in Kanton unter strengen Regeln handeln."
+    },
+    "en": {
+      "question": "Which product did Britain buy in large quantities in China in the 18th century?",
+      "choices": [
+        "Coffee",
+        "Cotton",
+        "Tea",
+        "Sugar"
+      ],
+      "explanation": "Britain bought large amounts of tea but was allowed to trade only in Canton under strict rules."
+    }
+  },
+  {
+    "id": "q-asiatische-grossreiche-58",
+    "epochId": "asiatische-grossreiche",
+    "difficulty": 1,
+    "answer": 1,
+    "de": {
+      "question": "Welche Stadt war im 13. Jahrhundert die Hauptstadt des Mongolenreiches?",
+      "choices": [
+        "Samarkand",
+        "Karakorum",
+        "Sarai",
+        "Täbris"
+      ],
+      "explanation": "In Karakorum in der heutigen Mongolei residierten die Großkhane, bevor Kublai Khan nach China übersiedelte."
+    },
+    "en": {
+      "question": "Which city was the capital of the Mongol Empire in the 13th century?",
+      "choices": [
+        "Samarkand",
+        "Karakorum",
+        "Sarai",
+        "Tabriz"
+      ],
+      "explanation": "The Great Khans resided in Karakorum in present-day Mongolia before Kublai Khan moved to China."
+    }
+  },
+  {
+    "id": "q-asiatische-grossreiche-59",
+    "epochId": "asiatische-grossreiche",
+    "difficulty": 1,
+    "answer": 0,
+    "de": {
+      "question": "Gegen wen sollte die unter den Ming ausgebaute Große Mauer vor allem schützen?",
+      "choices": [
+        "Gegen die Mongolen",
+        "Gegen die Japaner",
+        "Gegen die Europäer",
+        "Gegen die Koreaner"
+      ],
+      "explanation": "Nachdem Altan Khan 1550 bis vor Peking vorgedrungen war, verstärkten die Ming die Befestigungen gegen die Mongolen."
+    },
+    "en": {
+      "question": "Against whom was the Great Wall, expanded under the Ming, mainly meant to protect?",
+      "choices": [
+        "The Mongols",
+        "The Japanese",
+        "The Europeans",
+        "The Koreans"
+      ],
+      "explanation": "After Altan Khan advanced to the gates of Beijing in 1550, the Ming strengthened the fortifications against the Mongols."
+    }
+  },
+  {
+    "id": "q-asiatische-grossreiche-60",
+    "epochId": "asiatische-grossreiche",
+    "difficulty": 1,
+    "answer": 3,
+    "de": {
+      "question": "Welche Waffe gilt als Symbol der japanischen Samurai?",
+      "choices": [
+        "Der Bogen",
+        "Die Lanze",
+        "Die Armbrust",
+        "Das Schwert"
+      ],
+      "explanation": "Das Schwert, das Katana, war das wichtigste Zeichen des Kriegerstandes der Samurai."
+    },
+    "en": {
+      "question": "Which weapon is considered the symbol of the Japanese samurai?",
+      "choices": [
+        "The bow",
+        "The spear",
+        "The crossbow",
+        "The sword"
+      ],
+      "explanation": "The sword, the katana, was the chief emblem of the samurai warrior class."
+    }
+  },
+  {
+    "id": "q-asiatische-grossreiche-61",
+    "epochId": "asiatische-grossreiche",
+    "difficulty": 1,
+    "answer": 2,
+    "de": {
+      "question": "In welchem heutigen Land lag das Kerngebiet des Safawidenreiches?",
+      "choices": [
+        "In der Türkei",
+        "In Indien",
+        "Im Iran",
+        "In Ägypten"
+      ],
+      "explanation": "Ismail I. unterwarf ab 1501 ganz Iran; seine Hauptstädte waren Täbris und später Isfahan."
+    },
+    "en": {
+      "question": "In which present-day country was the heartland of the Safavid Empire?",
+      "choices": [
+        "Turkey",
+        "India",
+        "Iran",
+        "Egypt"
+      ],
+      "explanation": "From 1501 Ismail I conquered all of Iran; his capitals were Tabriz and later Isfahan."
+    }
+  },
+  {
+    "id": "q-asiatische-grossreiche-62",
+    "epochId": "asiatische-grossreiche",
+    "difficulty": 2,
+    "answer": 1,
+    "de": {
+      "question": "Welche heutige Stadt machte Kublai Khan als Dadu zur Hauptstadt?",
+      "choices": [
+        "Nanjing",
+        "Peking",
+        "Shanghai",
+        "Xi'an"
+      ],
+      "explanation": "Kublai machte Dadu, das heutige Peking, zur Hauptstadt seiner Yuan-Dynastie."
+    },
+    "en": {
+      "question": "Which present-day city did Kublai Khan make his capital under the name Dadu?",
+      "choices": [
+        "Nanjing",
+        "Beijing",
+        "Shanghai",
+        "Xi'an"
+      ],
+      "explanation": "Kublai made Dadu, today's Beijing, the capital of his Yuan dynasty."
+    }
+  },
+  {
+    "id": "q-asiatische-grossreiche-63",
+    "epochId": "asiatische-grossreiche",
+    "difficulty": 2,
+    "answer": 0,
+    "de": {
+      "question": "Wer gründete 1368 die Ming-Dynastie?",
+      "choices": [
+        "Zhu Yuanzhang",
+        "Kublai Khan",
+        "Zhu Di",
+        "Li Zicheng"
+      ],
+      "explanation": "Zhu Yuanzhang setzte sich im Aufstand der Roten Turbane durch und rief 1368 in Nanjing die Ming-Dynastie aus."
+    },
+    "en": {
+      "question": "Who founded the Ming dynasty in 1368?",
+      "choices": [
+        "Zhu Yuanzhang",
+        "Kublai Khan",
+        "Zhu Di",
+        "Li Zicheng"
+      ],
+      "explanation": "Zhu Yuanzhang prevailed in the Red Turban Rebellion and proclaimed the Ming dynasty in Nanjing in 1368."
+    }
+  },
+  {
+    "id": "q-asiatische-grossreiche-64",
+    "epochId": "asiatische-grossreiche",
+    "difficulty": 2,
+    "answer": 3,
+    "de": {
+      "question": "Welcher Ming-Kaiser ließ ab 1406 die Verbotene Stadt in Peking bauen?",
+      "choices": [
+        "Hongwu",
+        "Kangxi",
+        "Qianlong",
+        "Yongle"
+      ],
+      "explanation": "Der Yongle-Kaiser wollte die Hauptstadt näher an die Nordgrenze rücken und ließ den Palastbezirk bis 1420 errichten."
+    },
+    "en": {
+      "question": "Which Ming emperor had the Forbidden City in Beijing built from 1406?",
+      "choices": [
+        "Hongwu",
+        "Kangxi",
+        "Qianlong",
+        "Yongle"
+      ],
+      "explanation": "The Yongle Emperor wanted the capital closer to the northern frontier and had the palace complex completed by 1420."
+    }
+  },
+  {
+    "id": "q-asiatische-grossreiche-65",
+    "epochId": "asiatische-grossreiche",
+    "difficulty": 2,
+    "answer": 2,
+    "de": {
+      "question": "Welcher koreanische Admiral setzte im Imjin-Krieg gepanzerte Schildkrötenschiffe ein?",
+      "choices": [
+        "Yi Seong-gye",
+        "Sejong",
+        "Yi Sun-sin",
+        "Toyotomi Hideyoshi"
+      ],
+      "explanation": "Admiral Yi Sun-sin unterbrach mit seinen Schiffen den japanischen Nachschub und wurde zum Nationalhelden Koreas."
+    },
+    "en": {
+      "question": "Which Korean admiral used armored turtle ships in the Imjin War?",
+      "choices": [
+        "Yi Seong-gye",
+        "Sejong",
+        "Yi Sun-sin",
+        "Toyotomi Hideyoshi"
+      ],
+      "explanation": "Admiral Yi Sun-sin cut Japanese supply lines with his ships and became a national hero of Korea."
+    }
+  },
+  {
+    "id": "q-asiatische-grossreiche-66",
+    "epochId": "asiatische-grossreiche",
+    "difficulty": 2,
+    "answer": 1,
+    "de": {
+      "question": "Wo schlugen mongolische Heere im April 1241 ein schlesisch-polnisches Aufgebot?",
+      "choices": [
+        "Bei Tannenberg",
+        "Bei Liegnitz",
+        "Bei Kiew",
+        "Bei Wien"
+      ],
+      "explanation": "Im April 1241 siegten die Mongolen bei Liegnitz in Schlesien und kurz darauf über das ungarische Heer."
+    },
+    "en": {
+      "question": "Where did Mongol armies defeat a Silesian-Polish force in April 1241?",
+      "choices": [
+        "At Tannenberg",
+        "At Legnica",
+        "At Kyiv",
+        "At Vienna"
+      ],
+      "explanation": "In April 1241 the Mongols won at Legnica in Silesia and shortly afterward defeated the Hungarian army."
+    }
+  },
+  {
+    "id": "q-asiatische-grossreiche-67",
+    "epochId": "asiatische-grossreiche",
+    "difficulty": 2,
+    "answer": 0,
+    "de": {
+      "question": "Woher stammt der Name Tamerlan für den Eroberer Timur?",
+      "choices": [
+        "Von seinem Hinken nach einer Verletzung",
+        "Von seiner Heimatstadt",
+        "Von seinem Vater",
+        "Von einem Berg in Zentralasien"
+      ],
+      "explanation": "Timur hinkte wegen einer Verletzung; „Timur der Lahme“ wurde in Europa zu Tamerlan."
+    },
+    "en": {
+      "question": "Where does the name Tamerlane for the conqueror Timur come from?",
+      "choices": [
+        "From his limp after an injury",
+        "From his hometown",
+        "From his father",
+        "From a mountain in Central Asia"
+      ],
+      "explanation": "Timur limped because of an injury; \"Timur the Lame\" became Tamerlane in Europe."
+    }
+  },
+  {
+    "id": "q-asiatische-grossreiche-68",
+    "epochId": "asiatische-grossreiche",
+    "difficulty": 2,
+    "answer": 3,
+    "de": {
+      "question": "Was konnte der Großmogul Akbar, obwohl er Gelehrte förderte, nie?",
+      "choices": [
+        "Reiten",
+        "Kämpfen",
+        "Persisch sprechen",
+        "Lesen"
+      ],
+      "explanation": "Akbar lernte nie lesen, ließ sich aber Bücher vorlesen und sammelte eine große Bibliothek."
+    },
+    "en": {
+      "question": "What was the Mughal emperor Akbar, despite supporting scholars, never able to do?",
+      "choices": [
+        "Ride",
+        "Fight",
+        "Speak Persian",
+        "Read"
+      ],
+      "explanation": "Akbar never learned to read, but he had books read aloud to him and collected a large library."
+    }
+  },
+  {
+    "id": "q-asiatische-grossreiche-69",
+    "epochId": "asiatische-grossreiche",
+    "difficulty": 2,
+    "answer": 2,
+    "de": {
+      "question": "Wer setzte Shah Jahan bis zu dessen Tod im Fort von Agra fest?",
+      "choices": [
+        "Sein Vater Jahangir",
+        "Akbar",
+        "Sein Sohn Aurangzeb",
+        "Babur"
+      ],
+      "explanation": "Aurangzeb siegte 1658 im Thronkampf über seine Brüder und ließ seinen Vater in Agra festsetzen."
+    },
+    "en": {
+      "question": "Who confined Shah Jahan in the fort of Agra until his death?",
+      "choices": [
+        "His father Jahangir",
+        "Akbar",
+        "His son Aurangzeb",
+        "Babur"
+      ],
+      "explanation": "Aurangzeb won the struggle for the throne against his brothers in 1658 and confined his father in Agra."
+    }
+  },
+  {
+    "id": "q-asiatische-grossreiche-70",
+    "epochId": "asiatische-grossreiche",
+    "difficulty": 2,
+    "answer": 1,
+    "de": {
+      "question": "Welche Theaterform blühte in der Genroku-Zeit in den japanischen Städten auf?",
+      "choices": [
+        "Oper",
+        "Kabuki",
+        "Commedia dell’arte",
+        "Schattenspiel"
+      ],
+      "explanation": "Chikamatsu Monzaemon schrieb Stücke für Puppentheater und Kabuki, die das städtische Publikum begeisterten."
+    },
+    "en": {
+      "question": "Which form of theater flourished in Japanese cities in the Genroku era?",
+      "choices": [
+        "Opera",
+        "Kabuki",
+        "Commedia dell'arte",
+        "Shadow play"
+      ],
+      "explanation": "Chikamatsu Monzaemon wrote plays for puppet theater and kabuki that delighted urban audiences."
+    }
+  },
+  {
+    "id": "q-asiatische-grossreiche-71",
+    "epochId": "asiatische-grossreiche",
+    "difficulty": 2,
+    "answer": 0,
+    "de": {
+      "question": "Welche Ehrbezeugung führte Lord Macartney 1793 vor dem Kaiser Qianlong nicht vollständig aus?",
+      "choices": [
+        "Den Kotau",
+        "Den Handkuss",
+        "Den Fahneneid",
+        "Den Ritterschlag"
+      ],
+      "explanation": "Macartney beugte statt des vollen Kotaus, des Niederwerfens mit Stirn am Boden, nur ein Knie."
+    },
+    "en": {
+      "question": "Which act of homage did Lord Macartney not fully perform before the Qianlong Emperor in 1793?",
+      "choices": [
+        "The kowtow",
+        "The hand kiss",
+        "The oath to the flag",
+        "The knighting ceremony"
+      ],
+      "explanation": "Instead of the full kowtow, prostrating with the forehead to the ground, Macartney only bent one knee."
+    }
+  },
+  {
+    "id": "q-asiatische-grossreiche-72",
+    "epochId": "asiatische-grossreiche",
+    "difficulty": 3,
+    "answer": 3,
+    "de": {
+      "question": "Welches Minarett in Delhi ließ Qutb ud-Din Aibak beginnen?",
+      "choices": [
+        "Das Minarett von Dschām",
+        "Den Galata-Turm",
+        "Die Giralda",
+        "Den Qutb Minar"
+      ],
+      "explanation": "Qutb ud-Din Aibak ließ in Delhi die Moschee Quwwat al-Islam und das Minarett Qutb Minar beginnen."
+    },
+    "en": {
+      "question": "Which minaret in Delhi did Qutb ud-Din Aibak begin?",
+      "choices": [
+        "The Minaret of Jam",
+        "The Galata Tower",
+        "The Giralda",
+        "The Qutb Minar"
+      ],
+      "explanation": "Qutb ud-Din Aibak began the Quwwat al-Islam mosque and the Qutb Minar minaret in Delhi."
+    }
+  },
+  {
+    "id": "q-asiatische-grossreiche-73",
+    "epochId": "asiatische-grossreiche",
+    "difficulty": 3,
+    "answer": 2,
+    "de": {
+      "question": "Welche indische Stadt plünderte Timur 1398?",
+      "choices": [
+        "Agra",
+        "Calicut",
+        "Delhi",
+        "Hampi"
+      ],
+      "explanation": "Timurs Heere eroberten Persien, schlugen die Goldene Horde und plünderten 1398 Delhi."
+    },
+    "en": {
+      "question": "Which Indian city did Timur sack in 1398?",
+      "choices": [
+        "Agra",
+        "Calicut",
+        "Delhi",
+        "Hampi"
+      ],
+      "explanation": "Timur's armies conquered Persia, defeated the Golden Horde and sacked Delhi in 1398."
+    }
+  },
+  {
+    "id": "q-asiatische-grossreiche-74",
+    "epochId": "asiatische-grossreiche",
+    "difficulty": 3,
+    "answer": 1,
+    "de": {
+      "question": "Wo wird der erhaltene Band des koreanischen Buches Jikji von 1377 heute aufbewahrt?",
+      "choices": [
+        "Im Nationalmuseum Seoul",
+        "In der Französischen Nationalbibliothek",
+        "In der Bibliothek des Vatikans",
+        "Im British Museum"
+      ],
+      "explanation": "Vom Jikji ist nur der zweite Band erhalten; er liegt heute in der Französischen Nationalbibliothek in Paris."
+    },
+    "en": {
+      "question": "Where is the surviving volume of the Korean book Jikji from 1377 kept today?",
+      "choices": [
+        "In the National Museum in Seoul",
+        "In the National Library of France",
+        "In the Vatican Library",
+        "In the British Museum"
+      ],
+      "explanation": "Only the second volume of Jikji survives; it is held today in the National Library of France in Paris."
+    }
+  },
+  {
+    "id": "q-asiatische-grossreiche-75",
+    "epochId": "asiatische-grossreiche",
+    "difficulty": 3,
+    "answer": 0,
+    "de": {
+      "question": "Aus wie vielen Buchstaben bestand die koreanische Schrift Hangeul ursprünglich?",
+      "choices": [
+        "28",
+        "24",
+        "32",
+        "50"
+      ],
+      "explanation": "König Sejong ließ 1443 eine Schrift mit ursprünglich 28 Buchstaben entwickeln; heute werden 24 verwendet."
+    },
+    "en": {
+      "question": "How many letters did the Korean alphabet Hangul originally have?",
+      "choices": [
+        "28",
+        "24",
+        "32",
+        "50"
+      ],
+      "explanation": "In 1443 King Sejong had an alphabet of originally 28 letters created; 24 are used today."
+    }
+  },
+  {
+    "id": "q-asiatische-grossreiche-76",
+    "epochId": "asiatische-grossreiche",
+    "difficulty": 3,
+    "answer": 3,
+    "de": {
+      "question": "Welcher Aufstand von 1637 bestärkte die Tokugawa darin, Japan nach außen abzuschließen?",
+      "choices": [
+        "Der Ōnin-Krieg",
+        "Der Genpei-Krieg",
+        "Der Aufstand der Roten Turbane",
+        "Der Aufstand christlicher Bauern in Shimabara"
+      ],
+      "explanation": "Nach dem blutig niedergeschlagenen Aufstand in Shimabara fürchteten die Shogune christlichen Einfluss noch mehr."
+    },
+    "en": {
+      "question": "Which uprising of 1637 strengthened the Tokugawa in their decision to close Japan to the outside?",
+      "choices": [
+        "The Ōnin War",
+        "The Genpei War",
+        "The Red Turban Rebellion",
+        "The rebellion of Christian peasants at Shimabara"
+      ],
+      "explanation": "After the bloodily crushed rebellion at Shimabara, the shoguns feared Christian influence even more."
+    }
+  },
+  {
+    "id": "q-asiatische-grossreiche-77",
+    "epochId": "asiatische-grossreiche",
+    "difficulty": 3,
+    "answer": 2,
+    "de": {
+      "question": "Welcher Ming-General öffnete 1644 den Mandschu den Pass von Shanhaiguan?",
+      "choices": [
+        "Li Zicheng",
+        "Qi Jiguang",
+        "Wu Sangui",
+        "Zheng He"
+      ],
+      "explanation": "Nachdem Li Zicheng Peking erobert hatte, ließ Wu Sangui die Mandschu durch den Pass, die Li vertrieben."
+    },
+    "en": {
+      "question": "Which Ming general opened the Shanhai Pass to the Manchus in 1644?",
+      "choices": [
+        "Li Zicheng",
+        "Qi Jiguang",
+        "Wu Sangui",
+        "Zheng He"
+      ],
+      "explanation": "After Li Zicheng had taken Beijing, Wu Sangui let the Manchus through the pass, and they drove Li out."
+    }
+  },
+  {
+    "id": "q-asiatische-grossreiche-78",
+    "epochId": "asiatische-grossreiche",
+    "difficulty": 3,
+    "answer": 1,
+    "de": {
+      "question": "In welcher Sprache wurde der verbindliche Text des Vertrags von Nertschinsk 1689 abgefasst?",
+      "choices": [
+        "In Russisch",
+        "In Latein",
+        "In Chinesisch",
+        "In Französisch"
+      ],
+      "explanation": "Jesuiten dienten als Dolmetscher, und der verbindliche Vertragstext wurde in Latein abgefasst."
+    },
+    "en": {
+      "question": "In which language was the binding text of the Treaty of Nerchinsk of 1689 written?",
+      "choices": [
+        "Russian",
+        "Latin",
+        "Chinese",
+        "French"
+      ],
+      "explanation": "Jesuits served as interpreters, and the binding text of the treaty was written in Latin."
+    }
+  },
+  {
+    "id": "q-asiatische-grossreiche-79",
+    "epochId": "asiatische-grossreiche",
+    "difficulty": 3,
+    "answer": 0,
+    "de": {
+      "question": "Warum dankte Kaiser Qianlong 1796 ab?",
+      "choices": [
+        "Um nicht länger als sein Großvater Kangxi zu regieren",
+        "Weil er einen Krieg verloren hatte",
+        "Weil die Briten es verlangten",
+        "Weil er erblindet war"
+      ],
+      "explanation": "Qianlong wollte nicht länger auf dem Thron sitzen als Kangxi; die Macht behielt er aber bis zu seinem Tod."
+    },
+    "en": {
+      "question": "Why did the Qianlong Emperor abdicate in 1796?",
+      "choices": [
+        "So as not to reign longer than his grandfather Kangxi",
+        "Because he had lost a war",
+        "Because the British demanded it",
+        "Because he had gone blind"
+      ],
+      "explanation": "Qianlong did not want to reign longer than Kangxi, but he kept real power until his death."
+    }
+  },
+  {
+    "id": "q-asiatische-grossreiche-80",
+    "epochId": "asiatische-grossreiche",
+    "difficulty": 3,
+    "answer": 3,
+    "de": {
+      "question": "Wer führte bei Sekigahara 1600 die Armee des Westens gegen Tokugawa Ieyasu?",
+      "choices": [
+        "Oda Nobunaga",
+        "Toyotomi Hideyoshi",
+        "Minamoto no Yoritomo",
+        "Ishida Mitsunari"
+      ],
+      "explanation": "Die Armee des Westens unter Ishida Mitsunari unterlag, als mehrere Fürsten während der Schlacht die Seiten wechselten."
+    },
+    "en": {
+      "question": "Who led the Western Army against Tokugawa Ieyasu at Sekigahara in 1600?",
+      "choices": [
+        "Oda Nobunaga",
+        "Toyotomi Hideyoshi",
+        "Minamoto no Yoritomo",
+        "Ishida Mitsunari"
+      ],
+      "explanation": "The Western Army under Ishida Mitsunari lost when several lords switched sides during the battle."
+    }
+  }
+]

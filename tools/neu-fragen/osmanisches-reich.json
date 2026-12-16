@@ -1,0 +1,730 @@
+[
+  {
+    "id": "q-osmanisches-reich-53",
+    "epochId": "osmanisches-reich",
+    "difficulty": 1,
+    "answer": 1,
+    "de": {
+      "question": "Aus welchem Land stammte der Kaffee, der im 16. Jahrhundert in Istanbul in Mode kam?",
+      "choices": [
+        "Aus Brasilien",
+        "Aus dem Jemen",
+        "Aus Indien",
+        "Aus China"
+      ],
+      "explanation": "Kaffee kam aus dem Jemen und war zunächst bei Sufis beliebt, die mit ihm nächtliche Andachten durchwachten."
+    },
+    "en": {
+      "question": "From which country did the coffee that became fashionable in Istanbul in the 16th century come?",
+      "choices": [
+        "Brazil",
+        "Yemen",
+        "India",
+        "China"
+      ],
+      "explanation": "Coffee came from Yemen and was first popular among Sufis, who used it to stay awake during night devotions."
+    }
+  },
+  {
+    "id": "q-osmanisches-reich-54",
+    "epochId": "osmanisches-reich",
+    "difficulty": 1,
+    "answer": 0,
+    "de": {
+      "question": "Gegen welches Königreich siegte Süleyman 1526 in der Schlacht bei Mohács?",
+      "choices": [
+        "Gegen Ungarn",
+        "Gegen Polen",
+        "Gegen Venedig",
+        "Gegen Serbien"
+      ],
+      "explanation": "Bei Mohács an der Donau schlugen die Osmanen das Heer König Ludwigs II. von Ungarn, der auf der Flucht ertrank."
+    },
+    "en": {
+      "question": "Which kingdom did Suleiman defeat at the Battle of Mohács in 1526?",
+      "choices": [
+        "Hungary",
+        "Poland",
+        "Venice",
+        "Serbia"
+      ],
+      "explanation": "At Mohács on the Danube the Ottomans defeated the army of King Louis II of Hungary, who drowned while fleeing."
+    }
+  },
+  {
+    "id": "q-osmanisches-reich-55",
+    "epochId": "osmanisches-reich",
+    "difficulty": 1,
+    "answer": 3,
+    "de": {
+      "question": "Wer siegte 1571 in der Seeschlacht von Lepanto?",
+      "choices": [
+        "Die osmanische Flotte",
+        "Die englische Flotte",
+        "Die Flotte Frankreichs",
+        "Die Flotte der Heiligen Liga"
+      ],
+      "explanation": "Die Flotte der Heiligen Liga aus Spanien, Venedig und dem Papst besiegte 1571 die osmanische Flotte im Golf von Patras."
+    },
+    "en": {
+      "question": "Who won the naval Battle of Lepanto in 1571?",
+      "choices": [
+        "The Ottoman fleet",
+        "The English fleet",
+        "The French fleet",
+        "The fleet of the Holy League"
+      ],
+      "explanation": "The fleet of the Holy League of Spain, Venice and the pope defeated the Ottoman fleet in the Gulf of Patras in 1571."
+    }
+  },
+  {
+    "id": "q-osmanisches-reich-56",
+    "epochId": "osmanisches-reich",
+    "difficulty": 1,
+    "answer": 2,
+    "de": {
+      "question": "Welcher englische Dichter unterstützte die Griechen in ihrem Unabhängigkeitskrieg gegen die Osmanen?",
+      "choices": [
+        "William Shakespeare",
+        "Charles Dickens",
+        "Lord Byron",
+        "John Milton"
+      ],
+      "explanation": "Europäische Philhellenen wie Lord Byron unterstützten die griechischen Aufständischen."
+    },
+    "en": {
+      "question": "Which English poet supported the Greeks in their war of independence against the Ottomans?",
+      "choices": [
+        "William Shakespeare",
+        "Charles Dickens",
+        "Lord Byron",
+        "John Milton"
+      ],
+      "explanation": "European philhellenes such as Lord Byron supported the Greek insurgents."
+    }
+  },
+  {
+    "id": "q-osmanisches-reich-57",
+    "epochId": "osmanisches-reich",
+    "difficulty": 1,
+    "answer": 1,
+    "de": {
+      "question": "Wie nennt man die osmanische Reformzeit, die 1839 mit dem Edikt von Gülhane begann?",
+      "choices": [
+        "Tulpenzeit",
+        "Tanzimat",
+        "Sultanat der Frauen",
+        "Interregnum"
+      ],
+      "explanation": "Die Tanzimat, die „Neuordnungen“, sollten das Reich mit Reformen in Verwaltung, Recht und Heer modernisieren."
+    },
+    "en": {
+      "question": "What is the Ottoman reform period that began with the Edict of Gülhane in 1839 called?",
+      "choices": [
+        "Tulip Era",
+        "Tanzimat",
+        "Sultanate of Women",
+        "Interregnum"
+      ],
+      "explanation": "The Tanzimat, the \"reorganizations,\" aimed to modernize the empire through reforms of administration, law and the army."
+    }
+  },
+  {
+    "id": "q-osmanisches-reich-58",
+    "epochId": "osmanisches-reich",
+    "difficulty": 1,
+    "answer": 0,
+    "de": {
+      "question": "In welcher Stadt bildete Mustafa Kemals Nationalbewegung nach dem Ersten Weltkrieg eine Gegenregierung?",
+      "choices": [
+        "In Ankara",
+        "In Istanbul",
+        "In Izmir",
+        "In Bursa"
+      ],
+      "explanation": "Während die Alliierten Istanbul besetzt hielten, bildete die Nationalbewegung in Ankara eine Gegenregierung."
+    },
+    "en": {
+      "question": "In which city did Mustafa Kemal's national movement form a rival government after World War I?",
+      "choices": [
+        "Ankara",
+        "Istanbul",
+        "Izmir",
+        "Bursa"
+      ],
+      "explanation": "While the Allies occupied Istanbul, the national movement formed a rival government in Ankara."
+    }
+  },
+  {
+    "id": "q-osmanisches-reich-59",
+    "epochId": "osmanisches-reich",
+    "difficulty": 1,
+    "answer": 3,
+    "de": {
+      "question": "Welche Macht annektierte 1783 das Krimkhanat?",
+      "choices": [
+        "Österreich",
+        "Polen-Litauen",
+        "Persien",
+        "Russland"
+      ],
+      "explanation": "Nach dem Frieden von Küçük Kaynarca war das Krimkhanat unabhängig, wurde aber schon 1783 von Russland annektiert."
+    },
+    "en": {
+      "question": "Which power annexed the Crimean Khanate in 1783?",
+      "choices": [
+        "Austria",
+        "Poland-Lithuania",
+        "Persia",
+        "Russia"
+      ],
+      "explanation": "After the Treaty of Küçük Kaynarca the Crimean Khanate was independent, but Russia annexed it as early as 1783."
+    }
+  },
+  {
+    "id": "q-osmanisches-reich-60",
+    "epochId": "osmanisches-reich",
+    "difficulty": 1,
+    "answer": 2,
+    "de": {
+      "question": "Womit durchbrachen die Osmanen 1453 die Mauern Konstantinopels?",
+      "choices": [
+        "Mit griechischem Feuer",
+        "Mit Rammböcken aus Eisen",
+        "Mit riesigen Kanonen",
+        "Mit Kriegselefanten"
+      ],
+      "explanation": "Nach fast zwei Monaten Belagerung brachen die Osmanen mit Hilfe riesiger Kanonen in die Stadt ein."
+    },
+    "en": {
+      "question": "With what did the Ottomans break through the walls of Constantinople in 1453?",
+      "choices": [
+        "Greek fire",
+        "Iron battering rams",
+        "Huge cannons",
+        "War elephants"
+      ],
+      "explanation": "After almost two months of siege, the Ottomans broke into the city with the help of huge cannons."
+    }
+  },
+  {
+    "id": "q-osmanisches-reich-61",
+    "epochId": "osmanisches-reich",
+    "difficulty": 1,
+    "answer": 1,
+    "de": {
+      "question": "Wie hieß der höchste Minister des Sultans?",
+      "choices": [
+        "Kalif",
+        "Großwesir",
+        "Pascha von Ägypten",
+        "Scheich ül-Islam"
+      ],
+      "explanation": "Der Großwesir leitete die Regierung und den Reichsrat im Namen des Sultans."
+    },
+    "en": {
+      "question": "What was the title of the sultan's highest minister?",
+      "choices": [
+        "Caliph",
+        "Grand vizier",
+        "Pasha of Egypt",
+        "Sheikh ul-Islam"
+      ],
+      "explanation": "The grand vizier led the government and the imperial council in the sultan's name."
+    }
+  },
+  {
+    "id": "q-osmanisches-reich-62",
+    "epochId": "osmanisches-reich",
+    "difficulty": 2,
+    "answer": 0,
+    "de": {
+      "question": "Welcher polnische König führte 1683 das Entsatzheer an, das die Belagerung Wiens beendete?",
+      "choices": [
+        "Jan III. Sobieski",
+        "Stanisław August Poniatowski",
+        "Sigismund III.",
+        "Władysław II. Jagiełło"
+      ],
+      "explanation": "Am 12. September 1683 schlug ein Heer unter Jan III. Sobieski die Belagerer; Wien war gerettet."
+    },
+    "en": {
+      "question": "Which Polish king led the relief army that ended the siege of Vienna in 1683?",
+      "choices": [
+        "John III Sobieski",
+        "Stanisław August Poniatowski",
+        "Sigismund III",
+        "Władysław II Jagiełło"
+      ],
+      "explanation": "On September 12, 1683, an army under John III Sobieski defeated the besiegers, and Vienna was saved."
+    }
+  },
+  {
+    "id": "q-osmanisches-reich-63",
+    "epochId": "osmanisches-reich",
+    "difficulty": 2,
+    "answer": 3,
+    "de": {
+      "question": "Welcher Großwesir führte 1683 die Belagerung Wiens?",
+      "choices": [
+        "Midhat Pascha",
+        "Sokollu Mehmed Pascha",
+        "Damad İbrahim Pascha",
+        "Kara Mustafa"
+      ],
+      "explanation": "Großwesir Kara Mustafa schloss Wien im Juli 1683 mit rund 150.000 Mann ein."
+    },
+    "en": {
+      "question": "Which grand vizier led the siege of Vienna in 1683?",
+      "choices": [
+        "Midhat Pasha",
+        "Sokollu Mehmed Pasha",
+        "Damat Ibrahim Pasha",
+        "Kara Mustafa"
+      ],
+      "explanation": "Grand Vizier Kara Mustafa surrounded Vienna in July 1683 with about 150,000 men."
+    }
+  },
+  {
+    "id": "q-osmanisches-reich-64",
+    "epochId": "osmanisches-reich",
+    "difficulty": 2,
+    "answer": 2,
+    "de": {
+      "question": "Unter welchem Namen war Hürrem Sultan, die Frau Süleymans, in Europa bekannt?",
+      "choices": [
+        "Kösem",
+        "Theodora",
+        "Roxelane",
+        "Mihrimah"
+      ],
+      "explanation": "Hürrem stammte aus dem damals polnischen Ruthenien und wurde in Europa Roxelane genannt."
+    },
+    "en": {
+      "question": "By what name was Hürrem Sultan, Suleiman's wife, known in Europe?",
+      "choices": [
+        "Kösem",
+        "Theodora",
+        "Roxelana",
+        "Mihrimah"
+      ],
+      "explanation": "Hürrem came from Ruthenia, then part of Poland, and was called Roxelana in Europe."
+    }
+  },
+  {
+    "id": "q-osmanisches-reich-65",
+    "epochId": "osmanisches-reich",
+    "difficulty": 2,
+    "answer": 1,
+    "de": {
+      "question": "Wie hieß der Reichsrat, der im Topkapı-Palast tagte?",
+      "choices": [
+        "Sejm",
+        "Diwan",
+        "Medrese",
+        "Millet"
+      ],
+      "explanation": "Im äußeren Bereich des Topkapı-Palastes tagte der Diwan, der Reichsrat des Osmanischen Reiches."
+    },
+    "en": {
+      "question": "What was the imperial council that met in the Topkapı Palace called?",
+      "choices": [
+        "Sejm",
+        "Divan",
+        "Medrese",
+        "Millet"
+      ],
+      "explanation": "The Divan, the imperial council of the Ottoman Empire, met in the outer part of the Topkapı Palace."
+    }
+  },
+  {
+    "id": "q-osmanisches-reich-66",
+    "epochId": "osmanisches-reich",
+    "difficulty": 2,
+    "answer": 0,
+    "de": {
+      "question": "Welche Stadt besetzten die Osmanen 1354 als ersten festen Stützpunkt in Europa?",
+      "choices": [
+        "Gallipoli",
+        "Edirne",
+        "Saloniki",
+        "Sofia"
+      ],
+      "explanation": "Als 1354 ein Erdbeben die Mauern von Gallipoli zerstörte, besetzte Orhans Sohn Süleyman Pascha die Stadt."
+    },
+    "en": {
+      "question": "Which city did the Ottomans occupy in 1354 as their first permanent foothold in Europe?",
+      "choices": [
+        "Gallipoli",
+        "Edirne",
+        "Thessaloniki",
+        "Sofia"
+      ],
+      "explanation": "When an earthquake destroyed the walls of Gallipoli in 1354, Orhan's son Süleyman Pasha occupied the town."
+    }
+  },
+  {
+    "id": "q-osmanisches-reich-67",
+    "epochId": "osmanisches-reich",
+    "difficulty": 2,
+    "answer": 3,
+    "de": {
+      "question": "Welchen Beinamen trug Sultan Bayezid I. wegen seiner schnellen Feldzüge?",
+      "choices": [
+        "Der Eroberer",
+        "Der Prächtige",
+        "Der Gestrenge",
+        "Der Blitz"
+      ],
+      "explanation": "Bayezid I. wurde wegen seiner schnellen Feldzüge „der Blitz“ genannt; 1402 unterlag er Timur bei Ankara."
+    },
+    "en": {
+      "question": "What nickname did Sultan Bayezid I have because of his rapid campaigns?",
+      "choices": [
+        "The Conqueror",
+        "The Magnificent",
+        "The Grim",
+        "The Thunderbolt"
+      ],
+      "explanation": "Bayezid I was called \"the Thunderbolt\" for his rapid campaigns; in 1402 he was defeated by Timur at Ankara."
+    }
+  },
+  {
+    "id": "q-osmanisches-reich-68",
+    "epochId": "osmanisches-reich",
+    "difficulty": 2,
+    "answer": 2,
+    "de": {
+      "question": "Welche Mittelmeerinsel eroberte Süleyman der Prächtige 1522?",
+      "choices": [
+        "Zypern",
+        "Malta",
+        "Rhodos",
+        "Kreta"
+      ],
+      "explanation": "Süleyman eroberte Belgrad, Rhodos und weite Teile Ungarns; auf Rhodos mussten die Johanniter weichen."
+    },
+    "en": {
+      "question": "Which Mediterranean island did Suleiman the Magnificent conquer in 1522?",
+      "choices": [
+        "Cyprus",
+        "Malta",
+        "Rhodes",
+        "Crete"
+      ],
+      "explanation": "Suleiman conquered Belgrade, Rhodes and much of Hungary; on Rhodes the Knights of St. John had to give way."
+    }
+  },
+  {
+    "id": "q-osmanisches-reich-69",
+    "epochId": "osmanisches-reich",
+    "difficulty": 2,
+    "answer": 1,
+    "de": {
+      "question": "Auf welchem Weg kam der Baumeister Sinan in den Dienst des Sultans?",
+      "choices": [
+        "Als Kaufmann aus Venedig",
+        "Über die Knabenlese",
+        "Als Kriegsgefangener aus Persien",
+        "Als Sohn eines Großwesirs"
+      ],
+      "explanation": "Sinan stammte aus einer christlichen Familie in Mittelanatolien und kam über die Knabenlese in den Dienst des Sultans."
+    },
+    "en": {
+      "question": "How did the architect Sinan enter the sultan's service?",
+      "choices": [
+        "As a merchant from Venice",
+        "Through the devshirme levy",
+        "As a prisoner of war from Persia",
+        "As the son of a grand vizier"
+      ],
+      "explanation": "Sinan came from a Christian family in central Anatolia and entered the sultan's service through the devshirme."
+    }
+  },
+  {
+    "id": "q-osmanisches-reich-70",
+    "epochId": "osmanisches-reich",
+    "difficulty": 2,
+    "answer": 0,
+    "de": {
+      "question": "Welcher Feldherr besiegte die Osmanen 1697 bei Zenta?",
+      "choices": [
+        "Prinz Eugen",
+        "Jan III. Sobieski",
+        "Niklas Graf Salm",
+        "Don Juan de Austria"
+      ],
+      "explanation": "Prinz Eugen siegte 1697 bei Zenta; zwei Jahre später musste das Reich im Frieden von Karlowitz Ungarn abtreten."
+    },
+    "en": {
+      "question": "Which commander defeated the Ottomans at Zenta in 1697?",
+      "choices": [
+        "Prince Eugene",
+        "John III Sobieski",
+        "Count Niklas Salm",
+        "Don John of Austria"
+      ],
+      "explanation": "Prince Eugene won at Zenta in 1697; two years later the empire had to cede Hungary in the Treaty of Karlowitz."
+    }
+  },
+  {
+    "id": "q-osmanisches-reich-71",
+    "epochId": "osmanisches-reich",
+    "difficulty": 2,
+    "answer": 3,
+    "de": {
+      "question": "Welcher Vertrag von 1920 sah die Aufteilung Anatoliens unter den Siegermächten vor?",
+      "choices": [
+        "Der Vertrag von Lausanne",
+        "Der Vertrag von Versailles",
+        "Der Frieden von San Stefano",
+        "Der Vertrag von Sèvres"
+      ],
+      "explanation": "Der Vertrag von Sèvres sollte Anatolien aufteilen; die Nationalbewegung unter Mustafa Kemal verhinderte das."
+    },
+    "en": {
+      "question": "Which treaty of 1920 provided for the partition of Anatolia among the victorious powers?",
+      "choices": [
+        "The Treaty of Lausanne",
+        "The Treaty of Versailles",
+        "The Treaty of San Stefano",
+        "The Treaty of Sèvres"
+      ],
+      "explanation": "The Treaty of Sèvres was meant to partition Anatolia; the national movement under Mustafa Kemal prevented this."
+    }
+  },
+  {
+    "id": "q-osmanisches-reich-72",
+    "epochId": "osmanisches-reich",
+    "difficulty": 3,
+    "answer": 2,
+    "de": {
+      "question": "Wer tötete nach der Überlieferung Sultan Murad I. während der Schlacht auf dem Amselfeld 1389?",
+      "choices": [
+        "Fürst Lazar",
+        "Skanderbeg",
+        "Miloš Obilić",
+        "Johann Hunyadi"
+      ],
+      "explanation": "Murad I. wurde während der Schlacht von einem serbischen Adligen getötet, den die Überlieferung Miloš Obilić nennt."
+    },
+    "en": {
+      "question": "According to tradition, who killed Sultan Murad I during the Battle of Kosovo in 1389?",
+      "choices": [
+        "Prince Lazar",
+        "Skanderbeg",
+        "Miloš Obilić",
+        "John Hunyadi"
+      ],
+      "explanation": "Murad I was killed during the battle by a Serbian nobleman whom tradition names Miloš Obilić."
+    }
+  },
+  {
+    "id": "q-osmanisches-reich-73",
+    "epochId": "osmanisches-reich",
+    "difficulty": 3,
+    "answer": 1,
+    "de": {
+      "question": "Welchen Beinamen erhielt Sultan Selim I.?",
+      "choices": [
+        "Fatih, der Eroberer",
+        "Yavuz, der Gestrenge",
+        "Kanuni, der Gesetzgeber",
+        "Yıldırım, der Blitz"
+      ],
+      "explanation": "Selim I. wurde Yavuz, „der Gestrenge“, genannt; er zwang seinen Vater zur Abdankung und eroberte Syrien und Ägypten."
+    },
+    "en": {
+      "question": "What nickname was given to Sultan Selim I?",
+      "choices": [
+        "Fatih, the Conqueror",
+        "Yavuz, the Grim",
+        "Kanuni, the Lawgiver",
+        "Yıldırım, the Thunderbolt"
+      ],
+      "explanation": "Selim I was called Yavuz, \"the Grim\"; he forced his father to abdicate and conquered Syria and Egypt."
+    }
+  },
+  {
+    "id": "q-osmanisches-reich-74",
+    "epochId": "osmanisches-reich",
+    "difficulty": 3,
+    "answer": 0,
+    "de": {
+      "question": "Wo besiegte Selim I. 1516 das Heer der Mamluken, deren Sultan dabei fiel?",
+      "choices": [
+        "Bei Mardsch Dabiq",
+        "Bei Tschaldiran",
+        "Bei Ridaniya",
+        "Bei Mohács"
+      ],
+      "explanation": "Im August 1516 schlug Selim die Mamluken bei Mardsch Dabiq nördlich von Aleppo; Sultan al-Ghauri fiel."
+    },
+    "en": {
+      "question": "Where did Selim I defeat the Mamluk army in 1516, killing its sultan?",
+      "choices": [
+        "At Marj Dabiq",
+        "At Chaldiran",
+        "At Ridaniya",
+        "At Mohács"
+      ],
+      "explanation": "In August 1516 Selim defeated the Mamluks at Marj Dabiq north of Aleppo; Sultan al-Ghawri fell."
+    }
+  },
+  {
+    "id": "q-osmanisches-reich-75",
+    "epochId": "osmanisches-reich",
+    "difficulty": 3,
+    "answer": 3,
+    "de": {
+      "question": "Aus welchen Städten kamen nach dem Chronisten Peçevi die Gründer der ersten Kaffeehäuser Istanbuls um 1555?",
+      "choices": [
+        "Aus Kairo und Mekka",
+        "Aus Venedig und Genua",
+        "Aus Bagdad und Basra",
+        "Aus Aleppo und Damaskus"
+      ],
+      "explanation": "Nach Peçevi eröffneten zwei Männer aus Aleppo und Damaskus im Viertel Tahtakale die ersten Kaffeehäuser."
+    },
+    "en": {
+      "question": "According to the chronicler Peçevi, which cities did the founders of Istanbul's first coffeehouses around 1555 come from?",
+      "choices": [
+        "Cairo and Mecca",
+        "Venice and Genoa",
+        "Baghdad and Basra",
+        "Aleppo and Damascus"
+      ],
+      "explanation": "According to Peçevi, two men from Aleppo and Damascus opened the first coffeehouses in the Tahtakale quarter."
+    }
+  },
+  {
+    "id": "q-osmanisches-reich-76",
+    "epochId": "osmanisches-reich",
+    "difficulty": 3,
+    "answer": 2,
+    "de": {
+      "question": "Wo vernichtete die russische Flotte 1770 die osmanische Flotte?",
+      "choices": [
+        "Bei Navarino",
+        "Bei Sinope",
+        "Bei Çeşme",
+        "Bei Lepanto"
+      ],
+      "explanation": "Im Russisch-Osmanischen Krieg ab 1768 vernichteten die Russen 1770 die osmanische Flotte bei Çeşme."
+    },
+    "en": {
+      "question": "Where did the Russian fleet destroy the Ottoman fleet in 1770?",
+      "choices": [
+        "At Navarino",
+        "At Sinop",
+        "At Çeşme",
+        "At Lepanto"
+      ],
+      "explanation": "In the Russo-Turkish War that began in 1768, the Russians destroyed the Ottoman fleet at Çeşme in 1770."
+    }
+  },
+  {
+    "id": "q-osmanisches-reich-77",
+    "epochId": "osmanisches-reich",
+    "difficulty": 3,
+    "answer": 1,
+    "de": {
+      "question": "Welches Seegefecht im November 1853 veranlasste Großbritannien und Frankreich zum Eintritt in den Krimkrieg?",
+      "choices": [
+        "Die Seeschlacht bei Navarino",
+        "Die Vernichtung der osmanischen Flotte bei Sinope",
+        "Die Seeschlacht bei Trafalgar",
+        "Die Seeschlacht bei Çeşme"
+      ],
+      "explanation": "Nachdem die russische Flotte die osmanische bei Sinope vernichtet hatte, traten die Westmächte 1854 in den Krieg ein."
+    },
+    "en": {
+      "question": "Which naval action in November 1853 led Britain and France to enter the Crimean War?",
+      "choices": [
+        "The Battle of Navarino",
+        "The destruction of the Ottoman fleet at Sinop",
+        "The Battle of Trafalgar",
+        "The Battle of Çeşme"
+      ],
+      "explanation": "After the Russian fleet destroyed the Ottoman fleet at Sinop, the Western powers entered the war in 1854."
+    }
+  },
+  {
+    "id": "q-osmanisches-reich-78",
+    "epochId": "osmanisches-reich",
+    "difficulty": 3,
+    "answer": 0,
+    "de": {
+      "question": "Welche Festung in Bulgarien belagerten die Russen 1877 lange, bevor sie bis vor Istanbul vordrangen?",
+      "choices": [
+        "Plewen",
+        "Warna",
+        "Sofia",
+        "Adrianopel"
+      ],
+      "explanation": "Im Russisch-Osmanischen Krieg drang Russland nach der langen Belagerung von Plewen bis vor Istanbul vor."
+    },
+    "en": {
+      "question": "Which fortress in Bulgaria did the Russians besiege for a long time in 1877 before advancing to the gates of Istanbul?",
+      "choices": [
+        "Pleven",
+        "Varna",
+        "Sofia",
+        "Adrianople"
+      ],
+      "explanation": "In the Russo-Turkish War, Russia advanced to the gates of Istanbul after the long siege of Pleven."
+    }
+  },
+  {
+    "id": "q-osmanisches-reich-79",
+    "epochId": "osmanisches-reich",
+    "difficulty": 3,
+    "answer": 3,
+    "de": {
+      "question": "Wie hieß die erste osmanische Verfassung von 1876?",
+      "choices": [
+        "Nizam-ı Cedid",
+        "Tanzimat-ı Hayriye",
+        "Hatt-ı Hümayun",
+        "Kanun-ı Esasi"
+      ],
+      "explanation": "Abdülhamid II. verkündete am 23. Dezember 1876 die von Midhat Pascha geprägte Verfassung, das Kanun-ı Esasi."
+    },
+    "en": {
+      "question": "What was the first Ottoman constitution of 1876 called?",
+      "choices": [
+        "Nizam-ı Cedid",
+        "Tanzimat-ı Hayriye",
+        "Hatt-ı Hümayun",
+        "Kanun-ı Esasi"
+      ],
+      "explanation": "Abdülhamid II proclaimed the constitution shaped by Midhat Pasha, the Kanun-ı Esasi, on December 23, 1876."
+    }
+  },
+  {
+    "id": "q-osmanisches-reich-80",
+    "epochId": "osmanisches-reich",
+    "difficulty": 3,
+    "answer": 2,
+    "de": {
+      "question": "Welchem Geheimbund gehörten die Offiziere an, die 1908 die Jungtürkische Revolution auslösten?",
+      "choices": [
+        "Der Katipunan",
+        "Der Philiki Etaireia",
+        "Dem Komitee für Einheit und Fortschritt",
+        "Den Bektaschi"
+      ],
+      "explanation": "Offiziere des geheimen Komitees für Einheit und Fortschritt meuterten 1908 in Makedonien und erzwangen die Wiedereinführung der Verfassung."
+    },
+    "en": {
+      "question": "Which secret society did the officers belong to who sparked the Young Turk Revolution in 1908?",
+      "choices": [
+        "The Katipunan",
+        "The Filiki Eteria",
+        "The Committee of Union and Progress",
+        "The Bektashi"
+      ],
+      "explanation": "Officers of the secret Committee of Union and Progress mutinied in Macedonia in 1908 and forced the restoration of the constitution."
+    }
+  }
+]
