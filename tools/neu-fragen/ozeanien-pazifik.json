@@ -473,24 +473,24 @@
     "difficulty": 2,
     "answer": 3,
     "de": {
-      "question": "Welches Land führte 1893 als erstes landesweit das Wahlrecht für Frauen ein?",
+      "question": "Wie heißen die traditionellen Tätowierungen der Māori, besonders im Gesicht?",
       "choices": [
-        "Großbritannien",
-        "Australien",
-        "Die USA",
-        "Neuseeland"
+        "Hula",
+        "Batik",
+        "Henna",
+        "Tā moko"
       ],
-      "explanation": "In Neuseeland durften Frauen 1893 als erste landesweit an Parlamentswahlen teilnehmen."
+      "explanation": "Tā moko zeigt mit seinen Linien Herkunft und Rang; die Muster wurden früher in die Haut geritzt."
     },
     "en": {
-      "question": "Which country was the first to introduce nationwide voting rights for women in 1893?",
+      "question": "What are the traditional Māori tattoos, especially on the face, called?",
       "choices": [
-        "Great Britain",
-        "Australia",
-        "The United States",
-        "New Zealand"
+        "Hula",
+        "Batik",
+        "Henna",
+        "Tā moko"
       ],
-      "explanation": "In 1893, women in New Zealand became the first to vote in nationwide parliamentary elections."
+      "explanation": "Tā moko shows ancestry and rank through its lines; the patterns were once carved into the skin."
     }
   },
   {
@@ -525,24 +525,24 @@
     "difficulty": 3,
     "answer": 2,
     "de": {
-      "question": "Was sollte James Cook auf seiner ersten Reise 1769 auf Tahiti beobachten?",
+      "question": "Welcher europäische Seefahrer nannte die Hawaiʻi-Inseln 1778 „Sandwich-Inseln“?",
       "choices": [
-        "Eine Sonnenfinsternis",
-        "Den Halleyschen Kometen",
-        "Den Durchgang der Venus vor der Sonne",
-        "Einen Vulkanausbruch"
+        "Abel Tasman",
+        "Ferdinand Magellan",
+        "James Cook",
+        "Louis-Antoine de Bougainville"
       ],
-      "explanation": "Auf Tahiti beobachtete Cooks Mannschaft 1769 den Venustransit, um die Entfernung zur Sonne zu berechnen."
+      "explanation": "James Cook erreichte Hawaiʻi 1778 und benannte die Inseln nach seinem Förderer, dem Earl of Sandwich."
     },
     "en": {
-      "question": "What was James Cook supposed to observe on Tahiti during his first voyage in 1769?",
+      "question": "Which European navigator named the Hawaiian Islands the “Sandwich Islands” in 1778?",
       "choices": [
-        "A solar eclipse",
-        "Halley's Comet",
-        "The transit of Venus across the Sun",
-        "A volcanic eruption"
+        "Abel Tasman",
+        "Ferdinand Magellan",
+        "James Cook",
+        "Louis-Antoine de Bougainville"
       ],
-      "explanation": "On Tahiti in 1769, Cook's crew observed the transit of Venus to help calculate the distance to the Sun."
+      "explanation": "James Cook reached Hawaiʻi in 1778 and named the islands after his patron, the Earl of Sandwich."
     }
   },
   {

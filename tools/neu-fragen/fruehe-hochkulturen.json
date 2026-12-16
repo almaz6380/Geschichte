@@ -447,24 +447,24 @@
     "difficulty": 2,
     "answer": 0,
     "de": {
-      "question": "Mit welchem Fundstück gelang Jean-François Champollion 1822 die Entzifferung der Hieroglyphen?",
+      "question": "Welches Tier verehrten die Ägypter als heilig und verbanden es mit der Göttin Bastet?",
       "choices": [
-        "Mit dem Stein von Rosette",
-        "Mit dem Codex Hammurapi",
-        "Mit der Standarte von Ur",
-        "Mit der Narmer-Palette"
+        "Die Katze",
+        "Das Pferd",
+        "Der Elefant",
+        "Das Kamel"
       ],
-      "explanation": "Der Stein von Rosette trägt denselben Text in Hieroglyphen, Demotisch und Griechisch."
+      "explanation": "Bastet wurde mit Katzenkopf dargestellt; Katzen wurden in Ägypten geschätzt und oft sogar mumifiziert."
     },
     "en": {
-      "question": "With which find did Jean-François Champollion decipher the hieroglyphs in 1822?",
+      "question": "Which animal did the Egyptians regard as sacred and associate with the goddess Bastet?",
       "choices": [
-        "The Rosetta Stone",
-        "The Code of Hammurabi",
-        "The Standard of Ur",
-        "The Narmer Palette"
+        "The cat",
+        "The horse",
+        "The elephant",
+        "The camel"
       ],
-      "explanation": "The Rosetta Stone carries the same text in hieroglyphs, Demotic and Greek."
+      "explanation": "Bastet was shown with a cat's head; cats were valued in Egypt and often even mummified."
     }
   },
   {

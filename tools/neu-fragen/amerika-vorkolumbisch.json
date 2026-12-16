@@ -135,24 +135,24 @@
     "difficulty": 1,
     "answer": 1,
     "de": {
-      "question": "Welche Knollenpflanze wurde in den Anden gezüchtet und später weltweit zum Grundnahrungsmittel?",
+      "question": "Welches dieser Tiere gab es im vorkolumbischen Amerika nicht als Haustier?",
       "choices": [
-        "Die Zuckerrübe",
-        "Die Kartoffel",
-        "Der Ingwer",
-        "Die Zwiebel"
+        "Den Hund",
+        "Das Pferd",
+        "Das Lama",
+        "Den Truthahn"
       ],
-      "explanation": "Die Kartoffel stammt aus den Anden und kam erst nach 1500 nach Europa."
+      "explanation": "Pferde brachten erst die Spanier nach Amerika; Hunde, Lamas und Truthähne hielten die Menschen dort schon lange."
     },
     "en": {
-      "question": "Which tuber was bred in the Andes and later became a staple food worldwide?",
+      "question": "Which of these animals was not kept as a domestic animal in pre-Columbian America?",
       "choices": [
-        "The sugar beet",
-        "The potato",
-        "Ginger",
-        "The onion"
+        "The dog",
+        "The horse",
+        "The llama",
+        "The turkey"
       ],
-      "explanation": "The potato comes from the Andes and reached Europe only after 1500."
+      "explanation": "The Spaniards first brought horses to America; people there had long kept dogs, llamas and turkeys."
     }
   },
   {
