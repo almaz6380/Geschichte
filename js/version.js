@@ -1,4 +1,4 @@
-export const APP_VERSION = '1.5.3';
+export const APP_VERSION = '1.6.0';
 // Öffentliche Web-Version; Links aus den nativen Apps (z. B. Duelle) zeigen hierhin.
 export const WEB_URL = 'https://almaz6380.github.io/Geschichte/';
 // Auf dem Spieleportal WELLapps (g4.wellapps.app, CSP ohne fremde Server) läuft die Web-Fassung im iframe.
