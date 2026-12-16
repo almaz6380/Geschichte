@@ -1,0 +1,730 @@
+[
+  {
+    "id": "q-gegenwart-53",
+    "epochId": "gegenwart",
+    "difficulty": 1,
+    "answer": 1,
+    "de": {
+      "question": "Wer wurde 2005 die erste Bundeskanzlerin Deutschlands?",
+      "choices": [
+        "Ursula von der Leyen",
+        "Angela Merkel",
+        "Annegret Kramp-Karrenbauer",
+        "Rita Süssmuth"
+      ],
+      "explanation": "Angela Merkel regierte von 2005 bis 2021 als erste Frau an der Spitze einer deutschen Bundesregierung."
+    },
+    "en": {
+      "question": "Who became Germany's first female chancellor in 2005?",
+      "choices": [
+        "Ursula von der Leyen",
+        "Angela Merkel",
+        "Annegret Kramp-Karrenbauer",
+        "Rita Süssmuth"
+      ],
+      "explanation": "Angela Merkel governed from 2005 to 2021 as the first woman to head a German federal government."
+    }
+  },
+  {
+    "id": "q-gegenwart-54",
+    "epochId": "gegenwart",
+    "difficulty": 1,
+    "answer": 0,
+    "de": {
+      "question": "Wer folgte Angela Merkel 2021 als Bundeskanzler?",
+      "choices": [
+        "Olaf Scholz",
+        "Friedrich Merz",
+        "Gerhard Schröder",
+        "Armin Laschet"
+      ],
+      "explanation": "Nach der Bundestagswahl 2021 wurde der Sozialdemokrat Olaf Scholz im Dezember zum Bundeskanzler gewählt."
+    },
+    "en": {
+      "question": "Who succeeded Angela Merkel as German chancellor in 2021?",
+      "choices": [
+        "Olaf Scholz",
+        "Friedrich Merz",
+        "Gerhard Schröder",
+        "Armin Laschet"
+      ],
+      "explanation": "After the 2021 federal election, Social Democrat Olaf Scholz was elected chancellor in December."
+    }
+  },
+  {
+    "id": "q-gegenwart-55",
+    "epochId": "gegenwart",
+    "difficulty": 1,
+    "answer": 3,
+    "de": {
+      "question": "In welcher Stadt stand das World Trade Center, das bei den Anschlägen vom 11. September 2001 zerstört wurde?",
+      "choices": [
+        "Washington",
+        "Chicago",
+        "Boston",
+        "New York"
+      ],
+      "explanation": "Zwei entführte Flugzeuge rasten in die Zwillingstürme in New York, ein drittes ins Pentagon bei Washington."
+    },
+    "en": {
+      "question": "In which city stood the World Trade Center, which was destroyed in the attacks of September 11, 2001?",
+      "choices": [
+        "Washington",
+        "Chicago",
+        "Boston",
+        "New York"
+      ],
+      "explanation": "Two hijacked planes crashed into the Twin Towers in New York, and a third into the Pentagon near Washington."
+    }
+  },
+  {
+    "id": "q-gegenwart-56",
+    "epochId": "gegenwart",
+    "difficulty": 1,
+    "answer": 2,
+    "de": {
+      "question": "Welche Organisation erklärte die Ausbreitung von COVID-19 im März 2020 zur Pandemie?",
+      "choices": [
+        "Die Welthandelsorganisation (WTO)",
+        "Die NATO",
+        "Die Weltgesundheitsorganisation (WHO)",
+        "Das Rote Kreuz"
+      ],
+      "explanation": "Die WHO, eine Organisation der Vereinten Nationen, stufte die weltweite Ausbreitung am 11. März 2020 als Pandemie ein."
+    },
+    "en": {
+      "question": "Which organization declared the spread of COVID-19 a pandemic in March 2020?",
+      "choices": [
+        "The World Trade Organization (WTO)",
+        "NATO",
+        "The World Health Organization (WHO)",
+        "The Red Cross"
+      ],
+      "explanation": "The WHO, a United Nations agency, classified the worldwide spread as a pandemic on March 11, 2020."
+    }
+  },
+  {
+    "id": "q-gegenwart-57",
+    "epochId": "gegenwart",
+    "difficulty": 1,
+    "answer": 2,
+    "de": {
+      "question": "In welchem Jahr begann Russland seinen großangelegten Angriff auf die gesamte Ukraine?",
+      "choices": [
+        "2014",
+        "2019",
+        "2022",
+        "2024"
+      ],
+      "explanation": "Am 24. Februar 2022 überfiel Russland die Ukraine und begann den größten Krieg in Europa seit 1945."
+    },
+    "en": {
+      "question": "In which year did Russia begin its full-scale attack on all of Ukraine?",
+      "choices": [
+        "2014",
+        "2019",
+        "2022",
+        "2024"
+      ],
+      "explanation": "On February 24, 2022, Russia invaded Ukraine and began the largest war in Europe since 1945."
+    }
+  },
+  {
+    "id": "q-gegenwart-58",
+    "epochId": "gegenwart",
+    "difficulty": 1,
+    "answer": 0,
+    "de": {
+      "question": "Welche Gruppe übernahm 2021 nach dem Abzug der internationalen Truppen wieder die Macht in Afghanistan?",
+      "choices": [
+        "Die Taliban",
+        "Al-Qaida",
+        "Die Mudschaheddin der 1980er Jahre",
+        "Der Islamische Staat"
+      ],
+      "explanation": "Nach zwanzig Jahren Krieg zogen die westlichen Truppen ab; im August 2021 nahmen die Taliban Kabul ein."
+    },
+    "en": {
+      "question": "Which group took power in Afghanistan again in 2021 after international troops withdrew?",
+      "choices": [
+        "The Taliban",
+        "Al-Qaeda",
+        "The mujahideen of the 1980s",
+        "The Islamic State"
+      ],
+      "explanation": "After twenty years of war the Western troops withdrew; in August 2021 the Taliban took Kabul."
+    }
+  },
+  {
+    "id": "q-gegenwart-59",
+    "epochId": "gegenwart",
+    "difficulty": 1,
+    "answer": 3,
+    "de": {
+      "question": "Wer gründete 2004 als Student das soziale Netzwerk Facebook?",
+      "choices": [
+        "Steve Jobs",
+        "Bill Gates",
+        "Jeff Bezos",
+        "Mark Zuckerberg"
+      ],
+      "explanation": "Mark Zuckerberg startete Facebook 2004 an der Harvard-Universität; es wurde das größte soziale Netzwerk der Welt."
+    },
+    "en": {
+      "question": "Who founded the social network Facebook as a student in 2004?",
+      "choices": [
+        "Steve Jobs",
+        "Bill Gates",
+        "Jeff Bezos",
+        "Mark Zuckerberg"
+      ],
+      "explanation": "Mark Zuckerberg launched Facebook at Harvard University in 2004; it became the world's largest social network."
+    }
+  },
+  {
+    "id": "q-gegenwart-60",
+    "epochId": "gegenwart",
+    "difficulty": 1,
+    "answer": 2,
+    "de": {
+      "question": "Welche freie Online-Enzyklopädie, an der jeder mitschreiben kann, ging 2001 an den Start?",
+      "choices": [
+        "Encyclopaedia Britannica",
+        "Brockhaus",
+        "Wikipedia",
+        "Google Books"
+      ],
+      "explanation": "Wikipedia wurde 2001 gegründet und wird von Freiwilligen in Hunderten Sprachen geschrieben."
+    },
+    "en": {
+      "question": "Which free online encyclopedia that anyone can edit was launched in 2001?",
+      "choices": [
+        "Encyclopaedia Britannica",
+        "Brockhaus",
+        "Wikipedia",
+        "Google Books"
+      ],
+      "explanation": "Wikipedia was founded in 2001 and is written by volunteers in hundreds of languages."
+    }
+  },
+  {
+    "id": "q-gegenwart-61",
+    "epochId": "gegenwart",
+    "difficulty": 1,
+    "answer": 1,
+    "de": {
+      "question": "Welche Auszeichnung erhielt Malala Yousafzai 2014 als bisher jüngste Preisträgerin?",
+      "choices": [
+        "Den Oscar",
+        "Den Friedensnobelpreis",
+        "Den Literaturnobelpreis",
+        "Den Karlspreis"
+      ],
+      "explanation": "Malala bekam den Friedensnobelpreis mit 17 Jahren für ihren Einsatz für das Recht von Mädchen auf Bildung."
+    },
+    "en": {
+      "question": "Which award did Malala Yousafzai receive in 2014 as its youngest laureate so far?",
+      "choices": [
+        "An Oscar",
+        "The Nobel Peace Prize",
+        "The Nobel Prize in Literature",
+        "The Charlemagne Prize"
+      ],
+      "explanation": "Malala received the Nobel Peace Prize at 17 for her work for girls' right to education."
+    }
+  },
+  {
+    "id": "q-gegenwart-62",
+    "epochId": "gegenwart",
+    "difficulty": 2,
+    "answer": 2,
+    "de": {
+      "question": "In welchem Jahr trat Großbritannien offiziell aus der Europäischen Union aus?",
+      "choices": [
+        "2016",
+        "2018",
+        "2020",
+        "2022"
+      ],
+      "explanation": "Nach der Volksabstimmung von 2016 und langen Verhandlungen verließ Großbritannien die EU am 31. Januar 2020."
+    },
+    "en": {
+      "question": "In which year did the United Kingdom officially leave the European Union?",
+      "choices": [
+        "2016",
+        "2018",
+        "2020",
+        "2022"
+      ],
+      "explanation": "After the 2016 referendum and long negotiations, the United Kingdom left the EU on January 31, 2020."
+    }
+  },
+  {
+    "id": "q-gegenwart-63",
+    "epochId": "gegenwart",
+    "difficulty": 2,
+    "answer": 3,
+    "de": {
+      "question": "Was legte das internationale Humangenomprojekt im Jahr 2003 vor?",
+      "choices": [
+        "Den ersten Impfstoff gegen Krebs",
+        "Das erste geklonte Säugetier",
+        "Ein Heilmittel gegen Aids",
+        "Die Abfolge der Bausteine der menschlichen DNA"
+      ],
+      "explanation": "Forscher aus vielen Ländern entschlüsselten die rund drei Milliarden Bausteine des menschlichen Erbguts."
+    },
+    "en": {
+      "question": "What did the international Human Genome Project present in 2003?",
+      "choices": [
+        "The first vaccine against cancer",
+        "The first cloned mammal",
+        "A cure for AIDS",
+        "The sequence of the building blocks of human DNA"
+      ],
+      "explanation": "Researchers from many countries decoded the roughly three billion building blocks of the human genome."
+    }
+  },
+  {
+    "id": "q-gegenwart-64",
+    "epochId": "gegenwart",
+    "difficulty": 2,
+    "answer": 2,
+    "de": {
+      "question": "In welchem Land wurde Osama bin Laden 2011 von US-Spezialkräften getötet?",
+      "choices": [
+        "Afghanistan",
+        "Irak",
+        "Pakistan",
+        "Saudi-Arabien"
+      ],
+      "explanation": "Bin Laden hatte sich in einem Haus in Abbottabad in Pakistan versteckt, wo ihn ein US-Kommando im Mai 2011 tötete."
+    },
+    "en": {
+      "question": "In which country was Osama bin Laden killed by US special forces in 2011?",
+      "choices": [
+        "Afghanistan",
+        "Iraq",
+        "Pakistan",
+        "Saudi Arabia"
+      ],
+      "explanation": "Bin Laden had been hiding in a house in Abbottabad, Pakistan, where a US commando killed him in May 2011."
+    }
+  },
+  {
+    "id": "q-gegenwart-65",
+    "epochId": "gegenwart",
+    "difficulty": 2,
+    "answer": 1,
+    "de": {
+      "question": "Gegen welchen Machthaber richteten sich 2011 die Massenproteste in Syrien?",
+      "choices": [
+        "Saddam Hussein",
+        "Baschar al-Assad",
+        "Muammar al-Gaddafi",
+        "Hosni Mubarak"
+      ],
+      "explanation": "Aus den friedlichen Protesten gegen Präsident Baschar al-Assad entwickelte sich ein langer Bürgerkrieg."
+    },
+    "en": {
+      "question": "Against which ruler were the mass protests in Syria directed in 2011?",
+      "choices": [
+        "Saddam Hussein",
+        "Bashar al-Assad",
+        "Muammar Gaddafi",
+        "Hosni Mubarak"
+      ],
+      "explanation": "The peaceful protests against President Bashar al-Assad turned into a long civil war."
+    }
+  },
+  {
+    "id": "q-gegenwart-66",
+    "epochId": "gegenwart",
+    "difficulty": 2,
+    "answer": 0,
+    "de": {
+      "question": "Welche Kenianerin erhielt 2004 als erste Afrikanerin den Friedensnobelpreis?",
+      "choices": [
+        "Wangari Maathai",
+        "Ellen Johnson Sirleaf",
+        "Leymah Gbowee",
+        "Winnie Mandela"
+      ],
+      "explanation": "Wangari Maathai wurde für ihren Einsatz für Umwelt, Demokratie und Frauenrechte ausgezeichnet."
+    },
+    "en": {
+      "question": "Which Kenyan woman became the first African woman to receive the Nobel Peace Prize in 2004?",
+      "choices": [
+        "Wangari Maathai",
+        "Ellen Johnson Sirleaf",
+        "Leymah Gbowee",
+        "Winnie Mandela"
+      ],
+      "explanation": "Wangari Maathai was honored for her work for the environment, democracy and women's rights."
+    }
+  },
+  {
+    "id": "q-gegenwart-67",
+    "epochId": "gegenwart",
+    "difficulty": 2,
+    "answer": 3,
+    "de": {
+      "question": "Wer steht seit 2012 als Generalsekretär an der Spitze der Kommunistischen Partei Chinas?",
+      "choices": [
+        "Hu Jintao",
+        "Jiang Zemin",
+        "Li Keqiang",
+        "Xi Jinping"
+      ],
+      "explanation": "Xi Jinping übernahm 2012 die Parteiführung und 2013 das Amt des Staatspräsidenten."
+    },
+    "en": {
+      "question": "Who has led the Communist Party of China as general secretary since 2012?",
+      "choices": [
+        "Hu Jintao",
+        "Jiang Zemin",
+        "Li Keqiang",
+        "Xi Jinping"
+      ],
+      "explanation": "Xi Jinping took over the party leadership in 2012 and the office of state president in 2013."
+    }
+  },
+  {
+    "id": "q-gegenwart-68",
+    "epochId": "gegenwart",
+    "difficulty": 2,
+    "answer": 1,
+    "de": {
+      "question": "Seit welchem Jahr leben ständig Menschen auf der Internationalen Raumstation ISS?",
+      "choices": [
+        "1991",
+        "2000",
+        "2008",
+        "2015"
+      ],
+      "explanation": "Im November 2000 bezog die erste Stammbesatzung die ISS; seitdem ist sie ohne Unterbrechung bewohnt."
+    },
+    "en": {
+      "question": "Since which year have people lived continuously aboard the International Space Station (ISS)?",
+      "choices": [
+        "1991",
+        "2000",
+        "2008",
+        "2015"
+      ],
+      "explanation": "The first long-term crew moved into the ISS in November 2000; it has been inhabited without interruption since then."
+    }
+  },
+  {
+    "id": "q-gegenwart-69",
+    "epochId": "gegenwart",
+    "difficulty": 2,
+    "answer": 1,
+    "de": {
+      "question": "Wie hieß das erste Säugetier, das 1996 aus einer Körperzelle eines erwachsenen Tieres geklont wurde?",
+      "choices": [
+        "Der Hund Laika",
+        "Das Schaf Dolly",
+        "Die Maus Minnie",
+        "Das Rind Herman"
+      ],
+      "explanation": "Das Schaf Dolly kam 1996 in Schottland zur Welt und zeigte, dass sich erwachsene Säugetiere klonen lassen."
+    },
+    "en": {
+      "question": "What was the name of the first mammal cloned from a body cell of an adult animal in 1996?",
+      "choices": [
+        "Laika the dog",
+        "Dolly the sheep",
+        "Minnie the mouse",
+        "Herman the bull"
+      ],
+      "explanation": "Dolly the sheep was born in Scotland in 1996 and showed that adult mammals can be cloned."
+    }
+  },
+  {
+    "id": "q-gegenwart-70",
+    "epochId": "gegenwart",
+    "difficulty": 2,
+    "answer": 0,
+    "de": {
+      "question": "Welcher Papst trat 2013 freiwillig von seinem Amt zurück?",
+      "choices": [
+        "Benedikt XVI.",
+        "Johannes Paul II.",
+        "Franziskus",
+        "Paul VI."
+      ],
+      "explanation": "Benedikt XVI. legte sein Amt aus Altersgründen nieder; ein freiwilliger Rücktritt war seit Jahrhunderten nicht vorgekommen."
+    },
+    "en": {
+      "question": "Which pope voluntarily resigned from office in 2013?",
+      "choices": [
+        "Benedict XVI",
+        "John Paul II",
+        "Francis",
+        "Paul VI"
+      ],
+      "explanation": "Benedict XVI stepped down because of his age; a voluntary papal resignation had not happened for centuries."
+    }
+  },
+  {
+    "id": "q-gegenwart-71",
+    "epochId": "gegenwart",
+    "difficulty": 2,
+    "answer": 3,
+    "de": {
+      "question": "Wer wurde im Mai 2025 als erster US-Amerikaner zum Papst gewählt?",
+      "choices": [
+        "Johannes XXIV.",
+        "Pius XIII.",
+        "Benedikt XVII.",
+        "Leo XIV."
+      ],
+      "explanation": "Nach dem Tod von Papst Franziskus wählten die Kardinäle den aus Chicago stammenden Robert Prevost, der den Namen Leo XIV. annahm."
+    },
+    "en": {
+      "question": "Who was elected pope in May 2025 as the first American to hold the office?",
+      "choices": [
+        "John XXIV",
+        "Pius XIII",
+        "Benedict XVII",
+        "Leo XIV"
+      ],
+      "explanation": "After the death of Pope Francis, the cardinals elected Chicago-born Robert Prevost, who took the name Leo XIV."
+    }
+  },
+  {
+    "id": "q-gegenwart-72",
+    "epochId": "gegenwart",
+    "difficulty": 3,
+    "answer": 2,
+    "de": {
+      "question": "Seit welchem Jahr gibt es den Euro als Buchgeld, also für Überweisungen und an den Börsen?",
+      "choices": [
+        "1992",
+        "1995",
+        "1999",
+        "2002"
+      ],
+      "explanation": "Am 1. Januar 1999 wurde der Euro als Buchgeld eingeführt; Münzen und Scheine folgten erst 2002."
+    },
+    "en": {
+      "question": "Since which year has the euro existed as book money, that is, for bank transfers and on stock exchanges?",
+      "choices": [
+        "1992",
+        "1995",
+        "1999",
+        "2002"
+      ],
+      "explanation": "The euro was introduced as book money on January 1, 1999; coins and notes followed only in 2002."
+    }
+  },
+  {
+    "id": "q-gegenwart-73",
+    "epochId": "gegenwart",
+    "difficulty": 3,
+    "answer": 1,
+    "de": {
+      "question": "Welches Gebiet erklärte 2008 seine Unabhängigkeit von Serbien?",
+      "choices": [
+        "Montenegro",
+        "Kosovo",
+        "Bosnien und Herzegowina",
+        "Nordmazedonien"
+      ],
+      "explanation": "Das Parlament des Kosovo erklärte im Februar 2008 die Unabhängigkeit; Serbien erkennt sie bis heute nicht an."
+    },
+    "en": {
+      "question": "Which territory declared its independence from Serbia in 2008?",
+      "choices": [
+        "Montenegro",
+        "Kosovo",
+        "Bosnia and Herzegovina",
+        "North Macedonia"
+      ],
+      "explanation": "Kosovo's parliament declared independence in February 2008; Serbia still does not recognize it."
+    }
+  },
+  {
+    "id": "q-gegenwart-74",
+    "epochId": "gegenwart",
+    "difficulty": 3,
+    "answer": 0,
+    "de": {
+      "question": "Welches Land trat 2013 als 28. Mitglied der Europäischen Union bei?",
+      "choices": [
+        "Kroatien",
+        "Bulgarien",
+        "Slowenien",
+        "Serbien"
+      ],
+      "explanation": "Kroatien wurde am 1. Juli 2013 Mitglied; Bulgarien und Rumänien waren bereits 2007 beigetreten."
+    },
+    "en": {
+      "question": "Which country joined the European Union in 2013 as its 28th member?",
+      "choices": [
+        "Croatia",
+        "Bulgaria",
+        "Slovenia",
+        "Serbia"
+      ],
+      "explanation": "Croatia became a member on July 1, 2013; Bulgaria and Romania had already joined in 2007."
+    }
+  },
+  {
+    "id": "q-gegenwart-75",
+    "epochId": "gegenwart",
+    "difficulty": 3,
+    "answer": 3,
+    "de": {
+      "question": "Mit wem teilte Nelson Mandela 1993 den Friedensnobelpreis für das friedliche Ende der Apartheid?",
+      "choices": [
+        "Desmond Tutu",
+        "Thabo Mbeki",
+        "Kofi Annan",
+        "Frederik Willem de Klerk"
+      ],
+      "explanation": "Der letzte weiße Präsident F. W. de Klerk und Mandela hatten gemeinsam den Übergang zur Demokratie ausgehandelt."
+    },
+    "en": {
+      "question": "With whom did Nelson Mandela share the 1993 Nobel Peace Prize for the peaceful end of apartheid?",
+      "choices": [
+        "Desmond Tutu",
+        "Thabo Mbeki",
+        "Kofi Annan",
+        "Frederik Willem de Klerk"
+      ],
+      "explanation": "The last white president, F. W. de Klerk, and Mandela had jointly negotiated the transition to democracy."
+    }
+  },
+  {
+    "id": "q-gegenwart-76",
+    "epochId": "gegenwart",
+    "difficulty": 3,
+    "answer": 2,
+    "de": {
+      "question": "Welches Abkommen beendete 1998 weitgehend den gewaltsamen Konflikt in Nordirland?",
+      "choices": [
+        "Das Abkommen von Dayton",
+        "Das Schengener Abkommen",
+        "Das Karfreitagsabkommen",
+        "Das Abkommen von Oslo"
+      ],
+      "explanation": "Im Karfreitagsabkommen einigten sich Parteien Nordirlands sowie Großbritannien und Irland auf eine gemeinsame Regierung."
+    },
+    "en": {
+      "question": "Which agreement largely ended the violent conflict in Northern Ireland in 1998?",
+      "choices": [
+        "The Dayton Agreement",
+        "The Schengen Agreement",
+        "The Good Friday Agreement",
+        "The Oslo Accords"
+      ],
+      "explanation": "In the Good Friday Agreement, Northern Ireland's parties, Britain and Ireland agreed on power-sharing government."
+    }
+  },
+  {
+    "id": "q-gegenwart-77",
+    "epochId": "gegenwart",
+    "difficulty": 3,
+    "answer": 1,
+    "de": {
+      "question": "Wie heißen die Vereinbarungen, in denen Israel und die PLO 1993 einander anerkannten?",
+      "choices": [
+        "Camp-David-Abkommen",
+        "Osloer Abkommen",
+        "Abkommen von Dayton",
+        "Abraham-Abkommen"
+      ],
+      "explanation": "In den Osloer Abkommen erkannten sich Israel und die PLO an und vereinbarten eine palästinensische Selbstverwaltung."
+    },
+    "en": {
+      "question": "What are the agreements called in which Israel and the PLO recognized each other in 1993?",
+      "choices": [
+        "The Camp David Accords",
+        "The Oslo Accords",
+        "The Dayton Agreement",
+        "The Abraham Accords"
+      ],
+      "explanation": "In the Oslo Accords Israel and the PLO recognized each other and agreed on Palestinian self-government."
+    }
+  },
+  {
+    "id": "q-gegenwart-78",
+    "epochId": "gegenwart",
+    "difficulty": 3,
+    "answer": 0,
+    "de": {
+      "question": "Welcher israelische Ministerpräsident wurde 1995 nach einer Friedenskundgebung in Tel Aviv ermordet?",
+      "choices": [
+        "Jitzchak Rabin",
+        "Schimon Peres",
+        "Menachem Begin",
+        "Ariel Scharon"
+      ],
+      "explanation": "Ein israelischer Gegner des Friedensprozesses erschoss Jitzchak Rabin im November 1995."
+    },
+    "en": {
+      "question": "Which Israeli prime minister was assassinated after a peace rally in Tel Aviv in 1995?",
+      "choices": [
+        "Yitzhak Rabin",
+        "Shimon Peres",
+        "Menachem Begin",
+        "Ariel Sharon"
+      ],
+      "explanation": "An Israeli opponent of the peace process shot Yitzhak Rabin in November 1995."
+    }
+  },
+  {
+    "id": "q-gegenwart-79",
+    "epochId": "gegenwart",
+    "difficulty": 3,
+    "answer": 3,
+    "de": {
+      "question": "Welches Land trat 2023 nach dem russischen Angriff auf die Ukraine der NATO bei?",
+      "choices": [
+        "Österreich",
+        "Irland",
+        "Schweiz",
+        "Finnland"
+      ],
+      "explanation": "Finnland gab seine Neutralität auf und wurde im April 2023 NATO-Mitglied; Schweden folgte im März 2024."
+    },
+    "en": {
+      "question": "Which country joined NATO in 2023 following Russia's attack on Ukraine?",
+      "choices": [
+        "Austria",
+        "Ireland",
+        "Switzerland",
+        "Finland"
+      ],
+      "explanation": "Finland gave up its neutrality and became a NATO member in April 2023; Sweden followed in March 2024."
+    }
+  },
+  {
+    "id": "q-gegenwart-80",
+    "epochId": "gegenwart",
+    "difficulty": 3,
+    "answer": 2,
+    "de": {
+      "question": "Welcher Politiker stellte sich im August 1991 in Moskau dem Putsch gegen Gorbatschow entgegen?",
+      "choices": [
+        "Wladimir Putin",
+        "Eduard Schewardnadse",
+        "Boris Jelzin",
+        "Gennadi Janajew"
+      ],
+      "explanation": "Jelzin rief auf einem Panzer vor dem Moskauer Parlamentsgebäude zum Widerstand auf; der Putsch brach nach drei Tagen zusammen."
+    },
+    "en": {
+      "question": "Which politician opposed the coup against Gorbachev in Moscow in August 1991?",
+      "choices": [
+        "Vladimir Putin",
+        "Eduard Shevardnadze",
+        "Boris Yeltsin",
+        "Gennady Yanayev"
+      ],
+      "explanation": "Yeltsin called for resistance from atop a tank outside the Moscow parliament building; the coup collapsed after three days."
+    }
+  }
+]
