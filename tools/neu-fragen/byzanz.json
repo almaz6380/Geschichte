@@ -31,24 +31,24 @@
     "difficulty": 1,
     "answer": 1,
     "de": {
-      "question": "Welcher Kaiser ließ das römische Recht im später Corpus Iuris Civilis genannten Werk sammeln?",
+      "question": "Welche Farbe war im Byzantinischen Reich dem Kaiser vorbehalten?",
       "choices": [
-        "Konstantin der Große",
-        "Justinian I.",
-        "Herakleios",
-        "Basileios II."
+        "Grün",
+        "Purpur",
+        "Schwarz",
+        "Weiß"
       ],
-      "explanation": "Unter Justinian I. entstanden ab 529 Codex, Digesten und Institutionen, die später Corpus Iuris Civilis genannt wurden."
+      "explanation": "Purpur war die Farbe der Kaiser; im Kaiserpalast geborene Kinder hießen deshalb „Purpurgeborene“."
     },
     "en": {
-      "question": "Which emperor had Roman law collected in the work later called the Corpus Juris Civilis?",
+      "question": "Which color was reserved for the emperor in the Byzantine Empire?",
       "choices": [
-        "Constantine the Great",
-        "Justinian I",
-        "Heraclius",
-        "Basil II"
+        "Green",
+        "Purple",
+        "Black",
+        "White"
       ],
-      "explanation": "Under Justinian I the Code, Digest and Institutes were produced from 529; they were later called the Corpus Juris Civilis."
+      "explanation": "Purple was the emperors' color; children born in the imperial palace were therefore called \"born in the purple.\""
     }
   },
   {

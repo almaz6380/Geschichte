@@ -1,0 +1,730 @@
+[
+  {
+    "id": "q-renaissance-entdeckungen-53",
+    "epochId": "renaissance-entdeckungen",
+    "difficulty": 1,
+    "answer": 0,
+    "de": {
+      "question": "Wer malte die „Mona Lisa“?",
+      "choices": [
+        "Leonardo da Vinci",
+        "Michelangelo",
+        "Raffael",
+        "Albrecht Dürer"
+      ],
+      "explanation": "Die Mona Lisa ist eines der berühmtesten Gemälde Leonardo da Vincis."
+    },
+    "en": {
+      "question": "Who painted the Mona Lisa?",
+      "choices": [
+        "Leonardo da Vinci",
+        "Michelangelo",
+        "Raphael",
+        "Albrecht Dürer"
+      ],
+      "explanation": "The Mona Lisa is one of Leonardo da Vinci's most famous paintings."
+    }
+  },
+  {
+    "id": "q-renaissance-entdeckungen-54",
+    "epochId": "renaissance-entdeckungen",
+    "difficulty": 1,
+    "answer": 3,
+    "de": {
+      "question": "Mit wie vielen Schiffen brach Kolumbus 1492 zu seiner ersten Fahrt auf?",
+      "choices": [
+        "Mit einem",
+        "Mit fünf",
+        "Mit zwölf",
+        "Mit drei"
+      ],
+      "explanation": "Kolumbus segelte mit drei Schiffen im Auftrag der spanischen Krone nach Westen."
+    },
+    "en": {
+      "question": "With how many ships did Columbus set out on his first voyage in 1492?",
+      "choices": [
+        "One",
+        "Five",
+        "Twelve",
+        "Three"
+      ],
+      "explanation": "Columbus sailed west with three ships on behalf of the Spanish crown."
+    }
+  },
+  {
+    "id": "q-renaissance-entdeckungen-55",
+    "epochId": "renaissance-entdeckungen",
+    "difficulty": 1,
+    "answer": 2,
+    "de": {
+      "question": "Wo glaubte Kolumbus bis zu seinem Tod angekommen zu sein?",
+      "choices": [
+        "In Afrika",
+        "In Australien",
+        "An der Ostküste Asiens",
+        "Auf einem neuen Kontinent"
+      ],
+      "explanation": "Kolumbus hielt die Erde für kleiner, als sie ist, und glaubte bis zuletzt, Asien erreicht zu haben."
+    },
+    "en": {
+      "question": "Where did Columbus believe until his death that he had arrived?",
+      "choices": [
+        "In Africa",
+        "In Australia",
+        "On the east coast of Asia",
+        "On a new continent"
+      ],
+      "explanation": "Columbus thought the earth was smaller than it is and believed to the end that he had reached Asia."
+    }
+  },
+  {
+    "id": "q-renaissance-entdeckungen-56",
+    "epochId": "renaissance-entdeckungen",
+    "difficulty": 1,
+    "answer": 1,
+    "de": {
+      "question": "Um welches Kap segelte Vasco da Gama auf dem Seeweg nach Indien?",
+      "choices": [
+        "Um Kap Hoorn",
+        "Um das Kap der Guten Hoffnung",
+        "Um das Nordkap",
+        "Um Kap Verde"
+      ],
+      "explanation": "Da Gama umrundete die Südspitze Afrikas am Kap der Guten Hoffnung und erreichte 1498 Indien."
+    },
+    "en": {
+      "question": "Around which cape did Vasco da Gama sail on the sea route to India?",
+      "choices": [
+        "Cape Horn",
+        "The Cape of Good Hope",
+        "The North Cape",
+        "Cape Verde"
+      ],
+      "explanation": "Da Gama rounded the southern tip of Africa at the Cape of Good Hope and reached India in 1498."
+    }
+  },
+  {
+    "id": "q-renaissance-entdeckungen-57",
+    "epochId": "renaissance-entdeckungen",
+    "difficulty": 1,
+    "answer": 0,
+    "de": {
+      "question": "Nach welchem Seefahrer wurde Amerika benannt?",
+      "choices": [
+        "Nach Amerigo Vespucci",
+        "Nach Christoph Kolumbus",
+        "Nach Ferdinand Magellan",
+        "Nach Vasco da Gama"
+      ],
+      "explanation": "Ein Kartograf benannte den neuen Kontinent 1507 nach Amerigo Vespucci, der ihn als eigene Landmasse beschrieben hatte."
+    },
+    "en": {
+      "question": "After which navigator was America named?",
+      "choices": [
+        "Amerigo Vespucci",
+        "Christopher Columbus",
+        "Ferdinand Magellan",
+        "Vasco da Gama"
+      ],
+      "explanation": "In 1507 a mapmaker named the new continent after Amerigo Vespucci, who had described it as a separate landmass."
+    }
+  },
+  {
+    "id": "q-renaissance-entdeckungen-58",
+    "epochId": "renaissance-entdeckungen",
+    "difficulty": 1,
+    "answer": 3,
+    "de": {
+      "question": "In welcher Stadt lehrte Martin Luther als Professor für Theologie?",
+      "choices": [
+        "In Worms",
+        "In Augsburg",
+        "In Erfurt",
+        "In Wittenberg"
+      ],
+      "explanation": "Luther lehrte in Wittenberg; dort veröffentlichte er 1517 seine 95 Thesen."
+    },
+    "en": {
+      "question": "In which city did Martin Luther teach as a professor of theology?",
+      "choices": [
+        "Worms",
+        "Augsburg",
+        "Erfurt",
+        "Wittenberg"
+      ],
+      "explanation": "Luther taught in Wittenberg, where he published his 95 Theses in 1517."
+    }
+  },
+  {
+    "id": "q-renaissance-entdeckungen-59",
+    "epochId": "renaissance-entdeckungen",
+    "difficulty": 1,
+    "answer": 2,
+    "de": {
+      "question": "In welcher Stadt entwickelte Gutenberg den Buchdruck mit beweglichen Lettern?",
+      "choices": [
+        "In Köln",
+        "In Nürnberg",
+        "In Mainz",
+        "In Venedig"
+      ],
+      "explanation": "Gutenberg arbeitete in Straßburg und Mainz; in Mainz entstand um 1454 seine Bibel."
+    },
+    "en": {
+      "question": "In which city did Gutenberg develop printing with movable type?",
+      "choices": [
+        "Cologne",
+        "Nuremberg",
+        "Mainz",
+        "Venice"
+      ],
+      "explanation": "Gutenberg worked in Strasbourg and Mainz; his Bible was produced in Mainz around 1454."
+    }
+  },
+  {
+    "id": "q-renaissance-entdeckungen-60",
+    "epochId": "renaissance-entdeckungen",
+    "difficulty": 1,
+    "answer": 1,
+    "de": {
+      "question": "Welcher Dichter schrieb zur Zeit Elisabeths I. Dramen wie „Hamlet“ und „Romeo und Julia“?",
+      "choices": [
+        "Miguel de Cervantes",
+        "William Shakespeare",
+        "Dante Alighieri",
+        "Geoffrey Chaucer"
+      ],
+      "explanation": "William Shakespeare schrieb seine berühmten Dramen in der Regierungszeit Elisabeths I. und Jakobs I."
+    },
+    "en": {
+      "question": "Which poet wrote plays such as Hamlet and Romeo and Juliet in the time of Elizabeth I?",
+      "choices": [
+        "Miguel de Cervantes",
+        "William Shakespeare",
+        "Dante Alighieri",
+        "Geoffrey Chaucer"
+      ],
+      "explanation": "William Shakespeare wrote his famous plays during the reigns of Elizabeth I and James I."
+    }
+  },
+  {
+    "id": "q-renaissance-entdeckungen-61",
+    "epochId": "renaissance-entdeckungen",
+    "difficulty": 1,
+    "answer": 0,
+    "de": {
+      "question": "Auf wessen Seite stellte sich Luther im Bauernkrieg von 1525?",
+      "choices": [
+        "Auf die Seite der Fürsten",
+        "Auf die Seite der Bauern",
+        "Auf die Seite des Papstes",
+        "Auf die Seite des Kaisers gegen alle Fürsten"
+      ],
+      "explanation": "Luther verurteilte den Aufstand scharf und stellte sich auf die Seite der Fürsten."
+    },
+    "en": {
+      "question": "Whose side did Luther take in the Peasants' War of 1525?",
+      "choices": [
+        "The princes'",
+        "The peasants'",
+        "The pope's",
+        "The emperor's against all the princes"
+      ],
+      "explanation": "Luther sharply condemned the uprising and took the side of the princes."
+    }
+  },
+  {
+    "id": "q-renaissance-entdeckungen-62",
+    "epochId": "renaissance-entdeckungen",
+    "difficulty": 2,
+    "answer": 3,
+    "de": {
+      "question": "Warum nannte Magellan den großen Ozean „Pazifik“?",
+      "choices": [
+        "Nach einem spanischen Heiligen",
+        "Weil er dort Frieden mit Einheimischen schloss",
+        "Nach dem Namen seines Schiffes",
+        "Wegen seiner ruhigen See"
+      ],
+      "explanation": "Magellan überquerte den Ozean bei ruhigem Wetter und nannte ihn deshalb den Friedlichen, lateinisch pacificus."
+    },
+    "en": {
+      "question": "Why did Magellan call the great ocean the \"Pacific\"?",
+      "choices": [
+        "After a Spanish saint",
+        "Because he made peace with local people there",
+        "After the name of his ship",
+        "Because of its calm waters"
+      ],
+      "explanation": "Magellan crossed the ocean in calm weather and therefore called it the peaceful one, Latin pacificus."
+    }
+  },
+  {
+    "id": "q-renaissance-entdeckungen-63",
+    "epochId": "renaissance-entdeckungen",
+    "difficulty": 2,
+    "answer": 2,
+    "de": {
+      "question": "Welcher englische Seefahrer kämpfte 1588 gegen die Spanische Armada?",
+      "choices": [
+        "James Cook",
+        "Walter Raleigh",
+        "Francis Drake",
+        "Henry Hudson"
+      ],
+      "explanation": "Die wendigen englischen Schiffe unter Howard und Drake beschossen die Armada aus der Distanz."
+    },
+    "en": {
+      "question": "Which English seaman fought against the Spanish Armada in 1588?",
+      "choices": [
+        "James Cook",
+        "Walter Raleigh",
+        "Francis Drake",
+        "Henry Hudson"
+      ],
+      "explanation": "The nimble English ships under Howard and Drake bombarded the Armada from a distance."
+    }
+  },
+  {
+    "id": "q-renaissance-entdeckungen-64",
+    "epochId": "renaissance-entdeckungen",
+    "difficulty": 2,
+    "answer": 1,
+    "de": {
+      "question": "Wessen seit der Antike anerkanntes Weltbild stellte Kopernikus infrage?",
+      "choices": [
+        "Das des Archimedes",
+        "Das des Ptolemäus",
+        "Das des Euklid",
+        "Das des Pythagoras"
+      ],
+      "explanation": "Kopernikus ließ die Erde um die Sonne kreisen und widersprach damit der Lehre des Ptolemäus."
+    },
+    "en": {
+      "question": "Whose world view, accepted since antiquity, did Copernicus challenge?",
+      "choices": [
+        "Archimedes'",
+        "Ptolemy's",
+        "Euclid's",
+        "Pythagoras'"
+      ],
+      "explanation": "Copernicus had the earth orbit the sun, contradicting the teaching of Ptolemy."
+    }
+  },
+  {
+    "id": "q-renaissance-entdeckungen-65",
+    "epochId": "renaissance-entdeckungen",
+    "difficulty": 2,
+    "answer": 0,
+    "de": {
+      "question": "Welcher Papst führte 1582 den nach ihm benannten Kalender ein?",
+      "choices": [
+        "Gregor XIII.",
+        "Julius II.",
+        "Leo X.",
+        "Paul III."
+      ],
+      "explanation": "Papst Gregor XIII. ließ den Julianischen Kalender reformieren; der neue heißt deshalb Gregorianischer Kalender."
+    },
+    "en": {
+      "question": "Which pope introduced the calendar named after him in 1582?",
+      "choices": [
+        "Gregory XIII",
+        "Julius II",
+        "Leo X",
+        "Paul III"
+      ],
+      "explanation": "Pope Gregory XIII had the Julian calendar reformed; the new one is therefore called the Gregorian calendar."
+    }
+  },
+  {
+    "id": "q-renaissance-entdeckungen-66",
+    "epochId": "renaissance-entdeckungen",
+    "difficulty": 2,
+    "answer": 3,
+    "de": {
+      "question": "Wie viele Tage wurden bei der Kalenderreform 1582 übersprungen?",
+      "choices": [
+        "Drei",
+        "Sieben",
+        "Vierzehn",
+        "Zehn"
+      ],
+      "explanation": "Der Julianische Kalender war um zehn Tage in Verzug geraten; auf den 4. folgte deshalb der 15. Oktober 1582."
+    },
+    "en": {
+      "question": "How many days were skipped in the calendar reform of 1582?",
+      "choices": [
+        "Three",
+        "Seven",
+        "Fourteen",
+        "Ten"
+      ],
+      "explanation": "The Julian calendar had fallen ten days behind, so October 4, 1582, was followed by October 15."
+    }
+  },
+  {
+    "id": "q-renaissance-entdeckungen-67",
+    "epochId": "renaissance-entdeckungen",
+    "difficulty": 2,
+    "answer": 2,
+    "de": {
+      "question": "Welche Hochzeit hatte 1572 viele Hugenottenführer nach Paris geführt, kurz vor der Bartholomäusnacht?",
+      "choices": [
+        "Die Hochzeit Heinrichs VIII. mit Anne Boleyn",
+        "Die Hochzeit Philipps II. mit Maria Tudor",
+        "Die Hochzeit Heinrichs von Navarra mit Margarete von Valois",
+        "Die Hochzeit Ferdinands mit Isabella"
+      ],
+      "explanation": "Zur Hochzeit des protestantischen Heinrich von Navarra mit der Schwester des Königs kamen viele Hugenotten nach Paris."
+    },
+    "en": {
+      "question": "Which wedding had brought many Huguenot leaders to Paris in 1572, shortly before the St. Bartholomew's Day Massacre?",
+      "choices": [
+        "The wedding of Henry VIII and Anne Boleyn",
+        "The wedding of Philip II and Mary Tudor",
+        "The wedding of Henry of Navarre and Margaret of Valois",
+        "The wedding of Ferdinand and Isabella"
+      ],
+      "explanation": "Many Huguenots came to Paris for the wedding of the Protestant Henry of Navarre to the king's sister."
+    }
+  },
+  {
+    "id": "q-renaissance-entdeckungen-68",
+    "epochId": "renaissance-entdeckungen",
+    "difficulty": 2,
+    "answer": 1,
+    "de": {
+      "question": "Welche berühmte Marmorskulptur Michelangelos steht im Petersdom?",
+      "choices": [
+        "Der David",
+        "Die Pietà",
+        "Der Moses",
+        "Der Bacchus"
+      ],
+      "explanation": "Mit der Pietà im Petersdom und dem David in Florenz wurde Michelangelo schon jung berühmt."
+    },
+    "en": {
+      "question": "Which famous marble sculpture by Michelangelo stands in St. Peter's Basilica?",
+      "choices": [
+        "David",
+        "The Pietà",
+        "Moses",
+        "Bacchus"
+      ],
+      "explanation": "With the Pietà in St. Peter's and the David in Florence, Michelangelo became famous at a young age."
+    }
+  },
+  {
+    "id": "q-renaissance-entdeckungen-69",
+    "epochId": "renaissance-entdeckungen",
+    "difficulty": 2,
+    "answer": 0,
+    "de": {
+      "question": "Von welchem spanischen Hafen aus brach Kolumbus 1492 auf?",
+      "choices": [
+        "Von Palos",
+        "Von Barcelona",
+        "Von Lissabon",
+        "Von Cádiz"
+      ],
+      "explanation": "Kolumbus segelte im Auftrag der spanischen Krone von Palos aus nach Westen."
+    },
+    "en": {
+      "question": "From which Spanish port did Columbus set out in 1492?",
+      "choices": [
+        "Palos",
+        "Barcelona",
+        "Lisbon",
+        "Cádiz"
+      ],
+      "explanation": "Columbus sailed west from Palos on behalf of the Spanish crown."
+    }
+  },
+  {
+    "id": "q-renaissance-entdeckungen-70",
+    "epochId": "renaissance-entdeckungen",
+    "difficulty": 2,
+    "answer": 3,
+    "de": {
+      "question": "Wer schrieb 1516 das Buch „Utopia“ über einen erdachten idealen Staat?",
+      "choices": [
+        "Erasmus von Rotterdam",
+        "Niccolò Machiavelli",
+        "Francis Bacon",
+        "Thomas Morus"
+      ],
+      "explanation": "Der englische Humanist Thomas Morus beschrieb in „Utopia“ eine Insel mit einer erdachten, gerechteren Ordnung."
+    },
+    "en": {
+      "question": "Who wrote the book Utopia, about an imagined ideal state, in 1516?",
+      "choices": [
+        "Erasmus of Rotterdam",
+        "Niccolò Machiavelli",
+        "Francis Bacon",
+        "Thomas More"
+      ],
+      "explanation": "The English humanist Thomas More described an island with an imagined, fairer order in Utopia."
+    }
+  },
+  {
+    "id": "q-renaissance-entdeckungen-71",
+    "epochId": "renaissance-entdeckungen",
+    "difficulty": 2,
+    "answer": 2,
+    "de": {
+      "question": "Aus welcher Stadt stammte der Maler Albrecht Dürer?",
+      "choices": [
+        "Aus Augsburg",
+        "Aus Florenz",
+        "Aus Nürnberg",
+        "Aus Wittenberg"
+      ],
+      "explanation": "Albrecht Dürer wurde 1471 in Nürnberg geboren und brachte Ideen der italienischen Renaissance nach Deutschland."
+    },
+    "en": {
+      "question": "Which city did the painter Albrecht Dürer come from?",
+      "choices": [
+        "Augsburg",
+        "Florence",
+        "Nuremberg",
+        "Wittenberg"
+      ],
+      "explanation": "Albrecht Dürer was born in Nuremberg in 1471 and brought ideas of the Italian Renaissance to Germany."
+    }
+  },
+  {
+    "id": "q-renaissance-entdeckungen-72",
+    "epochId": "renaissance-entdeckungen",
+    "difficulty": 3,
+    "answer": 1,
+    "de": {
+      "question": "Wie heißt das Hauptwerk, das Kopernikus 1543 veröffentlichte?",
+      "choices": [
+        "De humani corporis fabrica",
+        "De revolutionibus orbium coelestium",
+        "Novum Instrumentum",
+        "Institutio Christianae Religionis"
+      ],
+      "explanation": "„De revolutionibus orbium coelestium“, Über die Umschwünge der Himmelskreise, erschien kurz vor seinem Tod in Nürnberg."
+    },
+    "en": {
+      "question": "What is the main work that Copernicus published in 1543 called?",
+      "choices": [
+        "De humani corporis fabrica",
+        "De revolutionibus orbium coelestium",
+        "Novum Instrumentum",
+        "Institutio Christianae Religionis"
+      ],
+      "explanation": "De revolutionibus orbium coelestium, On the Revolutions of the Heavenly Spheres, appeared in Nuremberg shortly before his death."
+    }
+  },
+  {
+    "id": "q-renaissance-entdeckungen-73",
+    "epochId": "renaissance-entdeckungen",
+    "difficulty": 3,
+    "answer": 0,
+    "de": {
+      "question": "Welcher Astronom berechnete in einer Kommission die neue Schaltregel des Gregorianischen Kalenders?",
+      "choices": [
+        "Christoph Clavius",
+        "Johannes Kepler",
+        "Tycho Brahe",
+        "Galileo Galilei"
+      ],
+      "explanation": "Eine Kommission um den Jesuiten und Astronomen Christoph Clavius erarbeitete die neue Schaltregel."
+    },
+    "en": {
+      "question": "Which astronomer worked out the new leap-year rule of the Gregorian calendar in a commission?",
+      "choices": [
+        "Christopher Clavius",
+        "Johannes Kepler",
+        "Tycho Brahe",
+        "Galileo Galilei"
+      ],
+      "explanation": "A commission around the Jesuit astronomer Christopher Clavius worked out the new leap-year rule."
+    }
+  },
+  {
+    "id": "q-renaissance-entdeckungen-74",
+    "epochId": "renaissance-entdeckungen",
+    "difficulty": 3,
+    "answer": 3,
+    "de": {
+      "question": "Auf welchen Hugenottenführer wurde kurz vor der Bartholomäusnacht 1572 ein Anschlag verübt?",
+      "choices": [
+        "Heinrich von Navarra",
+        "Johannes Calvin",
+        "Theodor Beza",
+        "Admiral Coligny"
+      ],
+      "explanation": "Nach einem gescheiterten Anschlag auf Admiral Coligny ließ der Hof die Hugenottenführer töten."
+    },
+    "en": {
+      "question": "Which Huguenot leader was the target of an assassination attempt shortly before the St. Bartholomew's Day Massacre of 1572?",
+      "choices": [
+        "Henry of Navarre",
+        "John Calvin",
+        "Theodore Beza",
+        "Admiral Coligny"
+      ],
+      "explanation": "After a failed attack on Admiral Coligny, the court had the Huguenot leaders killed."
+    }
+  },
+  {
+    "id": "q-renaissance-entdeckungen-75",
+    "epochId": "renaissance-entdeckungen",
+    "difficulty": 3,
+    "answer": 2,
+    "de": {
+      "question": "An welcher Universität lehrte Andreas Vesalius, als er die Anatomie durch eigene Sektionen erneuerte?",
+      "choices": [
+        "In Bologna",
+        "In Paris",
+        "In Padua",
+        "In Heidelberg"
+      ],
+      "explanation": "Der Brüsseler Vesalius lehrte in Padua und sezierte selbst, statt einem Gehilfen zuzusehen."
+    },
+    "en": {
+      "question": "At which university did Andreas Vesalius teach when he renewed anatomy through his own dissections?",
+      "choices": [
+        "Bologna",
+        "Paris",
+        "Padua",
+        "Heidelberg"
+      ],
+      "explanation": "Vesalius, from Brussels, taught in Padua and dissected bodies himself instead of watching an assistant."
+    }
+  },
+  {
+    "id": "q-renaissance-entdeckungen-76",
+    "epochId": "renaissance-entdeckungen",
+    "difficulty": 3,
+    "answer": 1,
+    "de": {
+      "question": "Was war das Besondere an Brunelleschis Bau der Florentiner Domkuppel?",
+      "choices": [
+        "Sie bestand ganz aus Glas",
+        "Sie wurde ohne hölzernes Lehrgerüst errichtet",
+        "Sie war die erste Kuppel aus Stahl",
+        "Sie wurde in nur einem Jahr gebaut"
+      ],
+      "explanation": "Brunelleschi entwarf eine doppelschalige Kuppel, die ohne Lehrgerüst aus Holz errichtet wurde."
+    },
+    "en": {
+      "question": "What was special about Brunelleschi's construction of the Florence Cathedral dome?",
+      "choices": [
+        "It was made entirely of glass",
+        "It was built without wooden centering",
+        "It was the first steel dome",
+        "It was built in just one year"
+      ],
+      "explanation": "Brunelleschi designed a double-shelled dome that was built without wooden centering."
+    }
+  },
+  {
+    "id": "q-renaissance-entdeckungen-77",
+    "epochId": "renaissance-entdeckungen",
+    "difficulty": 3,
+    "answer": 0,
+    "de": {
+      "question": "Wie heißt das Hauptwerk, das Johannes Calvin 1536 in Basel veröffentlichte?",
+      "choices": [
+        "Institutio Christianae Religionis",
+        "De servo arbitrio",
+        "Lob der Torheit",
+        "Novum Instrumentum"
+      ],
+      "explanation": "Calvin musste aus Frankreich fliehen und veröffentlichte 1536 in Basel die „Institutio Christianae Religionis“."
+    },
+    "en": {
+      "question": "What is the main work that John Calvin published in Basel in 1536 called?",
+      "choices": [
+        "Institutes of the Christian Religion",
+        "On the Bondage of the Will",
+        "The Praise of Folly",
+        "Novum Instrumentum"
+      ],
+      "explanation": "Calvin had to flee France and published the Institutes of the Christian Religion in Basel in 1536."
+    }
+  },
+  {
+    "id": "q-renaissance-entdeckungen-78",
+    "epochId": "renaissance-entdeckungen",
+    "difficulty": 3,
+    "answer": 3,
+    "de": {
+      "question": "Wessen Heere schlugen 1525 die aufständischen Bauern im Süden Deutschlands?",
+      "choices": [
+        "Die des Schmalkaldischen Bundes",
+        "Die der Hanse",
+        "Die des Deutschen Ordens",
+        "Die des Schwäbischen Bundes"
+      ],
+      "explanation": "Die Heere des Schwäbischen Bundes schlugen die Bauern; Tausende verloren ihr Leben."
+    },
+    "en": {
+      "question": "Whose armies defeated the rebellious peasants in southern Germany in 1525?",
+      "choices": [
+        "Those of the Schmalkaldic League",
+        "Those of the Hanseatic League",
+        "Those of the Teutonic Order",
+        "Those of the Swabian League"
+      ],
+      "explanation": "The armies of the Swabian League defeated the peasants, and thousands lost their lives."
+    }
+  },
+  {
+    "id": "q-renaissance-entdeckungen-79",
+    "epochId": "renaissance-entdeckungen",
+    "difficulty": 3,
+    "answer": 2,
+    "de": {
+      "question": "Wem überließ Karl V. die Verhandlungen zum Augsburger Religionsfrieden von 1555?",
+      "choices": [
+        "Seinem Sohn Philipp",
+        "Martin Luther",
+        "Seinem Bruder Ferdinand",
+        "Jakob Fugger"
+      ],
+      "explanation": "Karl V. sah ein, dass sich die Protestanten nicht zwingen ließen, und überließ die Verhandlungen seinem Bruder Ferdinand."
+    },
+    "en": {
+      "question": "To whom did Charles V leave the negotiations for the Peace of Augsburg in 1555?",
+      "choices": [
+        "His son Philip",
+        "Martin Luther",
+        "His brother Ferdinand",
+        "Jakob Fugger"
+      ],
+      "explanation": "Charles V realized the Protestants could not be forced back and left the negotiations to his brother Ferdinand."
+    }
+  },
+  {
+    "id": "q-renaissance-entdeckungen-80",
+    "epochId": "renaissance-entdeckungen",
+    "difficulty": 3,
+    "answer": 1,
+    "de": {
+      "question": "Bei der Verteidigung welcher Stadt wurde Ignatius von Loyola 1521 schwer verwundet?",
+      "choices": [
+        "Granada",
+        "Pamplona",
+        "Toledo",
+        "Barcelona"
+      ],
+      "explanation": "In Pamplona zerschmetterte eine Kanonenkugel sein Bein; während der Genesung wandte er sich dem geistlichen Leben zu."
+    },
+    "en": {
+      "question": "In the defense of which city was Ignatius of Loyola badly wounded in 1521?",
+      "choices": [
+        "Granada",
+        "Pamplona",
+        "Toledo",
+        "Barcelona"
+      ],
+      "explanation": "At Pamplona a cannonball shattered his leg; while recovering he turned to the spiritual life."
+    }
+  }
+]

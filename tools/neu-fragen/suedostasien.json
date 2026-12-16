@@ -31,24 +31,24 @@
     "difficulty": 1,
     "answer": 3,
     "de": {
-      "question": "Welcher Seefahrer fiel 1521 auf der philippinischen Insel Mactan?",
+      "question": "Welches Getreide war die wichtigste Nahrungsgrundlage der Reiche von Angkor und Pagan?",
       "choices": [
-        "Vasco da Gama",
-        "Christoph Kolumbus",
-        "Francis Drake",
-        "Ferdinand Magellan"
+        "Weizen",
+        "Mais",
+        "Hirse",
+        "Reis"
       ],
-      "explanation": "Magellan erreichte 1521 die Philippinen und fiel auf Mactan im Kampf gegen die Krieger Lapulapus."
+      "explanation": "Kanäle und Bewässerungsanlagen, etwa in Angkor oder bei Kyaukse in Pagan, sicherten die Reisversorgung der Städte."
     },
     "en": {
-      "question": "Which navigator was killed in 1521 on the Philippine island of Mactan?",
+      "question": "Which grain was the main food staple of the kingdoms of Angkor and Pagan?",
       "choices": [
-        "Vasco da Gama",
-        "Christopher Columbus",
-        "Francis Drake",
-        "Ferdinand Magellan"
+        "Wheat",
+        "Corn",
+        "Millet",
+        "Rice"
       ],
-      "explanation": "Magellan reached the Philippines in 1521 and died on Mactan fighting the warriors of Lapulapu."
+      "explanation": "Canals and irrigation works, for example at Angkor or near Kyaukse in Pagan, secured the rice supply of the cities."
     }
   },
   {
@@ -187,24 +187,24 @@
     "difficulty": 1,
     "answer": 1,
     "de": {
-      "question": "Welches Bauwerk ist heute das Nationalsymbol Kambodschas und steht auf seiner Flagge?",
+      "question": "Unter welchem Namen ist das frühere Birma heute bekannt?",
       "choices": [
-        "Borobudur",
-        "Angkor Wat",
-        "Die Shwezigon-Pagode",
-        "Prambanan"
+        "Thailand",
+        "Myanmar",
+        "Laos",
+        "Bangladesch"
       ],
-      "explanation": "Angkor Wat ist die größte Tempelanlage der Welt und als Nationalsymbol auf der Flagge Kambodschas abgebildet."
+      "explanation": "Das Land am Irrawaddy, in dem einst Pagan lag, heißt heute offiziell Myanmar."
     },
     "en": {
-      "question": "Which building is Cambodia's national symbol and appears on its flag?",
+      "question": "By what name is the former Burma known today?",
       "choices": [
-        "Borobudur",
-        "Angkor Wat",
-        "The Shwezigon Pagoda",
-        "Prambanan"
+        "Thailand",
+        "Myanmar",
+        "Laos",
+        "Bangladesh"
       ],
-      "explanation": "Angkor Wat is the largest temple complex in the world and appears on Cambodia's flag as the national symbol."
+      "explanation": "The country on the Irrawaddy, where Pagan once lay, is officially called Myanmar today."
     }
   },
   {
@@ -239,24 +239,24 @@
     "difficulty": 2,
     "answer": 3,
     "de": {
-      "question": "Welcher Khmer-König ließ Angkor Wat errichten?",
+      "question": "Auf welcher Insel landete Legazpi 1565 und gründete die erste dauerhafte spanische Siedlung der Philippinen?",
       "choices": [
-        "Jayavarman VII.",
-        "Jayavarman II.",
-        "Indravarman I.",
-        "Suryavarman II."
+        "Luzon",
+        "Mindanao",
+        "Mactan",
+        "Cebu"
       ],
-      "explanation": "Suryavarman II. ließ Angkor Wat in der ersten Hälfte des 12. Jahrhunderts als Tempel und eigenes Grabmal bauen."
+      "explanation": "1565 landete Legazpi auf Cebu; erst 1571 eroberte er Maynila und machte es zur Hauptstadt."
     },
     "en": {
-      "question": "Which Khmer king had Angkor Wat built?",
+      "question": "On which island did Legazpi land in 1565 and found the first permanent Spanish settlement in the Philippines?",
       "choices": [
-        "Jayavarman VII",
-        "Jayavarman II",
-        "Indravarman I",
-        "Suryavarman II"
+        "Luzon",
+        "Mindanao",
+        "Mactan",
+        "Cebu"
       ],
-      "explanation": "Suryavarman II built Angkor Wat in the first half of the 12th century as a temple and his own tomb."
+      "explanation": "Legazpi landed on Cebu in 1565; only in 1571 did he take Maynila and make it the capital."
     }
   },
   {
@@ -343,24 +343,24 @@
     "difficulty": 2,
     "answer": 3,
     "de": {
-      "question": "Gegen welche chinesische Dynastie führte Lê Lợi ab 1418 seinen Aufstand?",
+      "question": "Welche Rohstoffe wurden auf der Malaiischen Halbinsel unter britischer Kontrolle zu wichtigen Exportgütern?",
       "choices": [
-        "Yuan",
-        "Qing",
-        "Song",
-        "Ming"
+        "Gold und Silber",
+        "Kaffee und Tee",
+        "Baumwolle und Indigo",
+        "Zinn und Kautschuk"
       ],
-      "explanation": "Die Ming hatten Đại Việt 1407 erobert; Lê Lợi vertrieb sie und bestieg 1428 als Kaiser den Thron."
+      "explanation": "Ab 1874 kamen die malaiischen Sultanate unter britische Kontrolle; Zinn und später Kautschuk wurden wichtige Exportgüter."
     },
     "en": {
-      "question": "Against which Chinese dynasty did Lê Lợi lead his uprising from 1418?",
+      "question": "Which raw materials became important exports of the Malay Peninsula under British control?",
       "choices": [
-        "Yuan",
-        "Qing",
-        "Song",
-        "Ming"
+        "Gold and silver",
+        "Coffee and tea",
+        "Cotton and indigo",
+        "Tin and rubber"
       ],
-      "explanation": "The Ming had conquered Đại Việt in 1407; Lê Lợi drove them out and took the throne as emperor in 1428."
+      "explanation": "From 1874 the Malay sultanates came under British control; tin and later rubber became important exports."
     }
   },
   {
@@ -525,24 +525,24 @@
     "difficulty": 3,
     "answer": 0,
     "de": {
-      "question": "Welches südindische Reich griff 1025 Srivijaya an?",
+      "question": "Mit dem Bau welcher Pagode begann König Anawrahta in Pagan?",
       "choices": [
-        "Das Chola-Reich",
-        "Das Gupta-Reich",
-        "Das Maurya-Reich",
-        "Das Mogulreich"
+        "Der Shwezigon-Pagode",
+        "Der Shwedagon-Pagode",
+        "Dem Bayon",
+        "Dem Borobudur"
       ],
-      "explanation": "Nach dem Angriff der Chola 1025 verlor Srivijaya an Bedeutung und zerfiel im 13. Jahrhundert."
+      "explanation": "Anawrahta ließ Bewässerungsanlagen ausbauen und begann den Bau der Shwezigon-Pagode in Pagan."
     },
     "en": {
-      "question": "Which South Indian empire attacked Srivijaya in 1025?",
+      "question": "Which pagoda did King Anawrahta begin building in Pagan?",
       "choices": [
-        "The Chola Empire",
-        "The Gupta Empire",
-        "The Maurya Empire",
-        "The Mughal Empire"
+        "The Shwezigon Pagoda",
+        "The Shwedagon Pagoda",
+        "The Bayon",
+        "Borobudur"
       ],
-      "explanation": "After the Chola attack in 1025, Srivijaya declined and broke apart in the 13th century."
+      "explanation": "Anawrahta expanded irrigation works and began building the Shwezigon Pagoda in Pagan."
     }
   },
   {
