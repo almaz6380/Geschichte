@@ -2,7 +2,7 @@
 import { DB } from '../data.js';
 import { roundFinished } from '../ads.js';
 import { esc, setTitle, backLink, progressBar, announce, formatRange, formatYear, lifeSpan, showToast } from '../ui.js';
-import { pickSortRound, scoreOrder, moveItem, pickYearRound, scoreYearGuess, toYear, pickWhoRound, whoPoints, SORT_ROUNDS, SORT_SIZE, WHO_MAX_HINTS } from '../games.js';
+import { pickSortRound, scoreOrder, moveItem, pickYearRound, scoreYearGuess, toYear, pickWhoRound, whoPoints, SORT_ROUNDS, SORT_SIZE, WHO_MAX_HINTS, tfStatement, tfKey, TF_SECONDS } from '../games.js';
 import { saveGameScore, getGameBest } from '../store.js';
 import { bindQuizKeys, setKeyHandler, keyHandler, KEYS } from './quizrunner.js';
 import { t, plural } from '../i18n.js';
@@ -313,4 +313,107 @@ function playWho(el, epochId, restart) {
     setKeyHandler(keyHandler({ count: done ? 0 : options.length, onChoose: done ? null : choose, onEnter: done ? go : null }));
   }
   draw();
+}
+
+// ---------- Wahr oder falsch (seit 1.6) ----------
+// 60 Sekunden, so viele Aussagen wie möglich. Gezählt werden richtige Antworten; eine falsche
+// zeigt kurz die Auflösung (das kostet Zeit, mehr Strafe braucht es nicht).
+
+export function renderTrueFalse(el) {
+  const unbind = bindQuizKeys();
+  const title = t('tf.title');
+  let stop = () => {};
+  const start = () => intro(el, { title, text: t('tf.intro'), game: 'tf', onStart: (epochId) => { stop = playTrueFalse(el, epochId, start); } });
+  start();
+  return () => { stop(); unbind(); };
+}
+
+function tfPool(epochId) {
+  return {
+    events: poolEvents(epochId),
+    persons: epochId ? DB.persons.filter((p) => p.epochId === epochId) : DB.persons,
+    epochs: DB.epochs,
+  };
+}
+
+function tfClaim(s) {
+  if (s.kind === 'year') return `<div class="tf-ask">${esc(t('tf.ask.year'))}</div>
+    <div class="tf-main">${esc(s.event.title)}</div><div class="tf-big">${esc(formatYear(s.year))}</div>`;
+  if (s.kind === 'order') return `<div class="tf-ask">${esc(t('tf.ask.order'))}</div>
+    <div class="tf-main">${esc(s.first.title)}</div><div class="tf-mid">${esc(t('tf.before'))}</div><div class="tf-main">${esc(s.second.title)}</div>`;
+  return `<div class="tf-ask">${esc(t('tf.ask.epoch'))}</div>
+    <div class="tf-main">${esc(s.person.name)}</div><div class="tf-mid">→</div><div class="tf-big tf-epoch">${esc(s.epoch.title)}</div>`;
+}
+
+function tfFix(s) {
+  if (s.kind === 'year') return t('tf.fix.year', { year: formatYear(s.event.year) });
+  if (s.kind === 'order') return t('tf.fix.order', { first: s.second.title, second: s.first.title });
+  return t('tf.fix.epoch', { epoch: (s.correct || s.epoch).title });
+}
+
+function playTrueFalse(el, epochId, restart) {
+  const title = t('tf.title');
+  const pool = tfPool(epochId);
+  if (pool.events.length < 4) { showToast(t('games.tooFew')); restart(); return () => {}; }
+  let score = 0;
+  let answered = 0;
+  let current = null;
+  let feedback = null; // { ok, text }
+  let ended = false;
+  const recent = [];
+  const endsAt = Date.now() + TF_SECONDS * 1000;
+
+  function nextStatement() {
+    for (let i = 0; i < 20; i++) {
+      const st = tfStatement(pool);
+      if (!recent.includes(tfKey(st))) { recent.push(tfKey(st)); if (recent.length > 30) recent.shift(); return st; }
+    }
+    return tfStatement(pool);
+  }
+
+  const left = () => Math.max(0, Math.ceil((endsAt - Date.now()) / 1000));
+  const timer = setInterval(() => {
+    const box = el.querySelector('#tf-time');
+    if (box) box.textContent = t('tf.time', { s: left() });
+    if (left() <= 0) end();
+  }, 250);
+
+  function end() {
+    if (ended) return;
+    ended = true;
+    clearInterval(timer);
+    finish(el, { title, game: 'tf', score, max: answered, again: () => playTrueFalse(el, epochId, restart) });
+  }
+
+  function answer(said) {
+    if (ended || feedback) return;
+    answered++;
+    const ok = said === current.truth;
+    if (ok) { score++; current = nextStatement(); draw(); return; }
+    feedback = { text: tfFix(current) };
+    draw();
+    setTimeout(() => { feedback = null; current = nextStatement(); if (!ended) draw(); }, 1300);
+  }
+
+  function draw() {
+    el.innerHTML = `${back()}<div class="quiz-card card tf-card${feedback ? ' tf-wrong' : ''}">
+      <div class="quiz-top"><span id="tf-time">${esc(t('tf.time', { s: left() }))}</span><span>${esc(t('tf.score', { n: score }))}</span></div>
+      <div class="tf-claim" id="quiz-q">${tfClaim(current)}</div>
+      ${feedback ? `<div class="quiz-feedback nok" role="status"><b>${esc(t('tf.wrong'))}</b> ${esc(feedback.text)}</div>` : ''}
+      <div class="tf-buttons">
+        <button type="button" class="btn tf-no" id="tf-no" ${feedback ? 'disabled' : ''}>✗ ${esc(t('tf.false'))}</button>
+        <button type="button" class="btn btn-primary tf-yes" id="tf-yes" ${feedback ? 'disabled' : ''}>✓ ${esc(t('tf.true'))}</button>
+      </div>
+    </div>`;
+    el.querySelector('#tf-no').addEventListener('click', () => answer(false));
+    el.querySelector('#tf-yes').addEventListener('click', () => answer(true));
+  }
+
+  setKeyHandler((e) => {
+    if (e.key === 'ArrowLeft' || e.key.toLowerCase() === 'f') { e.preventDefault(); answer(false); }
+    if (e.key === 'ArrowRight' || e.key.toLowerCase() === 'w' || e.key.toLowerCase() === 't') { e.preventDefault(); answer(true); }
+  });
+  current = nextStatement();
+  draw();
+  return () => { ended = true; clearInterval(timer); };
 }

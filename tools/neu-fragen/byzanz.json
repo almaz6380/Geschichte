@@ -1,0 +1,730 @@
+[
+  {
+    "id": "q-byzanz-53",
+    "epochId": "byzanz",
+    "difficulty": 1,
+    "answer": 2,
+    "de": {
+      "question": "An welcher Meerenge zwischen Europa und Asien liegt Konstantinopel?",
+      "choices": [
+        "An den Dardanellen",
+        "An der Straße von Gibraltar",
+        "Am Bosporus",
+        "An der Straße von Messina"
+      ],
+      "explanation": "Konstantinopel liegt am Bosporus, der Meerenge zwischen Europa und Asien, und verband so Handelswege beider Kontinente."
+    },
+    "en": {
+      "question": "On which strait between Europe and Asia does Constantinople lie?",
+      "choices": [
+        "The Dardanelles",
+        "The Strait of Gibraltar",
+        "The Bosporus",
+        "The Strait of Messina"
+      ],
+      "explanation": "Constantinople lies on the Bosporus, the strait between Europe and Asia, linking the trade routes of both continents."
+    }
+  },
+  {
+    "id": "q-byzanz-54",
+    "epochId": "byzanz",
+    "difficulty": 1,
+    "answer": 1,
+    "de": {
+      "question": "Welcher Kaiser ließ das römische Recht im später Corpus Iuris Civilis genannten Werk sammeln?",
+      "choices": [
+        "Konstantin der Große",
+        "Justinian I.",
+        "Herakleios",
+        "Basileios II."
+      ],
+      "explanation": "Unter Justinian I. entstanden ab 529 Codex, Digesten und Institutionen, die später Corpus Iuris Civilis genannt wurden."
+    },
+    "en": {
+      "question": "Which emperor had Roman law collected in the work later called the Corpus Juris Civilis?",
+      "choices": [
+        "Constantine the Great",
+        "Justinian I",
+        "Heraclius",
+        "Basil II"
+      ],
+      "explanation": "Under Justinian I the Code, Digest and Institutes were produced from 529; they were later called the Corpus Juris Civilis."
+    }
+  },
+  {
+    "id": "q-byzanz-55",
+    "epochId": "byzanz",
+    "difficulty": 1,
+    "answer": 0,
+    "de": {
+      "question": "Wie heißen die gemalten Heiligenbilder, die in der orthodoxen Kirche verehrt werden?",
+      "choices": [
+        "Ikonen",
+        "Fresken",
+        "Mosaike",
+        "Miniaturen"
+      ],
+      "explanation": "Seit dem Ende des Bilderstreits 843 sind Ikonen fester Bestandteil von Gottesdienst und Frömmigkeit der Orthodoxie."
+    },
+    "en": {
+      "question": "What are the painted holy images venerated in the Orthodox Church called?",
+      "choices": [
+        "Icons",
+        "Frescoes",
+        "Mosaics",
+        "Miniatures"
+      ],
+      "explanation": "Since the end of Iconoclasm in 843, icons have been a fixed part of Orthodox worship and piety."
+    }
+  },
+  {
+    "id": "q-byzanz-56",
+    "epochId": "byzanz",
+    "difficulty": 1,
+    "answer": 3,
+    "de": {
+      "question": "Wie heißt das frühere Konstantinopel heute?",
+      "choices": [
+        "Izmir",
+        "Ankara",
+        "Edirne",
+        "Istanbul"
+      ],
+      "explanation": "Konstantinopel ist das heutige Istanbul, die größte Stadt der Türkei."
+    },
+    "en": {
+      "question": "What is the former Constantinople called today?",
+      "choices": [
+        "Izmir",
+        "Ankara",
+        "Edirne",
+        "Istanbul"
+      ],
+      "explanation": "Constantinople is today's Istanbul, the largest city in Turkey."
+    }
+  },
+  {
+    "id": "q-byzanz-57",
+    "epochId": "byzanz",
+    "difficulty": 1,
+    "answer": 2,
+    "de": {
+      "question": "Welche Schrift entstand im Umfeld der Schüler Kyrills und Methods in Bulgarien und wird heute etwa für Russisch verwendet?",
+      "choices": [
+        "Die lateinische Schrift",
+        "Die griechische Schrift",
+        "Die kyrillische Schrift",
+        "Die armenische Schrift"
+      ],
+      "explanation": "Schüler der Slawenapostel entwickelten in Bulgarien die kyrillische Schrift, benannt nach Kyrill."
+    },
+    "en": {
+      "question": "Which alphabet arose among the disciples of Cyril and Methodius in Bulgaria and is used today for Russian, for example?",
+      "choices": [
+        "The Latin alphabet",
+        "The Greek alphabet",
+        "The Cyrillic alphabet",
+        "The Armenian alphabet"
+      ],
+      "explanation": "Disciples of the Apostles to the Slavs developed the Cyrillic alphabet in Bulgaria, named after Cyril."
+    }
+  },
+  {
+    "id": "q-byzanz-58",
+    "epochId": "byzanz",
+    "difficulty": 1,
+    "answer": 1,
+    "de": {
+      "question": "Wo fanden in Konstantinopel die Wagenrennen statt, für die die Zirkusparteien jubelten?",
+      "choices": [
+        "Im Kolosseum",
+        "Im Hippodrom",
+        "In der Hagia Sophia",
+        "Im Kaiserpalast"
+      ],
+      "explanation": "Im Hippodrom fanden die Wagenrennen statt; dort trafen sich auch die Zirkusparteien der Blauen und Grünen."
+    },
+    "en": {
+      "question": "Where in Constantinople were the chariot races held that the circus factions cheered?",
+      "choices": [
+        "In the Colosseum",
+        "In the Hippodrome",
+        "In the Hagia Sophia",
+        "In the imperial palace"
+      ],
+      "explanation": "Chariot races took place in the Hippodrome, where the Blue and Green circus factions also gathered."
+    }
+  },
+  {
+    "id": "q-byzanz-59",
+    "epochId": "byzanz",
+    "difficulty": 1,
+    "answer": 0,
+    "de": {
+      "question": "Welche Kirche ging aus der Kirche des Byzantinischen Reiches hervor?",
+      "choices": [
+        "Die orthodoxe Kirche",
+        "Die katholische Kirche",
+        "Die evangelische Kirche",
+        "Die anglikanische Kirche"
+      ],
+      "explanation": "Die griechischsprachige Reichskirche wurde zur Grundlage der orthodoxen Kirche von Griechenland bis Russland."
+    },
+    "en": {
+      "question": "Which church grew out of the church of the Byzantine Empire?",
+      "choices": [
+        "The Orthodox Church",
+        "The Catholic Church",
+        "The Protestant Church",
+        "The Anglican Church"
+      ],
+      "explanation": "The Greek-speaking imperial church became the basis of the Orthodox Church from Greece to Russia."
+    }
+  },
+  {
+    "id": "q-byzanz-60",
+    "epochId": "byzanz",
+    "difficulty": 1,
+    "answer": 3,
+    "de": {
+      "question": "Welches germanische Volk eroberte ab 568 große Teile Italiens?",
+      "choices": [
+        "Die Vandalen",
+        "Die Franken",
+        "Die Westgoten",
+        "Die Langobarden"
+      ],
+      "explanation": "Kurz nach dem Ende der Gotenkriege drangen 568 die Langobarden nach Italien ein und eroberten große Teile des Landes."
+    },
+    "en": {
+      "question": "Which Germanic people conquered large parts of Italy from 568?",
+      "choices": [
+        "The Vandals",
+        "The Franks",
+        "The Visigoths",
+        "The Lombards"
+      ],
+      "explanation": "Shortly after the Gothic Wars, the Lombards invaded Italy in 568 and conquered large parts of the country."
+    }
+  },
+  {
+    "id": "q-byzanz-61",
+    "epochId": "byzanz",
+    "difficulty": 1,
+    "answer": 2,
+    "de": {
+      "question": "Welche Stadt war die Hauptstadt des Vandalenreichs, das Belisar eroberte?",
+      "choices": [
+        "Alexandria",
+        "Ravenna",
+        "Karthago",
+        "Tunis"
+      ],
+      "explanation": "Die Vandalen beherrschten seit 439 Nordafrika mit der Hauptstadt Karthago, wo Belisar 533 einzog."
+    },
+    "en": {
+      "question": "Which city was the capital of the Vandal kingdom that Belisarius conquered?",
+      "choices": [
+        "Alexandria",
+        "Ravenna",
+        "Carthage",
+        "Tunis"
+      ],
+      "explanation": "The Vandals had ruled North Africa from Carthage since 439; Belisarius entered the city in 533."
+    }
+  },
+  {
+    "id": "q-byzanz-62",
+    "epochId": "byzanz",
+    "difficulty": 2,
+    "answer": 1,
+    "de": {
+      "question": "Welcher Feldherr besiegte 552 die Ostgoten in der Schlacht von Busta Gallorum?",
+      "choices": [
+        "Belisar",
+        "Narses",
+        "Mundus",
+        "Stilicho"
+      ],
+      "explanation": "Narses besiegte 552 die Ostgoten unter Totila und brach bis 554 ihren Widerstand in Italien."
+    },
+    "en": {
+      "question": "Which general defeated the Ostrogoths at the Battle of Busta Gallorum in 552?",
+      "choices": [
+        "Belisarius",
+        "Narses",
+        "Mundus",
+        "Stilicho"
+      ],
+      "explanation": "Narses defeated the Ostrogoths under Totila in 552 and broke their resistance in Italy by 554."
+    }
+  },
+  {
+    "id": "q-byzanz-63",
+    "epochId": "byzanz",
+    "difficulty": 2,
+    "answer": 0,
+    "de": {
+      "question": "Welcher persische König eroberte Anfang des 7. Jahrhunderts Syrien, Jerusalem und Ägypten?",
+      "choices": [
+        "Chosrau II.",
+        "Kyros II.",
+        "Dareios I.",
+        "Schapur I."
+      ],
+      "explanation": "Chosrau II. eroberte ab 602 große Teile des Reiches; nach seiner Niederlage gegen Herakleios wurde er 628 gestürzt."
+    },
+    "en": {
+      "question": "Which Persian king conquered Syria, Jerusalem and Egypt in the early 7th century?",
+      "choices": [
+        "Khosrow II",
+        "Cyrus II",
+        "Darius I",
+        "Shapur I"
+      ],
+      "explanation": "Khosrow II conquered large parts of the empire from 602; after his defeat by Heraclius he was overthrown in 628."
+    }
+  },
+  {
+    "id": "q-byzanz-64",
+    "epochId": "byzanz",
+    "difficulty": 2,
+    "answer": 3,
+    "de": {
+      "question": "Welcher Kaiser verteidigte Konstantinopel 717/718 gegen eine große arabische Belagerung?",
+      "choices": [
+        "Herakleios",
+        "Justinian I.",
+        "Alexios I.",
+        "Leon III."
+      ],
+      "explanation": "Leon III. kam 717 auf den Thron; mit griechischem Feuer, Mauern und bulgarischer Hilfe wurde die Stadt 718 gerettet."
+    },
+    "en": {
+      "question": "Which emperor defended Constantinople against a great Arab siege in 717–718?",
+      "choices": [
+        "Heraclius",
+        "Justinian I",
+        "Alexios I",
+        "Leo III"
+      ],
+      "explanation": "Leo III took the throne in 717; with Greek fire, strong walls and Bulgar help the city was saved in 718."
+    }
+  },
+  {
+    "id": "q-byzanz-65",
+    "epochId": "byzanz",
+    "difficulty": 2,
+    "answer": 2,
+    "de": {
+      "question": "Wie nannte man im Bilderstreit die Gegner der Bilderverehrung?",
+      "choices": [
+        "Ikonodulen",
+        "Monophysiten",
+        "Ikonoklasten",
+        "Arianer"
+      ],
+      "explanation": "Die Ikonoklasten sahen in der Verehrung von Ikonen Götzendienst, die Ikonodulen verteidigten sie."
+    },
+    "en": {
+      "question": "What were the opponents of image veneration called during the iconoclast controversy?",
+      "choices": [
+        "Iconodules",
+        "Monophysites",
+        "Iconoclasts",
+        "Arians"
+      ],
+      "explanation": "The iconoclasts saw the veneration of icons as idolatry, while the iconodules defended it."
+    }
+  },
+  {
+    "id": "q-byzanz-66",
+    "epochId": "byzanz",
+    "difficulty": 2,
+    "answer": 1,
+    "de": {
+      "question": "Wer begründete 867 die makedonische Dynastie?",
+      "choices": [
+        "Basileios II.",
+        "Basileios I.",
+        "Michael III.",
+        "Leon III."
+      ],
+      "explanation": "Basileios I., ein Bauernsohn, ließ 867 Michael III. ermorden; seine Dynastie regierte bis 1056."
+    },
+    "en": {
+      "question": "Who founded the Macedonian dynasty in 867?",
+      "choices": [
+        "Basil II",
+        "Basil I",
+        "Michael III",
+        "Leo III"
+      ],
+      "explanation": "Basil I, a peasant's son, had Michael III murdered in 867; his dynasty ruled until 1056."
+    }
+  },
+  {
+    "id": "q-byzanz-67",
+    "epochId": "byzanz",
+    "difficulty": 2,
+    "answer": 0,
+    "de": {
+      "question": "Welcher Kaiser zog 1261 in das zurückeroberte Konstantinopel ein und ließ sich in der Hagia Sophia krönen?",
+      "choices": [
+        "Michael VIII. Palaiologos",
+        "Alexios I. Komnenos",
+        "Johannes VIII. Palaiologos",
+        "Manuel I. Komnenos"
+      ],
+      "explanation": "Nach der Rückeroberung im Juli 1261 zog Michael VIII. im August feierlich ein und begründete die Herrschaft der Palaiologen."
+    },
+    "en": {
+      "question": "Which emperor entered recaptured Constantinople in 1261 and was crowned in the Hagia Sophia?",
+      "choices": [
+        "Michael VIII Palaiologos",
+        "Alexios I Komnenos",
+        "John VIII Palaiologos",
+        "Manuel I Komnenos"
+      ],
+      "explanation": "After the recapture in July 1261, Michael VIII made a ceremonial entry in August and founded Palaiologan rule."
+    }
+  },
+  {
+    "id": "q-byzanz-68",
+    "epochId": "byzanz",
+    "difficulty": 2,
+    "answer": 3,
+    "de": {
+      "question": "Welchen biblischen König soll Justinian bei der Weihe der Hagia Sophia übertroffen zu haben gerühmt haben?",
+      "choices": [
+        "David",
+        "Saul",
+        "Herodes",
+        "Salomo"
+      ],
+      "explanation": "Bei der Weihe 537 soll Justinian ausgerufen haben, er habe Salomo, den Erbauer des Tempels in Jerusalem, übertroffen."
+    },
+    "en": {
+      "question": "Which biblical king did Justinian reportedly boast of having surpassed when the Hagia Sophia was dedicated?",
+      "choices": [
+        "David",
+        "Saul",
+        "Herod",
+        "Solomon"
+      ],
+      "explanation": "At the dedication in 537 Justinian is said to have exclaimed that he had surpassed Solomon, builder of the Jerusalem Temple."
+    }
+  },
+  {
+    "id": "q-byzanz-69",
+    "epochId": "byzanz",
+    "difficulty": 2,
+    "answer": 2,
+    "de": {
+      "question": "In welcher Stadt wurde das justinianische Recht ab dem 11. Jahrhundert wiederentdeckt und gelehrt?",
+      "choices": [
+        "Paris",
+        "Oxford",
+        "Bologna",
+        "Salamanca"
+      ],
+      "explanation": "In Bologna wurde das Corpus Iuris Civilis ab dem 11. Jahrhundert gelehrt und so zur Grundlage des Zivilrechts in Europa."
+    },
+    "en": {
+      "question": "In which city was Justinian's law rediscovered and taught from the 11th century on?",
+      "choices": [
+        "Paris",
+        "Oxford",
+        "Bologna",
+        "Salamanca"
+      ],
+      "explanation": "From the 11th century the Corpus Juris Civilis was taught in Bologna and became the basis of civil law in Europe."
+    }
+  },
+  {
+    "id": "q-byzanz-70",
+    "epochId": "byzanz",
+    "difficulty": 2,
+    "answer": 1,
+    "de": {
+      "question": "Welcher Normannenführer griff nach 1081 das Byzantinische Reich im Westen an?",
+      "choices": [
+        "Wilhelm der Eroberer",
+        "Robert Guiscard",
+        "Rollo",
+        "Roger II."
+      ],
+      "explanation": "Robert Guiscard griff das Reich an; Alexios I. wehrte die Normannen mit Hilfe der venezianischen Flotte ab."
+    },
+    "en": {
+      "question": "Which Norman leader attacked the Byzantine Empire in the west after 1081?",
+      "choices": [
+        "William the Conqueror",
+        "Robert Guiscard",
+        "Rollo",
+        "Roger II"
+      ],
+      "explanation": "Robert Guiscard attacked the empire; Alexios I fended off the Normans with the help of the Venetian fleet."
+    }
+  },
+  {
+    "id": "q-byzanz-71",
+    "epochId": "byzanz",
+    "difficulty": 2,
+    "answer": 0,
+    "de": {
+      "question": "An welcher Bucht von Konstantinopel erhielten die Venezianer ein eigenes Viertel?",
+      "choices": [
+        "Am Goldenen Horn",
+        "Am Marmarameer",
+        "Am Schwarzen Meer",
+        "An der Ägäis"
+      ],
+      "explanation": "Das Privileg Alexios’ I. gab Venedig ein eigenes Viertel mit Landungsstellen am Goldenen Horn."
+    },
+    "en": {
+      "question": "On which inlet of Constantinople did the Venetians receive their own quarter?",
+      "choices": [
+        "The Golden Horn",
+        "The Sea of Marmara",
+        "The Black Sea",
+        "The Aegean"
+      ],
+      "explanation": "Alexios I's privilege gave Venice its own quarter with landing places on the Golden Horn."
+    }
+  },
+  {
+    "id": "q-byzanz-72",
+    "epochId": "byzanz",
+    "difficulty": 3,
+    "answer": 3,
+    "de": {
+      "question": "Wie hieß die stabile Goldmünze, die Alexios I. 1092 neu einführte?",
+      "choices": [
+        "Solidus",
+        "Denar",
+        "Dukat",
+        "Hyperpyron"
+      ],
+      "explanation": "Nach dem Wertverfall älterer Münzen schuf Alexios I. 1092 mit dem Hyperpyron eine neue stabile Goldmünze."
+    },
+    "en": {
+      "question": "What was the stable gold coin that Alexios I introduced in 1092?",
+      "choices": [
+        "Solidus",
+        "Denarius",
+        "Ducat",
+        "Hyperpyron"
+      ],
+      "explanation": "After older coins had lost value, Alexios I created a new stable gold coin, the hyperpyron, in 1092."
+    }
+  },
+  {
+    "id": "q-byzanz-73",
+    "epochId": "byzanz",
+    "difficulty": 3,
+    "answer": 2,
+    "de": {
+      "question": "Welcher Ostgotenkönig fiel 552 in der Schlacht von Busta Gallorum?",
+      "choices": [
+        "Theoderich der Große",
+        "Alarich",
+        "Totila",
+        "Gelimer"
+      ],
+      "explanation": "Unter Totila hatten die Ostgoten große Teile Italiens zurückgewonnen; er fiel 552 im Kampf gegen Narses."
+    },
+    "en": {
+      "question": "Which Ostrogothic king fell at the Battle of Busta Gallorum in 552?",
+      "choices": [
+        "Theodoric the Great",
+        "Alaric",
+        "Totila",
+        "Gelimer"
+      ],
+      "explanation": "Under Totila the Ostrogoths had regained much of Italy; he fell in 552 fighting Narses."
+    }
+  },
+  {
+    "id": "q-byzanz-74",
+    "epochId": "byzanz",
+    "difficulty": 3,
+    "answer": 1,
+    "de": {
+      "question": "Welches Volk belagerte 626 gemeinsam mit den Persern Konstantinopel?",
+      "choices": [
+        "Die Hunnen",
+        "Die Awaren",
+        "Die Bulgaren",
+        "Die Petschenegen"
+      ],
+      "explanation": "626 belagerten Awaren und Perser gemeinsam die Hauptstadt, scheiterten aber an ihren Mauern."
+    },
+    "en": {
+      "question": "Which people besieged Constantinople together with the Persians in 626?",
+      "choices": [
+        "The Huns",
+        "The Avars",
+        "The Bulgars",
+        "The Pechenegs"
+      ],
+      "explanation": "In 626 the Avars and Persians besieged the capital together but failed before its walls."
+    }
+  },
+  {
+    "id": "q-byzanz-75",
+    "epochId": "byzanz",
+    "difficulty": 3,
+    "answer": 0,
+    "de": {
+      "question": "Welcher bulgarische Herrscher war der große Gegner Basileios’ II. bis zur Schlacht am Kleidion 1014?",
+      "choices": [
+        "Samuel",
+        "Boris I.",
+        "Simeon I.",
+        "Krum"
+      ],
+      "explanation": "Nach Skylitzes erlitt Zar Samuel beim Anblick seiner geblendeten Soldaten einen tödlichen Schlaganfall."
+    },
+    "en": {
+      "question": "Which Bulgarian ruler was the great opponent of Basil II until the Battle of Kleidion in 1014?",
+      "choices": [
+        "Samuel",
+        "Boris I",
+        "Simeon I",
+        "Krum"
+      ],
+      "explanation": "According to Skylitzes, Tsar Samuel suffered a fatal stroke at the sight of his blinded soldiers."
+    }
+  },
+  {
+    "id": "q-byzanz-76",
+    "epochId": "byzanz",
+    "difficulty": 3,
+    "answer": 3,
+    "de": {
+      "question": "Welcher Patriarch von Konstantinopel wurde 1054 von den päpstlichen Gesandten mit dem Bann belegt?",
+      "choices": [
+        "Photios",
+        "Johannes Chrysostomos",
+        "Germanos",
+        "Michael Kerullarios"
+      ],
+      "explanation": "Kardinal Humbert legte im Juli 1054 eine Bannbulle gegen Patriarch Michael Kerullarios auf den Altar der Hagia Sophia."
+    },
+    "en": {
+      "question": "Which patriarch of Constantinople was excommunicated by the papal envoys in 1054?",
+      "choices": [
+        "Photios",
+        "John Chrysostom",
+        "Germanos",
+        "Michael Keroularios"
+      ],
+      "explanation": "In July 1054 Cardinal Humbert laid a bull of excommunication against Patriarch Michael Keroularios on the altar of the Hagia Sophia."
+    }
+  },
+  {
+    "id": "q-byzanz-77",
+    "epochId": "byzanz",
+    "difficulty": 3,
+    "answer": 2,
+    "de": {
+      "question": "Welcher Kaiser erlitt 1176 bei Myriokephalon eine schwere Niederlage gegen die Rum-Seldschuken?",
+      "choices": [
+        "Romanos IV.",
+        "Alexios I. Komnenos",
+        "Manuel I. Komnenos",
+        "Basileios II."
+      ],
+      "explanation": "Manuel I. geriet bei Myriokephalon in einen Hinterhalt; danach gab Byzanz die Rückeroberung Inneranatoliens auf."
+    },
+    "en": {
+      "question": "Which emperor suffered a heavy defeat by the Seljuks of Rum at Myriokephalon in 1176?",
+      "choices": [
+        "Romanos IV",
+        "Alexios I Komnenos",
+        "Manuel I Komnenos",
+        "Basil II"
+      ],
+      "explanation": "Manuel I was ambushed at Myriokephalon; afterwards Byzantium gave up trying to reconquer inner Anatolia."
+    }
+  },
+  {
+    "id": "q-byzanz-78",
+    "epochId": "byzanz",
+    "difficulty": 3,
+    "answer": 1,
+    "de": {
+      "question": "Wer wurde 1204 Kaiser des Lateinischen Kaiserreichs von Konstantinopel?",
+      "choices": [
+        "Enrico Dandolo",
+        "Balduin von Flandern",
+        "Bonifatius von Montferrat",
+        "Richard Löwenherz"
+      ],
+      "explanation": "Nach der Plünderung Konstantinopels wurde Balduin von Flandern zum ersten lateinischen Kaiser gekrönt."
+    },
+    "en": {
+      "question": "Who became emperor of the Latin Empire of Constantinople in 1204?",
+      "choices": [
+        "Enrico Dandolo",
+        "Baldwin of Flanders",
+        "Boniface of Montferrat",
+        "Richard the Lionheart"
+      ],
+      "explanation": "After the sack of Constantinople, Baldwin of Flanders was crowned the first Latin emperor."
+    }
+  },
+  {
+    "id": "q-byzanz-79",
+    "epochId": "byzanz",
+    "difficulty": 3,
+    "answer": 0,
+    "de": {
+      "question": "Wo scheiterte 1444 ein Kreuzzug, der nach der Kirchenunion Byzanz gegen die Osmanen helfen sollte?",
+      "choices": [
+        "Bei Warna",
+        "Bei Nikopolis",
+        "Bei Mohács",
+        "Bei Kosovo Polje"
+      ],
+      "explanation": "Die erhoffte Hilfe des Westens nach der Union von 1439 blieb weitgehend aus; ein Kreuzzug scheiterte 1444 bei Warna."
+    },
+    "en": {
+      "question": "Where did a crusade meant to help Byzantium against the Ottomans after the church union fail in 1444?",
+      "choices": [
+        "At Varna",
+        "At Nicopolis",
+        "At Mohács",
+        "At Kosovo Polje"
+      ],
+      "explanation": "Western help after the union of 1439 largely failed to come; a crusade was defeated at Varna in 1444."
+    }
+  },
+  {
+    "id": "q-byzanz-80",
+    "epochId": "byzanz",
+    "difficulty": 3,
+    "answer": 3,
+    "de": {
+      "question": "Welcher Jurist leitete unter Justinian die Kommission, die das römische Recht zusammenfasste?",
+      "choices": [
+        "Prokop",
+        "Ulpian",
+        "Papinian",
+        "Tribonian"
+      ],
+      "explanation": "Ein Juristenausschuss unter Tribonian fasste im Auftrag Justinians das römische Recht zusammen."
+    },
+    "en": {
+      "question": "Which jurist headed the commission under Justinian that compiled Roman law?",
+      "choices": [
+        "Procopius",
+        "Ulpian",
+        "Papinian",
+        "Tribonian"
+      ],
+      "explanation": "A committee of jurists led by Tribonian compiled Roman law on Justinian's orders."
+    }
+  }
+]

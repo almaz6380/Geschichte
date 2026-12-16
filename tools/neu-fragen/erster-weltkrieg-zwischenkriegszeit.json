@@ -1,0 +1,730 @@
+[
+  {
+    "id": "q-erster-weltkrieg-zwischenkriegszeit-53",
+    "epochId": "erster-weltkrieg-zwischenkriegszeit",
+    "difficulty": 1,
+    "answer": 1,
+    "de": {
+      "question": "Wer wurde am 28. Juni 1914 in Sarajevo ermordet?",
+      "choices": [
+        "Kaiser Wilhelm II.",
+        "Der österreichische Thronfolger Franz Ferdinand",
+        "Zar Nikolaus II.",
+        "Kaiser Franz Joseph I."
+      ],
+      "explanation": "Ein bosnisch-serbischer Attentäter erschoss Erzherzog Franz Ferdinand und seine Frau Sophie."
+    },
+    "en": {
+      "question": "Who was assassinated in Sarajevo on June 28, 1914?",
+      "choices": [
+        "Kaiser Wilhelm II",
+        "Austrian heir to the throne Franz Ferdinand",
+        "Tsar Nicholas II",
+        "Emperor Franz Joseph I"
+      ],
+      "explanation": "A Bosnian Serb assassin shot Archduke Franz Ferdinand and his wife Sophie."
+    }
+  },
+  {
+    "id": "q-erster-weltkrieg-zwischenkriegszeit-54",
+    "epochId": "erster-weltkrieg-zwischenkriegszeit",
+    "difficulty": 1,
+    "answer": 0,
+    "de": {
+      "question": "Welcher Staat war im Ersten Weltkrieg Deutschlands wichtigster Verbündeter?",
+      "choices": [
+        "Österreich-Ungarn",
+        "Italien",
+        "Frankreich",
+        "Russland"
+      ],
+      "explanation": "Deutschland und Österreich-Ungarn bildeten den Kern der Mittelmächte; später kamen das Osmanische Reich und Bulgarien hinzu."
+    },
+    "en": {
+      "question": "Which state was Germany's most important ally in the First World War?",
+      "choices": [
+        "Austria-Hungary",
+        "Italy",
+        "France",
+        "Russia"
+      ],
+      "explanation": "Germany and Austria-Hungary formed the core of the Central Powers; the Ottoman Empire and Bulgaria joined later."
+    }
+  },
+  {
+    "id": "q-erster-weltkrieg-zwischenkriegszeit-55",
+    "epochId": "erster-weltkrieg-zwischenkriegszeit",
+    "difficulty": 1,
+    "answer": 2,
+    "de": {
+      "question": "In welchem Jahr traten die USA in den Ersten Weltkrieg ein?",
+      "choices": [
+        "1914",
+        "1916",
+        "1917",
+        "1918"
+      ],
+      "explanation": "Im April 1917 erklärten die Vereinigten Staaten dem Deutschen Reich den Krieg."
+    },
+    "en": {
+      "question": "In which year did the United States enter the First World War?",
+      "choices": [
+        "1914",
+        "1916",
+        "1917",
+        "1918"
+      ],
+      "explanation": "In April 1917 the United States declared war on the German Empire."
+    }
+  },
+  {
+    "id": "q-erster-weltkrieg-zwischenkriegszeit-56",
+    "epochId": "erster-weltkrieg-zwischenkriegszeit",
+    "difficulty": 1,
+    "answer": 2,
+    "de": {
+      "question": "Wer wurde 1919 der erste Reichspräsident der Weimarer Republik?",
+      "choices": [
+        "Paul von Hindenburg",
+        "Gustav Stresemann",
+        "Friedrich Ebert",
+        "Philipp Scheidemann"
+      ],
+      "explanation": "Die Nationalversammlung wählte den Sozialdemokraten Friedrich Ebert 1919 zum ersten Staatsoberhaupt der Republik."
+    },
+    "en": {
+      "question": "Who became the first president of the Weimar Republic in 1919?",
+      "choices": [
+        "Paul von Hindenburg",
+        "Gustav Stresemann",
+        "Friedrich Ebert",
+        "Philipp Scheidemann"
+      ],
+      "explanation": "The National Assembly elected Social Democrat Friedrich Ebert as the republic's first head of state in 1919."
+    }
+  },
+  {
+    "id": "q-erster-weltkrieg-zwischenkriegszeit-57",
+    "epochId": "erster-weltkrieg-zwischenkriegszeit",
+    "difficulty": 1,
+    "answer": 1,
+    "de": {
+      "question": "In welches Land ging Kaiser Wilhelm II. nach seiner Abdankung im November 1918 ins Exil?",
+      "choices": [
+        "Nach Schweden",
+        "In die Niederlande",
+        "In die Schweiz",
+        "Nach Großbritannien"
+      ],
+      "explanation": "Wilhelm II. floh in die neutralen Niederlande und lebte dort bis zu seinem Tod 1941."
+    },
+    "en": {
+      "question": "To which country did Kaiser Wilhelm II go into exile after his abdication in November 1918?",
+      "choices": [
+        "Sweden",
+        "The Netherlands",
+        "Switzerland",
+        "Great Britain"
+      ],
+      "explanation": "Wilhelm II fled to the neutral Netherlands and lived there until his death in 1941."
+    }
+  },
+  {
+    "id": "q-erster-weltkrieg-zwischenkriegszeit-58",
+    "epochId": "erster-weltkrieg-zwischenkriegszeit",
+    "difficulty": 1,
+    "answer": 0,
+    "de": {
+      "question": "In welchem Schloss wurde 1919 der Friedensvertrag mit Deutschland unterzeichnet?",
+      "choices": [
+        "Versailles",
+        "Schönbrunn",
+        "Sanssouci",
+        "Fontainebleau"
+      ],
+      "explanation": "Der Vertrag wurde im Spiegelsaal von Versailles unterschrieben, wo 1871 das Deutsche Kaiserreich ausgerufen worden war."
+    },
+    "en": {
+      "question": "In which palace was the peace treaty with Germany signed in 1919?",
+      "choices": [
+        "Versailles",
+        "Schönbrunn",
+        "Sanssouci",
+        "Fontainebleau"
+      ],
+      "explanation": "The treaty was signed in the Hall of Mirrors at Versailles, where the German Empire had been proclaimed in 1871."
+    }
+  },
+  {
+    "id": "q-erster-weltkrieg-zwischenkriegszeit-59",
+    "epochId": "erster-weltkrieg-zwischenkriegszeit",
+    "difficulty": 1,
+    "answer": 3,
+    "de": {
+      "question": "Warum heißt die erste deutsche Demokratie „Weimarer Republik“?",
+      "choices": [
+        "Weil Weimar die Hauptstadt war",
+        "Weil ihr erster Präsident aus Weimar stammte",
+        "Weil die Republik in Weimar ausgerufen wurde",
+        "Weil die Nationalversammlung 1919 in Weimar tagte"
+      ],
+      "explanation": "Wegen der Unruhen in Berlin trat die Nationalversammlung in Weimar zusammen und beschloss dort die Verfassung."
+    },
+    "en": {
+      "question": "Why is Germany's first democracy called the \"Weimar Republic\"?",
+      "choices": [
+        "Because Weimar was the capital",
+        "Because its first president came from Weimar",
+        "Because the republic was proclaimed in Weimar",
+        "Because the National Assembly met in Weimar in 1919"
+      ],
+      "explanation": "Because of unrest in Berlin, the National Assembly met in Weimar and adopted the constitution there."
+    }
+  },
+  {
+    "id": "q-erster-weltkrieg-zwischenkriegszeit-60",
+    "epochId": "erster-weltkrieg-zwischenkriegszeit",
+    "difficulty": 1,
+    "answer": 2,
+    "de": {
+      "question": "Mit welcher Methode kämpfte Mahatma Gandhi gegen die britische Herrschaft in Indien?",
+      "choices": [
+        "Mit einem bewaffneten Aufstand",
+        "Mit einem Bündnis mit Japan",
+        "Mit gewaltlosem Widerstand",
+        "Mit Bombenanschlägen"
+      ],
+      "explanation": "Gandhi setzte auf Boykotte, Märsche und zivilen Ungehorsam ohne Gewalt und machte diese Methode weltbekannt."
+    },
+    "en": {
+      "question": "Which method did Mahatma Gandhi use to fight British rule in India?",
+      "choices": [
+        "An armed uprising",
+        "An alliance with Japan",
+        "Nonviolent resistance",
+        "Bomb attacks"
+      ],
+      "explanation": "Gandhi relied on boycotts, marches and civil disobedience without violence and made this method known worldwide."
+    }
+  },
+  {
+    "id": "q-erster-weltkrieg-zwischenkriegszeit-61",
+    "epochId": "erster-weltkrieg-zwischenkriegszeit",
+    "difficulty": 1,
+    "answer": 1,
+    "de": {
+      "question": "Wer wurde 1923 erster Präsident der Republik Türkei?",
+      "choices": [
+        "Enver Pascha",
+        "Mustafa Kemal (Atatürk)",
+        "Sultan Mehmed VI.",
+        "İsmet İnönü"
+      ],
+      "explanation": "Mustafa Kemal rief 1923 die Republik aus und war bis zu seinem Tod 1938 ihr Präsident."
+    },
+    "en": {
+      "question": "Who became the first president of the Republic of Turkey in 1923?",
+      "choices": [
+        "Enver Pasha",
+        "Mustafa Kemal (Atatürk)",
+        "Sultan Mehmed VI",
+        "İsmet İnönü"
+      ],
+      "explanation": "Mustafa Kemal proclaimed the republic in 1923 and was its president until his death in 1938."
+    }
+  },
+  {
+    "id": "q-erster-weltkrieg-zwischenkriegszeit-62",
+    "epochId": "erster-weltkrieg-zwischenkriegszeit",
+    "difficulty": 2,
+    "answer": 0,
+    "de": {
+      "question": "Welcher General siegte im August 1914 in der Schlacht bei Tannenberg über die russische Armee?",
+      "choices": [
+        "Paul von Hindenburg",
+        "Erich von Falkenhayn",
+        "Alfred von Schlieffen",
+        "Helmuth von Moltke der Jüngere"
+      ],
+      "explanation": "Der Sieg in Ostpreußen machte Hindenburg zum Volkshelden; später wurde er Reichspräsident."
+    },
+    "en": {
+      "question": "Which general defeated the Russian army at the Battle of Tannenberg in August 1914?",
+      "choices": [
+        "Paul von Hindenburg",
+        "Erich von Falkenhayn",
+        "Alfred von Schlieffen",
+        "Helmuth von Moltke the Younger"
+      ],
+      "explanation": "The victory in East Prussia made Hindenburg a national hero; he later became president of Germany."
+    }
+  },
+  {
+    "id": "q-erster-weltkrieg-zwischenkriegszeit-63",
+    "epochId": "erster-weltkrieg-zwischenkriegszeit",
+    "difficulty": 2,
+    "answer": 3,
+    "de": {
+      "question": "In welcher Schlacht setzten die Briten 1916 erstmals Panzer ein?",
+      "choices": [
+        "Bei Verdun",
+        "An der Marne",
+        "Bei Tannenberg",
+        "An der Somme"
+      ],
+      "explanation": "Im September 1916 rollten bei der Sommeschlacht die ersten britischen Panzer auf das Schlachtfeld."
+    },
+    "en": {
+      "question": "In which battle did the British use tanks for the first time in 1916?",
+      "choices": [
+        "Verdun",
+        "The Marne",
+        "Tannenberg",
+        "The Somme"
+      ],
+      "explanation": "In September 1916, during the Battle of the Somme, the first British tanks rolled onto the battlefield."
+    }
+  },
+  {
+    "id": "q-erster-weltkrieg-zwischenkriegszeit-64",
+    "epochId": "erster-weltkrieg-zwischenkriegszeit",
+    "difficulty": 2,
+    "answer": 2,
+    "de": {
+      "question": "Welches britische Passagierschiff versenkte ein deutsches U-Boot im Mai 1915, wobei auch viele Amerikaner starben?",
+      "choices": [
+        "Die Titanic",
+        "Die Queen Mary",
+        "Die Lusitania",
+        "Die Britannic"
+      ],
+      "explanation": "Die Versenkung der Lusitania mit rund 1.200 Toten empörte die Öffentlichkeit in den USA."
+    },
+    "en": {
+      "question": "Which British passenger liner was sunk by a German U-boat in May 1915, killing many Americans among others?",
+      "choices": [
+        "The Titanic",
+        "The Queen Mary",
+        "The Lusitania",
+        "The Britannic"
+      ],
+      "explanation": "The sinking of the Lusitania, with about 1,200 dead, outraged the public in the United States."
+    }
+  },
+  {
+    "id": "q-erster-weltkrieg-zwischenkriegszeit-65",
+    "epochId": "erster-weltkrieg-zwischenkriegszeit",
+    "difficulty": 2,
+    "answer": 1,
+    "de": {
+      "question": "Welche Herrscherfamilie regierte Russland bis zur Revolution von 1917?",
+      "choices": [
+        "Die Habsburger",
+        "Die Romanows",
+        "Die Hohenzollern",
+        "Die Rurikiden"
+      ],
+      "explanation": "Mit der Abdankung Nikolaus’ II. im März 1917 endete die über 300-jährige Herrschaft der Romanows."
+    },
+    "en": {
+      "question": "Which dynasty ruled Russia until the revolution of 1917?",
+      "choices": [
+        "The Habsburgs",
+        "The Romanovs",
+        "The Hohenzollerns",
+        "The Rurikids"
+      ],
+      "explanation": "With the abdication of Nicholas II in March 1917, more than 300 years of Romanov rule came to an end."
+    }
+  },
+  {
+    "id": "q-erster-weltkrieg-zwischenkriegszeit-66",
+    "epochId": "erster-weltkrieg-zwischenkriegszeit",
+    "difficulty": 2,
+    "answer": 0,
+    "de": {
+      "question": "Was war der Hauptgrund für den Kriegseintritt der USA im April 1917?",
+      "choices": [
+        "Der uneingeschränkte deutsche U-Boot-Krieg",
+        "Der Angriff auf Pearl Harbor",
+        "Die Russische Revolution",
+        "Der Einmarsch in Belgien"
+      ],
+      "explanation": "Deutschland griff ab Februar 1917 auch neutrale Handelsschiffe ohne Warnung an; das trieb die USA in den Krieg."
+    },
+    "en": {
+      "question": "What was the main reason the United States entered the war in April 1917?",
+      "choices": [
+        "Germany's unrestricted submarine warfare",
+        "The attack on Pearl Harbor",
+        "The Russian Revolution",
+        "The invasion of Belgium"
+      ],
+      "explanation": "From February 1917 Germany attacked even neutral merchant ships without warning, which drove the US into the war."
+    }
+  },
+  {
+    "id": "q-erster-weltkrieg-zwischenkriegszeit-67",
+    "epochId": "erster-weltkrieg-zwischenkriegszeit",
+    "difficulty": 2,
+    "answer": 3,
+    "de": {
+      "question": "Welche Staaten besetzten im Januar 1923 das Ruhrgebiet?",
+      "choices": [
+        "Großbritannien und Frankreich",
+        "Die USA und Frankreich",
+        "Belgien und die Niederlande",
+        "Frankreich und Belgien"
+      ],
+      "explanation": "Weil Deutschland mit den Reparationen im Rückstand war, rückten französische und belgische Truppen ins Ruhrgebiet ein."
+    },
+    "en": {
+      "question": "Which countries occupied the Ruhr region in January 1923?",
+      "choices": [
+        "Great Britain and France",
+        "The United States and France",
+        "Belgium and the Netherlands",
+        "France and Belgium"
+      ],
+      "explanation": "Because Germany was behind on reparations, French and Belgian troops moved into the Ruhr."
+    }
+  },
+  {
+    "id": "q-erster-weltkrieg-zwischenkriegszeit-68",
+    "epochId": "erster-weltkrieg-zwischenkriegszeit",
+    "difficulty": 2,
+    "answer": 2,
+    "de": {
+      "question": "In welchem Jahr wurde Deutschland Mitglied des Völkerbundes?",
+      "choices": [
+        "1919",
+        "1923",
+        "1926",
+        "1933"
+      ],
+      "explanation": "Nach den Verträgen von Locarno trat Deutschland 1926 dem Völkerbund bei; 1933 trat es unter Hitler wieder aus."
+    },
+    "en": {
+      "question": "In which year did Germany become a member of the League of Nations?",
+      "choices": [
+        "1919",
+        "1923",
+        "1926",
+        "1933"
+      ],
+      "explanation": "After the Locarno treaties Germany joined the League in 1926; under Hitler it left again in 1933."
+    }
+  },
+  {
+    "id": "q-erster-weltkrieg-zwischenkriegszeit-69",
+    "epochId": "erster-weltkrieg-zwischenkriegszeit",
+    "difficulty": 2,
+    "answer": 1,
+    "de": {
+      "question": "Wer setzte sich nach Lenins Tod 1924 als Alleinherrscher der Sowjetunion durch?",
+      "choices": [
+        "Leo Trotzki",
+        "Josef Stalin",
+        "Nikita Chruschtschow",
+        "Alexander Kerenski"
+      ],
+      "explanation": "Stalin drängte seine Rivalen, allen voran Trotzki, bis Ende der 1920er Jahre aus der Führung."
+    },
+    "en": {
+      "question": "Who established himself as sole ruler of the Soviet Union after Lenin's death in 1924?",
+      "choices": [
+        "Leon Trotsky",
+        "Joseph Stalin",
+        "Nikita Khrushchev",
+        "Alexander Kerensky"
+      ],
+      "explanation": "By the end of the 1920s Stalin had pushed his rivals, above all Trotsky, out of the leadership."
+    }
+  },
+  {
+    "id": "q-erster-weltkrieg-zwischenkriegszeit-70",
+    "epochId": "erster-weltkrieg-zwischenkriegszeit",
+    "difficulty": 2,
+    "answer": 2,
+    "de": {
+      "question": "In welchem Jahr wurde die Sowjetunion (UdSSR) gegründet?",
+      "choices": [
+        "1917",
+        "1918",
+        "1922",
+        "1924"
+      ],
+      "explanation": "Ende Dezember 1922 schlossen sich Sowjetrussland und weitere Sowjetrepubliken zur UdSSR zusammen."
+    },
+    "en": {
+      "question": "In which year was the Soviet Union (USSR) founded?",
+      "choices": [
+        "1917",
+        "1918",
+        "1922",
+        "1924"
+      ],
+      "explanation": "At the end of December 1922, Soviet Russia and other Soviet republics joined to form the USSR."
+    }
+  },
+  {
+    "id": "q-erster-weltkrieg-zwischenkriegszeit-71",
+    "epochId": "erster-weltkrieg-zwischenkriegszeit",
+    "difficulty": 2,
+    "answer": 3,
+    "de": {
+      "question": "Wie hießen Stalins Programme zur raschen Industrialisierung der Sowjetunion ab 1928?",
+      "choices": [
+        "Neue Ökonomische Politik",
+        "Perestroika",
+        "Großer Sprung nach vorn",
+        "Fünfjahrespläne"
+      ],
+      "explanation": "Die Fünfjahrespläne legten Produktionsziele für Schwerindustrie und Landwirtschaft fest, oft mit großem Zwang."
+    },
+    "en": {
+      "question": "What were Stalin's programs for the rapid industrialization of the Soviet Union from 1928 called?",
+      "choices": [
+        "New Economic Policy",
+        "Perestroika",
+        "Great Leap Forward",
+        "Five-Year Plans"
+      ],
+      "explanation": "The Five-Year Plans set production targets for heavy industry and agriculture, often enforced with great coercion."
+    }
+  },
+  {
+    "id": "q-erster-weltkrieg-zwischenkriegszeit-72",
+    "epochId": "erster-weltkrieg-zwischenkriegszeit",
+    "difficulty": 3,
+    "answer": 2,
+    "de": {
+      "question": "Welcher Plan regelte 1924 die deutschen Reparationszahlungen neu und brachte amerikanische Kredite ins Land?",
+      "choices": [
+        "Der Young-Plan",
+        "Der Marshallplan",
+        "Der Dawes-Plan",
+        "Der Schlieffen-Plan"
+      ],
+      "explanation": "Der Dawes-Plan staffelte die Zahlungen nach Deutschlands Leistungsfähigkeit; 1929 folgte der Young-Plan."
+    },
+    "en": {
+      "question": "Which plan reorganized German reparation payments in 1924 and brought American loans into the country?",
+      "choices": [
+        "The Young Plan",
+        "The Marshall Plan",
+        "The Dawes Plan",
+        "The Schlieffen Plan"
+      ],
+      "explanation": "The Dawes Plan scaled payments to Germany's ability to pay; the Young Plan followed in 1929."
+    }
+  },
+  {
+    "id": "q-erster-weltkrieg-zwischenkriegszeit-73",
+    "epochId": "erster-weltkrieg-zwischenkriegszeit",
+    "difficulty": 3,
+    "answer": 1,
+    "de": {
+      "question": "In welchem Schweizer Ort wurden 1925 die Verträge ausgehandelt, in denen Deutschland seine Westgrenze anerkannte?",
+      "choices": [
+        "Genf",
+        "Locarno",
+        "Lausanne",
+        "Montreux"
+      ],
+      "explanation": "In Locarno bestätigten Deutschland, Frankreich und Belgien ihre gemeinsamen Grenzen; das brachte Entspannung in Westeuropa."
+    },
+    "en": {
+      "question": "In which Swiss town were the treaties negotiated in 1925 in which Germany recognized its western border?",
+      "choices": [
+        "Geneva",
+        "Locarno",
+        "Lausanne",
+        "Montreux"
+      ],
+      "explanation": "At Locarno, Germany, France and Belgium confirmed their common borders, easing tensions in Western Europe."
+    }
+  },
+  {
+    "id": "q-erster-weltkrieg-zwischenkriegszeit-74",
+    "epochId": "erster-weltkrieg-zwischenkriegszeit",
+    "difficulty": 3,
+    "answer": 2,
+    "de": {
+      "question": "In welchem Jahr erhielten Frauen in den USA durch einen Verfassungszusatz das Wahlrecht?",
+      "choices": [
+        "1893",
+        "1912",
+        "1920",
+        "1945"
+      ],
+      "explanation": "Der 19. Zusatzartikel zur US-Verfassung trat 1920 in Kraft und verbot, das Wahlrecht wegen des Geschlechts zu verweigern."
+    },
+    "en": {
+      "question": "In which year did women in the United States gain the right to vote through a constitutional amendment?",
+      "choices": [
+        "1893",
+        "1912",
+        "1920",
+        "1945"
+      ],
+      "explanation": "The 19th Amendment took effect in 1920 and prohibited denying the vote on account of sex."
+    }
+  },
+  {
+    "id": "q-erster-weltkrieg-zwischenkriegszeit-75",
+    "epochId": "erster-weltkrieg-zwischenkriegszeit",
+    "difficulty": 3,
+    "answer": 3,
+    "de": {
+      "question": "Welcher Staat entstand 1922 nach einem Unabhängigkeitskrieg gegen Großbritannien?",
+      "choices": [
+        "Die Republik Indien",
+        "Das Königreich Ägypten",
+        "Die Republik Finnland",
+        "Der Irische Freistaat"
+      ],
+      "explanation": "Nach dem Vertrag mit Großbritannien wurde der größte Teil Irlands 1922 als Irischer Freistaat selbstständig."
+    },
+    "en": {
+      "question": "Which state came into being in 1922 after a war of independence against Great Britain?",
+      "choices": [
+        "The Republic of India",
+        "The Kingdom of Egypt",
+        "The Republic of Finland",
+        "The Irish Free State"
+      ],
+      "explanation": "Following the treaty with Britain, most of Ireland became self-governing as the Irish Free State in 1922."
+    }
+  },
+  {
+    "id": "q-erster-weltkrieg-zwischenkriegszeit-76",
+    "epochId": "erster-weltkrieg-zwischenkriegszeit",
+    "difficulty": 3,
+    "answer": 2,
+    "de": {
+      "question": "Wer war der letzte Kaiser von Österreich-Ungarn?",
+      "choices": [
+        "Franz Joseph I.",
+        "Franz Ferdinand",
+        "Karl I.",
+        "Maximilian I."
+      ],
+      "explanation": "Karl I. folgte 1916 auf Franz Joseph I. und verzichtete im November 1918 auf die Regierung."
+    },
+    "en": {
+      "question": "Who was the last emperor of Austria-Hungary?",
+      "choices": [
+        "Franz Joseph I",
+        "Franz Ferdinand",
+        "Charles I",
+        "Maximilian I"
+      ],
+      "explanation": "Charles I succeeded Franz Joseph I in 1916 and renounced the government in November 1918."
+    }
+  },
+  {
+    "id": "q-erster-weltkrieg-zwischenkriegszeit-77",
+    "epochId": "erster-weltkrieg-zwischenkriegszeit",
+    "difficulty": 3,
+    "answer": 1,
+    "de": {
+      "question": "Wie heißt die größte Seeschlacht des Ersten Weltkriegs zwischen der britischen und der deutschen Flotte 1916?",
+      "choices": [
+        "Seeschlacht bei Tsushima",
+        "Skagerrakschlacht",
+        "Seeschlacht bei Trafalgar",
+        "Seeschlacht bei Coronel"
+      ],
+      "explanation": "Vor Jütland trafen 1916 die beiden Flotten aufeinander; die britische Seeherrschaft blieb danach bestehen."
+    },
+    "en": {
+      "question": "What is the name of the largest naval battle of the First World War, fought between the British and German fleets in 1916?",
+      "choices": [
+        "The Battle of Tsushima",
+        "The Battle of Jutland",
+        "The Battle of Trafalgar",
+        "The Battle of Coronel"
+      ],
+      "explanation": "The two fleets clashed off Jutland in 1916; British control of the seas remained intact afterward."
+    }
+  },
+  {
+    "id": "q-erster-weltkrieg-zwischenkriegszeit-78",
+    "epochId": "erster-weltkrieg-zwischenkriegszeit",
+    "difficulty": 3,
+    "answer": 0,
+    "de": {
+      "question": "Welche Partei führte Chiang Kai-shek in China?",
+      "choices": [
+        "Die Guomindang (Nationalpartei)",
+        "Die Kommunistische Partei",
+        "Die Partei des Großen Friedens",
+        "Die Fortschrittspartei"
+      ],
+      "explanation": "Chiang Kai-shek führte die von Sun Yat-sen gegründete Guomindang und einigte China 1928 unter ihrer Herrschaft."
+    },
+    "en": {
+      "question": "Which party did Chiang Kai-shek lead in China?",
+      "choices": [
+        "The Kuomintang (Nationalist Party)",
+        "The Communist Party",
+        "The Party of Great Peace",
+        "The Progressive Party"
+      ],
+      "explanation": "Chiang Kai-shek led the Kuomintang founded by Sun Yat-sen and unified China under its rule in 1928."
+    }
+  },
+  {
+    "id": "q-erster-weltkrieg-zwischenkriegszeit-79",
+    "epochId": "erster-weltkrieg-zwischenkriegszeit",
+    "difficulty": 3,
+    "answer": 3,
+    "de": {
+      "question": "In welche Stadt zog das Bauhaus 1925 um, nachdem es Weimar verlassen musste?",
+      "choices": [
+        "Berlin",
+        "Leipzig",
+        "Stuttgart",
+        "Dessau"
+      ],
+      "explanation": "In Dessau entstand nach Plänen von Walter Gropius das berühmte Bauhaus-Gebäude."
+    },
+    "en": {
+      "question": "To which city did the Bauhaus move in 1925 after it had to leave Weimar?",
+      "choices": [
+        "Berlin",
+        "Leipzig",
+        "Stuttgart",
+        "Dessau"
+      ],
+      "explanation": "In Dessau the famous Bauhaus building was erected to designs by Walter Gropius."
+    }
+  },
+  {
+    "id": "q-erster-weltkrieg-zwischenkriegszeit-80",
+    "epochId": "erster-weltkrieg-zwischenkriegszeit",
+    "difficulty": 3,
+    "answer": 2,
+    "de": {
+      "question": "Mit welchem Vertrag schlossen die Siegermächte 1919 Frieden mit Österreich?",
+      "choices": [
+        "Vertrag von Trianon",
+        "Vertrag von Sèvres",
+        "Vertrag von Saint-Germain",
+        "Vertrag von Brest-Litowsk"
+      ],
+      "explanation": "Der Vertrag von Saint-Germain legte die Grenzen der neuen Republik Österreich fest und verbot den Anschluss an Deutschland."
+    },
+    "en": {
+      "question": "With which treaty did the victorious powers make peace with Austria in 1919?",
+      "choices": [
+        "The Treaty of Trianon",
+        "The Treaty of Sèvres",
+        "The Treaty of Saint-Germain",
+        "The Treaty of Brest-Litovsk"
+      ],
+      "explanation": "The Treaty of Saint-Germain fixed the borders of the new Republic of Austria and banned union with Germany."
+    }
+  }
+]

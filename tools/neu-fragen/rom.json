@@ -1,0 +1,730 @@
+[
+  {
+    "id": "q-rom-53",
+    "epochId": "rom",
+    "difficulty": 1,
+    "answer": 2,
+    "de": {
+      "question": "An welchem Fluss liegt die Stadt Rom?",
+      "choices": [
+        "Am Po",
+        "Am Arno",
+        "Am Tiber",
+        "An der Rhone"
+      ],
+      "explanation": "Rom entstand auf Hügeln am Ufer des Tiber."
+    },
+    "en": {
+      "question": "On which river does the city of Rome lie?",
+      "choices": [
+        "The Po",
+        "The Arno",
+        "The Tiber",
+        "The Rhône"
+      ],
+      "explanation": "Rome grew up on hills along the banks of the Tiber."
+    }
+  },
+  {
+    "id": "q-rom-54",
+    "epochId": "rom",
+    "difficulty": 1,
+    "answer": 0,
+    "de": {
+      "question": "Welcher der Zwillinge Romulus und Remus gründete nach der Sage die Stadt Rom?",
+      "choices": [
+        "Romulus",
+        "Remus",
+        "Beide gemeinsam",
+        "Keiner von beiden"
+      ],
+      "explanation": "Nach der Sage gründete Romulus die Stadt und gab ihr seinen Namen."
+    },
+    "en": {
+      "question": "Which of the twins Romulus and Remus founded the city of Rome according to legend?",
+      "choices": [
+        "Romulus",
+        "Remus",
+        "Both together",
+        "Neither of them"
+      ],
+      "explanation": "According to legend, Romulus founded the city and gave it his name."
+    }
+  },
+  {
+    "id": "q-rom-55",
+    "epochId": "rom",
+    "difficulty": 1,
+    "answer": 3,
+    "de": {
+      "question": "Wie nannte man die Kämpfer, die im Kolosseum zur Unterhaltung des Publikums gegeneinander antraten?",
+      "choices": [
+        "Legionäre",
+        "Prätorianer",
+        "Senatoren",
+        "Gladiatoren"
+      ],
+      "explanation": "Gladiatoren waren meist Sklaven, Kriegsgefangene oder Freiwillige, die in Arenen kämpften."
+    },
+    "en": {
+      "question": "What were the fighters called who fought each other in the Colosseum to entertain the audience?",
+      "choices": [
+        "Legionaries",
+        "Praetorians",
+        "Senators",
+        "Gladiators"
+      ],
+      "explanation": "Gladiators were mostly slaves, prisoners of war or volunteers who fought in arenas."
+    }
+  },
+  {
+    "id": "q-rom-56",
+    "epochId": "rom",
+    "difficulty": 1,
+    "answer": 1,
+    "de": {
+      "question": "Wozu dienten die römischen Aquädukte?",
+      "choices": [
+        "Als Grenzbefestigung",
+        "Um Wasser in die Städte zu leiten",
+        "Als Brücken für Streitwagen",
+        "Als Tribünen für Wagenrennen"
+      ],
+      "explanation": "Aquädukte führten Wasser mit leichtem Gefälle oft über viele Kilometer in die Städte."
+    },
+    "en": {
+      "question": "What were Roman aqueducts used for?",
+      "choices": [
+        "As border fortifications",
+        "To bring water into the cities",
+        "As bridges for chariots",
+        "As grandstands for chariot races"
+      ],
+      "explanation": "Aqueducts carried water with a slight downward slope, often over many kilometers, into the cities."
+    }
+  },
+  {
+    "id": "q-rom-57",
+    "epochId": "rom",
+    "difficulty": 1,
+    "answer": 2,
+    "de": {
+      "question": "Wie hieß die Versammlung erfahrener Männer, die in der Römischen Republik großen Einfluss auf die Politik hatte?",
+      "choices": [
+        "Agora",
+        "Parlament",
+        "Senat",
+        "Konzil"
+      ],
+      "explanation": "Der Senat bestand aus ehemaligen Amtsträgern und beriet die Konsuln."
+    },
+    "en": {
+      "question": "What was the assembly of experienced men called that had great influence on politics in the Roman Republic?",
+      "choices": [
+        "Agora",
+        "Parliament",
+        "Senate",
+        "Council"
+      ],
+      "explanation": "The Senate consisted of former officials and advised the consuls."
+    }
+  },
+  {
+    "id": "q-rom-58",
+    "epochId": "rom",
+    "difficulty": 1,
+    "answer": 0,
+    "de": {
+      "question": "Wie hieß die große Einheit des römischen Heeres mit mehreren tausend Soldaten?",
+      "choices": [
+        "Legion",
+        "Phalanx",
+        "Regiment",
+        "Hundertschaft"
+      ],
+      "explanation": "Eine Legion umfasste in der Kaiserzeit rund 5.000 Soldaten."
+    },
+    "en": {
+      "question": "What was the large unit of the Roman army with several thousand soldiers called?",
+      "choices": [
+        "Legion",
+        "Phalanx",
+        "Regiment",
+        "Company"
+      ],
+      "explanation": "In the imperial period, a legion comprised about 5,000 soldiers."
+    }
+  },
+  {
+    "id": "q-rom-59",
+    "epochId": "rom",
+    "difficulty": 1,
+    "answer": 3,
+    "de": {
+      "question": "Welche Zahl bedeutet das römische Zahlzeichen X?",
+      "choices": [
+        "1",
+        "5",
+        "50",
+        "10"
+      ],
+      "explanation": "In römischen Zahlen steht I für 1, V für 5, X für 10 und L für 50."
+    },
+    "en": {
+      "question": "Which number does the Roman numeral X stand for?",
+      "choices": [
+        "1",
+        "5",
+        "50",
+        "10"
+      ],
+      "explanation": "In Roman numerals, I stands for 1, V for 5, X for 10 and L for 50."
+    }
+  },
+  {
+    "id": "q-rom-60",
+    "epochId": "rom",
+    "difficulty": 1,
+    "answer": 1,
+    "de": {
+      "question": "Welches Gebiet eroberte Julius Caesar zwischen 58 und 50 v. Chr.?",
+      "choices": [
+        "Britannien",
+        "Gallien",
+        "Ägypten",
+        "Germanien"
+      ],
+      "explanation": "Caesar unterwarf in acht Jahren ganz Gallien bis zum Rhein."
+    },
+    "en": {
+      "question": "Which territory did Julius Caesar conquer between 58 and 50 BC?",
+      "choices": [
+        "Britain",
+        "Gaul",
+        "Egypt",
+        "Germania"
+      ],
+      "explanation": "In eight years, Caesar subdued all of Gaul up to the Rhine."
+    }
+  },
+  {
+    "id": "q-rom-61",
+    "epochId": "rom",
+    "difficulty": 1,
+    "answer": 2,
+    "de": {
+      "question": "Wie hieß der zentrale Platz im antiken Rom mit Tempeln, Gerichtshallen und dem Versammlungsort des Senats?",
+      "choices": [
+        "Kapitol",
+        "Marsfeld",
+        "Forum Romanum",
+        "Circus Maximus"
+      ],
+      "explanation": "Das Forum Romanum war Markt, Gerichtsort und politisches Zentrum der Stadt."
+    },
+    "en": {
+      "question": "What was the central square of ancient Rome with temples, law courts and the Senate's meeting place called?",
+      "choices": [
+        "Capitol",
+        "Campus Martius",
+        "Roman Forum",
+        "Circus Maximus"
+      ],
+      "explanation": "The Roman Forum was the market, court and political center of the city."
+    }
+  },
+  {
+    "id": "q-rom-62",
+    "epochId": "rom",
+    "difficulty": 2,
+    "answer": 1,
+    "de": {
+      "question": "Nach dem Tod welches Kaisers wurde das Römische Reich 395 endgültig in Ost und West geteilt?",
+      "choices": [
+        "Konstantin",
+        "Theodosius I.",
+        "Diokletian",
+        "Julian"
+      ],
+      "explanation": "Nach dem Tod des Theodosius erbten seine Söhne Arcadius und Honorius den Osten und den Westen."
+    },
+    "en": {
+      "question": "After the death of which emperor was the Roman Empire permanently divided into East and West in 395?",
+      "choices": [
+        "Constantine",
+        "Theodosius I",
+        "Diocletian",
+        "Julian"
+      ],
+      "explanation": "After Theodosius died, his sons Arcadius and Honorius inherited the East and the West."
+    }
+  },
+  {
+    "id": "q-rom-63",
+    "epochId": "rom",
+    "difficulty": 2,
+    "answer": 3,
+    "de": {
+      "question": "Welches Volk plünderte im Jahr 410 die Stadt Rom?",
+      "choices": [
+        "Die Hunnen",
+        "Die Vandalen",
+        "Die Franken",
+        "Die Westgoten"
+      ],
+      "explanation": "Die Westgoten unter Alarich plünderten Rom 410 drei Tage lang."
+    },
+    "en": {
+      "question": "Which people sacked the city of Rome in 410?",
+      "choices": [
+        "The Huns",
+        "The Vandals",
+        "The Franks",
+        "The Visigoths"
+      ],
+      "explanation": "The Visigoths under Alaric plundered Rome for three days in 410."
+    }
+  },
+  {
+    "id": "q-rom-64",
+    "epochId": "rom",
+    "difficulty": 2,
+    "answer": 0,
+    "de": {
+      "question": "Wie hieß der letzte weströmische Kaiser, der 476 abgesetzt wurde?",
+      "choices": [
+        "Romulus Augustulus",
+        "Valentinian III.",
+        "Honorius",
+        "Majorian"
+      ],
+      "explanation": "Odoaker setzte den jungen Romulus Augustulus ab und schickte die Kaiserinsignien nach Konstantinopel."
+    },
+    "en": {
+      "question": "What was the name of the last Western Roman emperor, who was deposed in 476?",
+      "choices": [
+        "Romulus Augustulus",
+        "Valentinian III",
+        "Honorius",
+        "Majorian"
+      ],
+      "explanation": "Odoacer deposed the young Romulus Augustulus and sent the imperial regalia to Constantinople."
+    }
+  },
+  {
+    "id": "q-rom-65",
+    "epochId": "rom",
+    "difficulty": 2,
+    "answer": 2,
+    "de": {
+      "question": "Wie viele Konsuln standen in der Römischen Republik jedes Jahr an der Spitze des Staates?",
+      "choices": [
+        "Einer",
+        "Drei",
+        "Zwei",
+        "Zehn"
+      ],
+      "explanation": "Zwei Konsuln wurden jährlich gewählt, damit keiner allein die Macht besaß."
+    },
+    "en": {
+      "question": "How many consuls headed the state each year in the Roman Republic?",
+      "choices": [
+        "One",
+        "Three",
+        "Two",
+        "Ten"
+      ],
+      "explanation": "Two consuls were elected each year so that no one held power alone."
+    }
+  },
+  {
+    "id": "q-rom-66",
+    "epochId": "rom",
+    "difficulty": 2,
+    "answer": 1,
+    "de": {
+      "question": "Welche Senatoren führten die Verschwörung gegen Caesar an?",
+      "choices": [
+        "Cicero und Cato",
+        "Brutus und Cassius",
+        "Pompeius und Crassus",
+        "Antonius und Lepidus"
+      ],
+      "explanation": "Marcus Brutus und Gaius Cassius standen an der Spitze der Senatoren, die Caesar 44 v. Chr. töteten."
+    },
+    "en": {
+      "question": "Which senators led the conspiracy against Caesar?",
+      "choices": [
+        "Cicero and Cato",
+        "Brutus and Cassius",
+        "Pompey and Crassus",
+        "Antony and Lepidus"
+      ],
+      "explanation": "Marcus Brutus and Gaius Cassius led the senators who killed Caesar in 44 BC."
+    }
+  },
+  {
+    "id": "q-rom-67",
+    "epochId": "rom",
+    "difficulty": 2,
+    "answer": 3,
+    "de": {
+      "question": "Wer schloss 60 v. Chr. mit Caesar das Bündnis, das als erstes Triumvirat bekannt ist?",
+      "choices": [
+        "Brutus und Cassius",
+        "Octavian und Antonius",
+        "Cicero und Cato",
+        "Pompeius und Crassus"
+      ],
+      "explanation": "Caesar, Pompeius und Crassus teilten sich im ersten Triumvirat den Einfluss im Staat."
+    },
+    "en": {
+      "question": "Who formed with Caesar the alliance of 60 BC known as the First Triumvirate?",
+      "choices": [
+        "Brutus and Cassius",
+        "Octavian and Antony",
+        "Cicero and Cato",
+        "Pompey and Crassus"
+      ],
+      "explanation": "In the First Triumvirate, Caesar, Pompey and Crassus shared influence over the state."
+    }
+  },
+  {
+    "id": "q-rom-68",
+    "epochId": "rom",
+    "difficulty": 2,
+    "answer": 0,
+    "de": {
+      "question": "Welchen gallischen Anführer besiegte Caesar 52 v. Chr. bei Alesia?",
+      "choices": [
+        "Vercingetorix",
+        "Arminius",
+        "Boudicca",
+        "Ambiorix"
+      ],
+      "explanation": "Nach der Belagerung von Alesia ergab sich Vercingetorix, und der gallische Widerstand brach zusammen."
+    },
+    "en": {
+      "question": "Which Gallic leader did Caesar defeat at Alesia in 52 BC?",
+      "choices": [
+        "Vercingetorix",
+        "Arminius",
+        "Boudica",
+        "Ambiorix"
+      ],
+      "explanation": "After the siege of Alesia, Vercingetorix surrendered and Gallic resistance collapsed."
+    }
+  },
+  {
+    "id": "q-rom-69",
+    "epochId": "rom",
+    "difficulty": 2,
+    "answer": 2,
+    "de": {
+      "question": "Wie hieß die befestigte Grenzlinie des Römischen Reiches in Germanien?",
+      "choices": [
+        "Rubikon",
+        "Hadrianswall",
+        "Limes",
+        "Danewerk"
+      ],
+      "explanation": "Der Limes sicherte mit Wall, Palisaden und Wachtürmen die Grenze zwischen Rhein und Donau."
+    },
+    "en": {
+      "question": "What was the fortified frontier line of the Roman Empire in Germania called?",
+      "choices": [
+        "Rubicon",
+        "Hadrian's Wall",
+        "Limes",
+        "Danevirke"
+      ],
+      "explanation": "The Limes guarded the frontier between the Rhine and the Danube with ramparts, palisades and watchtowers."
+    }
+  },
+  {
+    "id": "q-rom-70",
+    "epochId": "rom",
+    "difficulty": 2,
+    "answer": 1,
+    "de": {
+      "question": "Welche Kalenderreform führte Caesar 46/45 v. Chr. ein?",
+      "choices": [
+        "Den Mondkalender",
+        "Den Julianischen Kalender",
+        "Den Gregorianischen Kalender",
+        "Die Siebentagewoche"
+      ],
+      "explanation": "Der Julianische Kalender mit 365 Tagen und Schaltjahr wurde erst ab 1582 vom Gregorianischen Kalender abgelöst."
+    },
+    "en": {
+      "question": "Which calendar reform did Caesar introduce in 46/45 BC?",
+      "choices": [
+        "The lunar calendar",
+        "The Julian calendar",
+        "The Gregorian calendar",
+        "The seven-day week"
+      ],
+      "explanation": "The Julian calendar with 365 days and a leap year was replaced by the Gregorian calendar only from 1582 onward."
+    }
+  },
+  {
+    "id": "q-rom-71",
+    "epochId": "rom",
+    "difficulty": 2,
+    "answer": 3,
+    "de": {
+      "question": "Wie heißt die älteste große Fernstraße Roms, deren Bau 312 v. Chr. begann?",
+      "choices": [
+        "Via Aurelia",
+        "Via Flaminia",
+        "Via Egnatia",
+        "Via Appia"
+      ],
+      "explanation": "Die Via Appia führte von Rom nach Süden und wurde die „Königin der Straßen“ genannt."
+    },
+    "en": {
+      "question": "What is the name of Rome's oldest major highway, begun in 312 BC?",
+      "choices": [
+        "Via Aurelia",
+        "Via Flaminia",
+        "Via Egnatia",
+        "Via Appia"
+      ],
+      "explanation": "The Via Appia led south from Rome and was called the “queen of roads.”"
+    }
+  },
+  {
+    "id": "q-rom-72",
+    "epochId": "rom",
+    "difficulty": 3,
+    "answer": 2,
+    "de": {
+      "question": "Aus welcher Region stammte der Gladiator Spartacus?",
+      "choices": [
+        "Aus Gallien",
+        "Aus Germanien",
+        "Aus Thrakien",
+        "Aus Numidien"
+      ],
+      "explanation": "Spartacus war ein Thraker, also ein Mann aus dem heutigen Bulgarien und Umgebung."
+    },
+    "en": {
+      "question": "Which region did the gladiator Spartacus come from?",
+      "choices": [
+        "Gaul",
+        "Germania",
+        "Thrace",
+        "Numidia"
+      ],
+      "explanation": "Spartacus was a Thracian, a man from the region of present-day Bulgaria and its surroundings."
+    }
+  },
+  {
+    "id": "q-rom-73",
+    "epochId": "rom",
+    "difficulty": 3,
+    "answer": 0,
+    "de": {
+      "question": "Auf wessen Betreiben wurde Cicero 43 v. Chr. geächtet und getötet?",
+      "choices": [
+        "Marcus Antonius",
+        "Julius Caesar",
+        "Catilina",
+        "Pompeius"
+      ],
+      "explanation": "Cicero hatte Antonius in scharfen Reden angegriffen; Antonius setzte ihn auf die Ächtungsliste."
+    },
+    "en": {
+      "question": "At whose instigation was Cicero outlawed and killed in 43 BC?",
+      "choices": [
+        "Mark Antony",
+        "Julius Caesar",
+        "Catiline",
+        "Pompey"
+      ],
+      "explanation": "Cicero had attacked Antony in sharp speeches; Antony put him on the proscription list."
+    }
+  },
+  {
+    "id": "q-rom-74",
+    "epochId": "rom",
+    "difficulty": 3,
+    "answer": 1,
+    "de": {
+      "question": "In welcher Schlacht besiegte Caesar 48 v. Chr. seinen Rivalen Pompeius?",
+      "choices": [
+        "Actium",
+        "Pharsalos",
+        "Philippi",
+        "Cannae"
+      ],
+      "explanation": "Bei Pharsalos in Griechenland siegte Caesar über Pompeius, der danach nach Ägypten floh."
+    },
+    "en": {
+      "question": "In which battle did Caesar defeat his rival Pompey in 48 BC?",
+      "choices": [
+        "Actium",
+        "Pharsalus",
+        "Philippi",
+        "Cannae"
+      ],
+      "explanation": "Caesar defeated Pompey at Pharsalus in Greece; Pompey then fled to Egypt."
+    }
+  },
+  {
+    "id": "q-rom-75",
+    "epochId": "rom",
+    "difficulty": 3,
+    "answer": 3,
+    "de": {
+      "question": "Welcher römische Feldherr besiegte Hannibal 202 v. Chr. bei Zama?",
+      "choices": [
+        "Marius",
+        "Sulla",
+        "Fabius Maximus",
+        "Scipio Africanus"
+      ],
+      "explanation": "Scipio siegte bei Zama in Nordafrika und beendete damit den Zweiten Punischen Krieg."
+    },
+    "en": {
+      "question": "Which Roman general defeated Hannibal at Zama in 202 BC?",
+      "choices": [
+        "Marius",
+        "Sulla",
+        "Fabius Maximus",
+        "Scipio Africanus"
+      ],
+      "explanation": "Scipio won at Zama in North Africa and thus ended the Second Punic War."
+    }
+  },
+  {
+    "id": "q-rom-76",
+    "epochId": "rom",
+    "difficulty": 3,
+    "answer": 2,
+    "de": {
+      "question": "Welche Kaiserdynastie endete im Jahr 68 mit dem Tod Neros?",
+      "choices": [
+        "Die flavische",
+        "Die severische",
+        "Die julisch-claudische",
+        "Die konstantinische"
+      ],
+      "explanation": "Nero war der letzte Kaiser aus der Familie des Augustus, der julisch-claudischen Dynastie."
+    },
+    "en": {
+      "question": "Which imperial dynasty ended with Nero's death in 68?",
+      "choices": [
+        "The Flavian",
+        "The Severan",
+        "The Julio-Claudian",
+        "The Constantinian"
+      ],
+      "explanation": "Nero was the last emperor from the family of Augustus, the Julio-Claudian dynasty."
+    }
+  },
+  {
+    "id": "q-rom-77",
+    "epochId": "rom",
+    "difficulty": 3,
+    "answer": 0,
+    "de": {
+      "question": "Wer ging im Vierkaiserjahr 69 als Sieger hervor und begründete eine neue Dynastie?",
+      "choices": [
+        "Vespasian",
+        "Galba",
+        "Otho",
+        "Vitellius"
+      ],
+      "explanation": "Vespasian setzte sich 69 durch und begründete die Dynastie der Flavier."
+    },
+    "en": {
+      "question": "Who emerged victorious in the Year of the Four Emperors in 69 and founded a new dynasty?",
+      "choices": [
+        "Vespasian",
+        "Galba",
+        "Otho",
+        "Vitellius"
+      ],
+      "explanation": "Vespasian prevailed in 69 and founded the Flavian dynasty."
+    }
+  },
+  {
+    "id": "q-rom-78",
+    "epochId": "rom",
+    "difficulty": 3,
+    "answer": 1,
+    "de": {
+      "question": "Welchen Rivalen besiegte Konstantin 312 in der Schlacht an der Milvischen Brücke?",
+      "choices": [
+        "Licinius",
+        "Maxentius",
+        "Diokletian",
+        "Galerius"
+      ],
+      "explanation": "Bei der Milvischen Brücke vor Rom besiegte Konstantin Maxentius und wurde Herrscher des Westens."
+    },
+    "en": {
+      "question": "Which rival did Constantine defeat in 312 at the Battle of the Milvian Bridge?",
+      "choices": [
+        "Licinius",
+        "Maxentius",
+        "Diocletian",
+        "Galerius"
+      ],
+      "explanation": "At the Milvian Bridge outside Rome, Constantine defeated Maxentius and became ruler of the West."
+    }
+  },
+  {
+    "id": "q-rom-79",
+    "epochId": "rom",
+    "difficulty": 3,
+    "answer": 3,
+    "de": {
+      "question": "Welches Gebiet im heutigen Rumänien eroberte Kaiser Trajan zu Beginn des 2. Jahrhunderts?",
+      "choices": [
+        "Pannonien",
+        "Thrakien",
+        "Illyrien",
+        "Dakien"
+      ],
+      "explanation": "Trajan unterwarf in zwei Kriegen das Königreich der Daker; die Trajanssäule in Rom erzählt davon."
+    },
+    "en": {
+      "question": "Which territory in present-day Romania did Emperor Trajan conquer at the beginning of the 2nd century?",
+      "choices": [
+        "Pannonia",
+        "Thrace",
+        "Illyria",
+        "Dacia"
+      ],
+      "explanation": "Trajan subdued the kingdom of the Dacians in two wars; Trajan's Column in Rome tells the story."
+    }
+  },
+  {
+    "id": "q-rom-80",
+    "epochId": "rom",
+    "difficulty": 3,
+    "answer": 2,
+    "de": {
+      "question": "In welchem Verwandtschaftsverhältnis stand Octavian, der spätere Augustus, zu Julius Caesar?",
+      "choices": [
+        "Er war sein leiblicher Sohn",
+        "Er war sein Schwiegervater",
+        "Er war sein Großneffe und Adoptivsohn",
+        "Er war sein jüngerer Bruder"
+      ],
+      "explanation": "Caesar adoptierte seinen Großneffen Octavian in seinem Testament."
+    },
+    "en": {
+      "question": "How was Octavian, the later Augustus, related to Julius Caesar?",
+      "choices": [
+        "He was his biological son",
+        "He was his father-in-law",
+        "He was his great-nephew and adopted son",
+        "He was his younger brother"
+      ],
+      "explanation": "Caesar adopted his great-nephew Octavian in his will."
+    }
+  }
+]

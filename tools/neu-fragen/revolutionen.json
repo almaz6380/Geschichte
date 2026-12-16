@@ -1,0 +1,730 @@
+[
+  {
+    "id": "q-revolutionen-53",
+    "epochId": "revolutionen",
+    "difficulty": 1,
+    "answer": 1,
+    "de": {
+      "question": "An welchem Tag feiert Frankreich seinen Nationalfeiertag zur Erinnerung an den Sturm auf die Bastille?",
+      "choices": [
+        "4. Juli",
+        "14. Juli",
+        "26. August",
+        "1. Mai"
+      ],
+      "explanation": "Die Bastille wurde am 14. Juli 1789 gestürmt; der Tag ist heute Frankreichs Nationalfeiertag."
+    },
+    "en": {
+      "question": "On which day does France celebrate its national holiday commemorating the storming of the Bastille?",
+      "choices": [
+        "July 4",
+        "July 14",
+        "August 26",
+        "May 1"
+      ],
+      "explanation": "The Bastille was stormed on July 14, 1789; the day is now France's national holiday."
+    }
+  },
+  {
+    "id": "q-revolutionen-54",
+    "epochId": "revolutionen",
+    "difficulty": 1,
+    "answer": 0,
+    "de": {
+      "question": "An welchem Tag wurde 1776 die amerikanische Unabhängigkeitserklärung verabschiedet?",
+      "choices": [
+        "4. Juli",
+        "14. Juli",
+        "17. September",
+        "25. Dezember"
+      ],
+      "explanation": "Der Kontinentalkongress nahm die Erklärung am 4. Juli 1776 an; der Tag ist heute Nationalfeiertag der USA."
+    },
+    "en": {
+      "question": "On which day in 1776 was the American Declaration of Independence adopted?",
+      "choices": [
+        "July 4",
+        "July 14",
+        "September 17",
+        "December 25"
+      ],
+      "explanation": "The Continental Congress adopted the declaration on July 4, 1776; the day is now a US national holiday."
+    }
+  },
+  {
+    "id": "q-revolutionen-55",
+    "epochId": "revolutionen",
+    "difficulty": 1,
+    "answer": 3,
+    "de": {
+      "question": "Wer wurde 1789 der erste Präsident der Vereinigten Staaten?",
+      "choices": [
+        "Thomas Jefferson",
+        "John Adams",
+        "Benjamin Franklin",
+        "George Washington"
+      ],
+      "explanation": "Washington hatte im Unabhängigkeitskrieg das Heer geführt und wurde 1789 zum ersten Präsidenten gewählt."
+    },
+    "en": {
+      "question": "Who became the first President of the United States in 1789?",
+      "choices": [
+        "Thomas Jefferson",
+        "John Adams",
+        "Benjamin Franklin",
+        "George Washington"
+      ],
+      "explanation": "Washington had led the army in the War of Independence and was elected the first president in 1789."
+    }
+  },
+  {
+    "id": "q-revolutionen-56",
+    "epochId": "revolutionen",
+    "difficulty": 1,
+    "answer": 2,
+    "de": {
+      "question": "Wie lautet der bekannte Leitspruch der Französischen Revolution?",
+      "choices": [
+        "Einigkeit und Recht und Freiheit",
+        "Gott, König, Vaterland",
+        "Freiheit, Gleichheit, Brüderlichkeit",
+        "Ordnung und Fortschritt"
+      ],
+      "explanation": "Der Dreiklang „Liberté, Égalité, Fraternité“ entstand in der Revolution und ist heute Wahlspruch Frankreichs."
+    },
+    "en": {
+      "question": "What is the famous motto of the French Revolution?",
+      "choices": [
+        "Unity and Justice and Freedom",
+        "God, King, Fatherland",
+        "Liberty, Equality, Fraternity",
+        "Order and Progress"
+      ],
+      "explanation": "The triad \"Liberté, Égalité, Fraternité\" arose in the Revolution and is France's motto today."
+    }
+  },
+  {
+    "id": "q-revolutionen-57",
+    "epochId": "revolutionen",
+    "difficulty": 1,
+    "answer": 1,
+    "de": {
+      "question": "Mit welchem Gerät wurden in der Französischen Revolution Todesurteile vollstreckt?",
+      "choices": [
+        "Dem Galgen",
+        "Der Guillotine",
+        "Dem Scheiterhaufen",
+        "Dem Rad"
+      ],
+      "explanation": "Die Guillotine galt als gleiche Hinrichtungsart für alle Stände und wurde zum Symbol der Schreckensherrschaft."
+    },
+    "en": {
+      "question": "Which device was used to carry out death sentences during the French Revolution?",
+      "choices": [
+        "The gallows",
+        "The guillotine",
+        "The stake",
+        "The breaking wheel"
+      ],
+      "explanation": "The guillotine was seen as the same method of execution for all classes and became a symbol of the Reign of Terror."
+    }
+  },
+  {
+    "id": "q-revolutionen-58",
+    "epochId": "revolutionen",
+    "difficulty": 1,
+    "answer": 0,
+    "de": {
+      "question": "Welcher britische Feldherr führte 1815 bei Waterloo die Truppen gegen Napoleon?",
+      "choices": [
+        "Der Herzog von Wellington",
+        "Horatio Nelson",
+        "John Churchill, Herzog von Marlborough",
+        "Lord Cornwallis"
+      ],
+      "explanation": "Arthur Wellesley, Herzog von Wellington, hielt bei Waterloo stand, bis die Preußen unter Blücher eintrafen."
+    },
+    "en": {
+      "question": "Which British commander led the troops against Napoleon at Waterloo in 1815?",
+      "choices": [
+        "The Duke of Wellington",
+        "Horatio Nelson",
+        "John Churchill, Duke of Marlborough",
+        "Lord Cornwallis"
+      ],
+      "explanation": "Arthur Wellesley, Duke of Wellington, held out at Waterloo until the Prussians under Blücher arrived."
+    }
+  },
+  {
+    "id": "q-revolutionen-59",
+    "epochId": "revolutionen",
+    "difficulty": 1,
+    "answer": 3,
+    "de": {
+      "question": "Wie heißt die Protestaktion, bei der Kolonisten 1773 eine Schiffsladung Tee in den Hafen von Boston warfen?",
+      "choices": [
+        "Boston Massacre",
+        "Stamp Act",
+        "Townshend Acts",
+        "Boston Tea Party"
+      ],
+      "explanation": "Aus Protest gegen die britische Teesteuer warfen Kolonisten im Dezember 1773 Tee ins Hafenbecken."
+    },
+    "en": {
+      "question": "What is the name of the protest in which colonists dumped a shipload of tea into Boston Harbor in 1773?",
+      "choices": [
+        "The Boston Massacre",
+        "The Stamp Act",
+        "The Townshend Acts",
+        "The Boston Tea Party"
+      ],
+      "explanation": "In protest against the British tea tax, colonists threw tea into the harbor in December 1773."
+    }
+  },
+  {
+    "id": "q-revolutionen-60",
+    "epochId": "revolutionen",
+    "difficulty": 1,
+    "answer": 2,
+    "de": {
+      "question": "Zu welchem Stand gehörten im Frankreich vor 1789 Bürger und Bauern?",
+      "choices": [
+        "Zum Ersten Stand",
+        "Zum Zweiten Stand",
+        "Zum Dritten Stand",
+        "Zum Vierten Stand"
+      ],
+      "explanation": "Der Erste Stand war der Klerus, der Zweite der Adel; alle übrigen, die große Mehrheit, bildeten den Dritten Stand."
+    },
+    "en": {
+      "question": "To which estate did townspeople and peasants belong in France before 1789?",
+      "choices": [
+        "The First Estate",
+        "The Second Estate",
+        "The Third Estate",
+        "The Fourth Estate"
+      ],
+      "explanation": "The First Estate was the clergy and the Second the nobility; everyone else, the vast majority, formed the Third Estate."
+    }
+  },
+  {
+    "id": "q-revolutionen-61",
+    "epochId": "revolutionen",
+    "difficulty": 1,
+    "answer": 1,
+    "de": {
+      "question": "In welcher Stadt ordneten die europäischen Mächte 1814/15 Europa nach dem Sturz Napoleons neu?",
+      "choices": [
+        "Paris",
+        "Wien",
+        "Berlin",
+        "London"
+      ],
+      "explanation": "Auf dem Wiener Kongress verhandelten Monarchen und Diplomaten über die neue Ordnung Europas."
+    },
+    "en": {
+      "question": "In which city did the European powers reorganize Europe in 1814–15 after Napoleon's fall?",
+      "choices": [
+        "Paris",
+        "Vienna",
+        "Berlin",
+        "London"
+      ],
+      "explanation": "At the Congress of Vienna, monarchs and diplomats negotiated the new order of Europe."
+    }
+  },
+  {
+    "id": "q-revolutionen-62",
+    "epochId": "revolutionen",
+    "difficulty": 2,
+    "answer": 0,
+    "de": {
+      "question": "Was geschah im Juli 1794 mit Maximilien de Robespierre?",
+      "choices": [
+        "Er wurde gestürzt und hingerichtet",
+        "Er wurde Erster Konsul",
+        "Er floh nach England",
+        "Er wurde zum König gewählt"
+      ],
+      "explanation": "Seine Gegner im Konvent stürzten Robespierre am 9. Thermidor; am nächsten Tag starb er unter der Guillotine."
+    },
+    "en": {
+      "question": "What happened to Maximilien Robespierre in July 1794?",
+      "choices": [
+        "He was overthrown and executed",
+        "He became First Consul",
+        "He fled to England",
+        "He was elected king"
+      ],
+      "explanation": "His opponents in the Convention overthrew Robespierre on 9 Thermidor; he was guillotined the next day."
+    }
+  },
+  {
+    "id": "q-revolutionen-63",
+    "epochId": "revolutionen",
+    "difficulty": 2,
+    "answer": 3,
+    "de": {
+      "question": "Mit welchem Schlagwort protestierten die amerikanischen Kolonisten gegen britische Steuern?",
+      "choices": [
+        "„Freiheit oder Tod“",
+        "„Brot und Frieden“",
+        "„Alle Macht den Räten“",
+        "„Keine Besteuerung ohne Vertretung“"
+      ],
+      "explanation": "Die Kolonisten hatten keine Abgeordneten im britischen Parlament und lehnten deshalb dessen Steuern ab."
+    },
+    "en": {
+      "question": "With which slogan did the American colonists protest against British taxes?",
+      "choices": [
+        "\"Liberty or death\"",
+        "\"Bread and peace\"",
+        "\"All power to the soviets\"",
+        "\"No taxation without representation\""
+      ],
+      "explanation": "The colonists had no representatives in the British Parliament and therefore rejected its taxes."
+    }
+  },
+  {
+    "id": "q-revolutionen-64",
+    "epochId": "revolutionen",
+    "difficulty": 2,
+    "answer": 2,
+    "de": {
+      "question": "Auf welche Insel wurde Napoleon 1814 nach seiner ersten Abdankung verbannt?",
+      "choices": [
+        "Korsika",
+        "Sardinien",
+        "Elba",
+        "Malta"
+      ],
+      "explanation": "Napoleon erhielt 1814 die kleine Insel Elba, kehrte aber schon im Frühjahr 1815 nach Frankreich zurück."
+    },
+    "en": {
+      "question": "To which island was Napoleon exiled in 1814 after his first abdication?",
+      "choices": [
+        "Corsica",
+        "Sardinia",
+        "Elba",
+        "Malta"
+      ],
+      "explanation": "Napoleon was given the small island of Elba in 1814 but returned to France as early as spring 1815."
+    }
+  },
+  {
+    "id": "q-revolutionen-65",
+    "epochId": "revolutionen",
+    "difficulty": 2,
+    "answer": 1,
+    "de": {
+      "question": "Wie nennt man Napoleons kurze Rückkehr an die Macht im Jahr 1815?",
+      "choices": [
+        "Das Direktorium",
+        "Die Herrschaft der Hundert Tage",
+        "Die Restauration",
+        "Das Konsulat"
+      ],
+      "explanation": "Von seiner Landung im März bis zur Niederlage bei Waterloo im Juni 1815 regierte Napoleon rund hundert Tage."
+    },
+    "en": {
+      "question": "What is Napoleon's brief return to power in 1815 called?",
+      "choices": [
+        "The Directory",
+        "The Hundred Days",
+        "The Restoration",
+        "The Consulate"
+      ],
+      "explanation": "From his landing in March until his defeat at Waterloo in June 1815, Napoleon ruled for about a hundred days."
+    }
+  },
+  {
+    "id": "q-revolutionen-66",
+    "epochId": "revolutionen",
+    "difficulty": 2,
+    "answer": 0,
+    "de": {
+      "question": "Wer wurde nach der Julirevolution von 1830 als „Bürgerkönig“ König der Franzosen?",
+      "choices": [
+        "Louis-Philippe",
+        "Karl X.",
+        "Ludwig XVIII.",
+        "Napoleon III."
+      ],
+      "explanation": "Louis-Philippe aus dem Haus Orléans regierte von 1830 bis zu seinem Sturz in der Revolution von 1848."
+    },
+    "en": {
+      "question": "Who became King of the French as the \"Citizen King\" after the July Revolution of 1830?",
+      "choices": [
+        "Louis-Philippe",
+        "Charles X",
+        "Louis XVIII",
+        "Napoleon III"
+      ],
+      "explanation": "Louis-Philippe of the House of Orléans ruled from 1830 until he was overthrown in the revolution of 1848."
+    }
+  },
+  {
+    "id": "q-revolutionen-67",
+    "epochId": "revolutionen",
+    "difficulty": 2,
+    "answer": 3,
+    "de": {
+      "question": "Mit welcher britischen Kapitulation war der amerikanische Unabhängigkeitskrieg 1781 praktisch entschieden?",
+      "choices": [
+        "Bei Saratoga",
+        "Bei Lexington",
+        "Bei Bunker Hill",
+        "Bei Yorktown"
+      ],
+      "explanation": "In Yorktown ergab sich die Armee von General Cornwallis im Oktober 1781 amerikanischen und französischen Truppen."
+    },
+    "en": {
+      "question": "With which British surrender was the American War of Independence effectively decided in 1781?",
+      "choices": [
+        "At Saratoga",
+        "At Lexington",
+        "At Bunker Hill",
+        "At Yorktown"
+      ],
+      "explanation": "At Yorktown, General Cornwallis's army surrendered to American and French troops in October 1781."
+    }
+  },
+  {
+    "id": "q-revolutionen-68",
+    "epochId": "revolutionen",
+    "difficulty": 2,
+    "answer": 2,
+    "de": {
+      "question": "In welchem Jahr erkannte Großbritannien im Frieden von Paris die Unabhängigkeit der USA an?",
+      "choices": [
+        "1776",
+        "1781",
+        "1783",
+        "1789"
+      ],
+      "explanation": "Der Frieden von Paris 1783 beendete den Unabhängigkeitskrieg und bestätigte die Vereinigten Staaten."
+    },
+    "en": {
+      "question": "In which year did Great Britain recognize the independence of the United States in the Peace of Paris?",
+      "choices": [
+        "1776",
+        "1781",
+        "1783",
+        "1789"
+      ],
+      "explanation": "The Peace of Paris in 1783 ended the War of Independence and confirmed the United States."
+    }
+  },
+  {
+    "id": "q-revolutionen-69",
+    "epochId": "revolutionen",
+    "difficulty": 2,
+    "answer": 1,
+    "de": {
+      "question": "Wie hieß die Frau Napoleons, die er 1804 zur Kaiserin krönte?",
+      "choices": [
+        "Marie-Louise",
+        "Joséphine",
+        "Marie-Antoinette",
+        "Hortense"
+      ],
+      "explanation": "Napoleon krönte bei der Feier in Notre-Dame seine Ehefrau Joséphine; die Ehe wurde 1809 geschieden."
+    },
+    "en": {
+      "question": "What was the name of Napoleon's wife whom he crowned empress in 1804?",
+      "choices": [
+        "Marie Louise",
+        "Joséphine",
+        "Marie Antoinette",
+        "Hortense"
+      ],
+      "explanation": "At the ceremony in Notre-Dame Napoleon crowned his wife Joséphine; the marriage was dissolved in 1809."
+    }
+  },
+  {
+    "id": "q-revolutionen-70",
+    "epochId": "revolutionen",
+    "difficulty": 2,
+    "answer": 0,
+    "de": {
+      "question": "In welcher Seeschlacht besiegte die britische Flotte unter Nelson 1805 die Franzosen und Spanier?",
+      "choices": [
+        "Trafalgar",
+        "Abukir",
+        "Lepanto",
+        "Skagerrak"
+      ],
+      "explanation": "Bei Trafalgar vor der spanischen Küste siegte Nelson, fiel aber in der Schlacht; Großbritannien beherrschte nun die Meere."
+    },
+    "en": {
+      "question": "In which naval battle did the British fleet under Nelson defeat the French and Spanish in 1805?",
+      "choices": [
+        "Trafalgar",
+        "Aboukir",
+        "Lepanto",
+        "Jutland"
+      ],
+      "explanation": "At Trafalgar off the Spanish coast Nelson won but was killed; Britain now ruled the seas."
+    }
+  },
+  {
+    "id": "q-revolutionen-71",
+    "epochId": "revolutionen",
+    "difficulty": 2,
+    "answer": 3,
+    "de": {
+      "question": "In welchem Ort wurde die französische Königsfamilie bei ihrer Flucht im Juni 1791 aufgehalten?",
+      "choices": [
+        "Versailles",
+        "Reims",
+        "Calais",
+        "Varennes"
+      ],
+      "explanation": "Der König wurde in Varennes erkannt und nach Paris zurückgebracht; das Vertrauen in die Monarchie war zerstört."
+    },
+    "en": {
+      "question": "In which town was the French royal family stopped during their flight in June 1791?",
+      "choices": [
+        "Versailles",
+        "Reims",
+        "Calais",
+        "Varennes"
+      ],
+      "explanation": "The king was recognized in Varennes and brought back to Paris; trust in the monarchy was destroyed."
+    }
+  },
+  {
+    "id": "q-revolutionen-72",
+    "epochId": "revolutionen",
+    "difficulty": 3,
+    "answer": 2,
+    "de": {
+      "question": "Welcher König wurde in der Pariser Julirevolution von 1830 gestürzt?",
+      "choices": [
+        "Ludwig XVIII.",
+        "Louis-Philippe",
+        "Karl X.",
+        "Ludwig XVI."
+      ],
+      "explanation": "Der Bourbone Karl X. wollte Presse und Wahlrecht einschränken; drei Tage Barrikadenkämpfe zwangen ihn zur Abdankung."
+    },
+    "en": {
+      "question": "Which king was overthrown in the July Revolution of 1830 in Paris?",
+      "choices": [
+        "Louis XVIII",
+        "Louis-Philippe",
+        "Charles X",
+        "Louis XVI"
+      ],
+      "explanation": "The Bourbon Charles X tried to restrict the press and the vote; three days of barricade fighting forced him to abdicate."
+    }
+  },
+  {
+    "id": "q-revolutionen-73",
+    "epochId": "revolutionen",
+    "difficulty": 3,
+    "answer": 1,
+    "de": {
+      "question": "Welches preußische Reformgesetz gab 1808 den Städten die Selbstverwaltung?",
+      "choices": [
+        "Das Oktoberedikt",
+        "Die Städteordnung",
+        "Das Allgemeine Landrecht",
+        "Die Karlsbader Beschlüsse"
+      ],
+      "explanation": "Mit der Städteordnung des Freiherrn vom Stein wählten die Bürger ihre Stadtverordneten nun selbst."
+    },
+    "en": {
+      "question": "Which Prussian reform law gave the towns self-government in 1808?",
+      "choices": [
+        "The October Edict",
+        "The Municipal Ordinance",
+        "The General State Laws",
+        "The Carlsbad Decrees"
+      ],
+      "explanation": "Under Baron vom Stein's Municipal Ordinance, citizens now elected their own town councils."
+    }
+  },
+  {
+    "id": "q-revolutionen-74",
+    "epochId": "revolutionen",
+    "difficulty": 3,
+    "answer": 0,
+    "de": {
+      "question": "Welcher General reformierte nach der Niederlage von 1806 das preußische Heer?",
+      "choices": [
+        "Gerhard von Scharnhorst",
+        "Gebhard Leberecht von Blücher",
+        "Helmuth von Moltke",
+        "Friedrich Wilhelm von Seydlitz"
+      ],
+      "explanation": "Scharnhorst leitete die Militärreform, die Offiziersstellen für Bürgerliche öffnete und die allgemeine Wehrpflicht vorbereitete."
+    },
+    "en": {
+      "question": "Which general reformed the Prussian army after the defeat of 1806?",
+      "choices": [
+        "Gerhard von Scharnhorst",
+        "Gebhard Leberecht von Blücher",
+        "Helmuth von Moltke",
+        "Friedrich Wilhelm von Seydlitz"
+      ],
+      "explanation": "Scharnhorst led the military reform that opened officer posts to commoners and prepared universal conscription."
+    }
+  },
+  {
+    "id": "q-revolutionen-75",
+    "epochId": "revolutionen",
+    "difficulty": 3,
+    "answer": 3,
+    "de": {
+      "question": "Wie hieß die gemäßigtere Gruppe im Nationalkonvent, die 1793 von den Jakobinern entmachtet wurde?",
+      "choices": [
+        "Die Royalisten",
+        "Die Thermidorianer",
+        "Die Feuillants",
+        "Die Girondisten"
+      ],
+      "explanation": "Die Girondisten, benannt nach dem Département Gironde, verloren im Juni 1793 ihre Abgeordnetensitze an die Jakobiner."
+    },
+    "en": {
+      "question": "What was the name of the more moderate group in the National Convention that was ousted by the Jacobins in 1793?",
+      "choices": [
+        "The Royalists",
+        "The Thermidorians",
+        "The Feuillants",
+        "The Girondins"
+      ],
+      "explanation": "The Girondins, named after the Gironde department, lost their seats to the Jacobins in June 1793."
+    }
+  },
+  {
+    "id": "q-revolutionen-76",
+    "epochId": "revolutionen",
+    "difficulty": 3,
+    "answer": 2,
+    "de": {
+      "question": "Wer schrieb 1789 die Flugschrift „Was ist der Dritte Stand?“",
+      "choices": [
+        "Georges Danton",
+        "Jean-Paul Marat",
+        "Emmanuel Joseph Sieyès",
+        "Honoré de Mirabeau"
+      ],
+      "explanation": "Abbé Sieyès antwortete: Der Dritte Stand sei alles, habe aber bisher nichts gegolten."
+    },
+    "en": {
+      "question": "Who wrote the pamphlet \"What Is the Third Estate?\" in 1789?",
+      "choices": [
+        "Georges Danton",
+        "Jean-Paul Marat",
+        "Emmanuel Joseph Sieyès",
+        "Honoré de Mirabeau"
+      ],
+      "explanation": "Abbé Sieyès answered that the Third Estate was everything but had so far counted for nothing."
+    }
+  },
+  {
+    "id": "q-revolutionen-77",
+    "epochId": "revolutionen",
+    "difficulty": 3,
+    "answer": 1,
+    "de": {
+      "question": "Wie hieß der Bund deutscher Staaten, der sich 1806 unter den Schutz Napoleons stellte?",
+      "choices": [
+        "Deutscher Bund",
+        "Rheinbund",
+        "Norddeutscher Bund",
+        "Schmalkaldischer Bund"
+      ],
+      "explanation": "Sechzehn süd- und westdeutsche Staaten traten 1806 aus dem Reich aus und schlossen sich zum Rheinbund zusammen."
+    },
+    "en": {
+      "question": "What was the name of the league of German states that placed itself under Napoleon's protection in 1806?",
+      "choices": [
+        "The German Confederation",
+        "The Confederation of the Rhine",
+        "The North German Confederation",
+        "The Schmalkaldic League"
+      ],
+      "explanation": "In 1806 sixteen southern and western German states left the Empire and formed the Confederation of the Rhine."
+    }
+  },
+  {
+    "id": "q-revolutionen-78",
+    "epochId": "revolutionen",
+    "difficulty": 3,
+    "answer": 0,
+    "de": {
+      "question": "Gegen welche Macht richtete sich der polnische Novemberaufstand von 1830?",
+      "choices": [
+        "Russland",
+        "Preußen",
+        "Österreich",
+        "Frankreich"
+      ],
+      "explanation": "Der Aufstand in Warschau richtete sich gegen die Herrschaft des russischen Zaren und wurde 1831 niedergeschlagen."
+    },
+    "en": {
+      "question": "Against which power was the Polish November Uprising of 1830 directed?",
+      "choices": [
+        "Russia",
+        "Prussia",
+        "Austria",
+        "France"
+      ],
+      "explanation": "The uprising in Warsaw opposed the rule of the Russian tsar and was crushed in 1831."
+    }
+  },
+  {
+    "id": "q-revolutionen-79",
+    "epochId": "revolutionen",
+    "difficulty": 3,
+    "answer": 3,
+    "de": {
+      "question": "Welche drei Monarchien schlossen 1815 die Heilige Allianz?",
+      "choices": [
+        "Großbritannien, Frankreich und Spanien",
+        "Österreich, Bayern und Sachsen",
+        "Russland, Schweden und Dänemark",
+        "Russland, Österreich und Preußen"
+      ],
+      "explanation": "Die Herrscher Russlands, Österreichs und Preußens verpflichteten sich, nach christlichen Grundsätzen zusammenzuhalten."
+    },
+    "en": {
+      "question": "Which three monarchies formed the Holy Alliance in 1815?",
+      "choices": [
+        "Great Britain, France and Spain",
+        "Austria, Bavaria and Saxony",
+        "Russia, Sweden and Denmark",
+        "Russia, Austria and Prussia"
+      ],
+      "explanation": "The rulers of Russia, Austria and Prussia pledged to stand together according to Christian principles."
+    }
+  },
+  {
+    "id": "q-revolutionen-80",
+    "epochId": "revolutionen",
+    "difficulty": 3,
+    "answer": 1,
+    "de": {
+      "question": "In welchem Jahr schaffte der französische Nationalkonvent erstmals die Sklaverei in allen Kolonien ab?",
+      "choices": [
+        "1789",
+        "1794",
+        "1802",
+        "1848"
+      ],
+      "explanation": "Unter dem Druck des Aufstands in Saint-Domingue hob der Konvent die Sklaverei am 4. Februar 1794 auf."
+    },
+    "en": {
+      "question": "In which year did the French National Convention first abolish slavery in all colonies?",
+      "choices": [
+        "1789",
+        "1794",
+        "1802",
+        "1848"
+      ],
+      "explanation": "Under pressure from the uprising in Saint-Domingue, the Convention abolished slavery on February 4, 1794."
+    }
+  }
+]

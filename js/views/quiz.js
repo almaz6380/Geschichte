@@ -1,11 +1,13 @@
 import { DB } from '../data.js';
-import { esc, setTitle, backLink, progressBar } from '../ui.js';
+import { esc, setTitle, backLink, progressBar, starsSpan } from '../ui.js';
 import { MIXED, MIXED_COUNT, EPOCH_COUNT, pickQuestions, createSession, relocalize, evaluate, grade, shuffle } from '../quiz.js';
 import { getQuizProgress, saveQuizResult, resetQuizProgress, getWrongIds, updateWrongIds, getDaily, getGameBest } from '../store.js';
 import { currentStreak, playedToday, dateKey, EMPTY_DAILY } from '../daily.js';
 import { runSession, reviewList, focusScore, bindQuizKeys } from './quizrunner.js';
 import { render as notFound } from './notfound.js';
 import { t, plural } from '../i18n.js';
+import { starsFor } from '../progress.js';
+import { rankCard } from './achievements.js';
 import { AUF_WELLAPPS } from '../version.js';
 
 export const REVIEW = 'fehler';
@@ -48,6 +50,7 @@ function renderModes(el) {
   el.innerHTML = `
     <h1>${esc(t('nav.quiz'))}</h1>
     <p class="muted">${esc(t('quiz.intro'))}</p>
+    ${rankCard()}
 
     <section class="section">
       <h2>${esc(t('games.section'))}</h2>
@@ -55,6 +58,7 @@ function renderModes(el) {
         ${gameCard('#/taeglich', t('daily.title'), playedToday(daily, today) ? t('daily.doneToday') : t('daily.sub'), streak ? `🔥 ${esc(plural(streak, 'unit.day'))}` : '', '📅')}
         ${AUF_WELLAPPS ? '' : gameCard('#/duell', t('duel.title'), t('duel.sub'), '', '⚔️')}
         ${gameCard('#/duell/lokal', t('hotseat.title'), t('hotseat.sub'), '', '👥')}
+        ${gameCard('#/spiel/wahr-falsch', t('tf.title'), t('tf.sub'), bestLine('tf'), '⚡')}
         ${gameCard('#/spiel/zeitleiste', t('sort.title'), t('sort.sub'), bestLine('sort'), '↕️')}
         ${gameCard('#/spiel/jahr', t('year.game.title'), t('year.game.sub'), bestLine('year'), '🎯')}
         ${gameCard('#/wer-bin-ich', t('who.title'), t('who.sub'), bestLine('who'), '❓')}
@@ -81,6 +85,7 @@ function renderModes(el) {
           const p = progress[e.id];
           return `<a class="card card-link quiz-mode-card" href="#/quiz/${e.id}" style="--epoch-color:${e.color}">
             <h3>${esc(e.title)}</h3>
+            ${starsSpan(starsFor(p))}
             <span class="muted">${esc(t('quiz.epoch.sub', { shown: Math.min(n, EPOCH_COUNT), total: n }))}</span>
             <span class="best">${p ? `${esc(t('quiz.best'))} <b>${num(p.best)}/${num(p.total)}</b> · ${esc(plural(num(p.attempts), 'unit.attempt'))}` : esc(t('quiz.notPlayed'))}</span>
           </a>`;

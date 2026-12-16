@@ -1,0 +1,730 @@
+[
+  {
+    "id": "q-absolutismus-aufklaerung-53",
+    "epochId": "absolutismus-aufklaerung",
+    "difficulty": 1,
+    "answer": 1,
+    "de": {
+      "question": "Welcher Krieg begann 1740, als mehrere Mächte das Erbe der jungen Maria Theresia angriffen?",
+      "choices": [
+        "Der Siebenjährige Krieg",
+        "Der Österreichische Erbfolgekrieg",
+        "Der Dreißigjährige Krieg",
+        "Der Spanische Erbfolgekrieg"
+      ],
+      "explanation": "Nach dem Tod Kaiser Karls VI. 1740 bestritten Preußen, Bayern und Frankreich das Erbe seiner Tochter Maria Theresia."
+    },
+    "en": {
+      "question": "Which war began in 1740 when several powers attacked the inheritance of the young Maria Theresa?",
+      "choices": [
+        "The Seven Years' War",
+        "The War of the Austrian Succession",
+        "The Thirty Years' War",
+        "The War of the Spanish Succession"
+      ],
+      "explanation": "After Emperor Charles VI died in 1740, Prussia, Bavaria and France disputed the inheritance of his daughter Maria Theresa."
+    }
+  },
+  {
+    "id": "q-absolutismus-aufklaerung-54",
+    "epochId": "absolutismus-aufklaerung",
+    "difficulty": 1,
+    "answer": 0,
+    "de": {
+      "question": "In welcher Stadt lebte und lehrte der Philosoph Immanuel Kant?",
+      "choices": [
+        "Königsberg",
+        "Berlin",
+        "Wien",
+        "Leipzig"
+      ],
+      "explanation": "Kant verbrachte fast sein ganzes Leben in Königsberg in Ostpreußen und lehrte dort an der Universität."
+    },
+    "en": {
+      "question": "In which city did the philosopher Immanuel Kant live and teach?",
+      "choices": [
+        "Königsberg",
+        "Berlin",
+        "Vienna",
+        "Leipzig"
+      ],
+      "explanation": "Kant spent almost his entire life in Königsberg in East Prussia and taught at its university."
+    }
+  },
+  {
+    "id": "q-absolutismus-aufklaerung-55",
+    "epochId": "absolutismus-aufklaerung",
+    "difficulty": 1,
+    "answer": 3,
+    "de": {
+      "question": "Welcher Satz wird König Ludwig XIV. von Frankreich zugeschrieben?",
+      "choices": [
+        "„Nach mir die Sintflut.“",
+        "„Ich bin der erste Diener meines Staates.“",
+        "„Wissen ist Macht.“",
+        "„Der Staat bin ich.“"
+      ],
+      "explanation": "Der Satz „L’État, c’est moi“ wird Ludwig XIV. zugeschrieben und fasst den Anspruch absolutistischer Herrschaft zusammen."
+    },
+    "en": {
+      "question": "Which saying is attributed to King Louis XIV of France?",
+      "choices": [
+        "\"After me, the flood.\"",
+        "\"I am the first servant of my state.\"",
+        "\"Knowledge is power.\"",
+        "\"I am the state.\""
+      ],
+      "explanation": "The phrase \"L'État, c'est moi\" is attributed to Louis XIV and sums up the claim of absolute rule."
+    }
+  },
+  {
+    "id": "q-absolutismus-aufklaerung-56",
+    "epochId": "absolutismus-aufklaerung",
+    "difficulty": 1,
+    "answer": 2,
+    "de": {
+      "question": "In welcher Stadt wurde 1660 die Royal Society gegründet?",
+      "choices": [
+        "Paris",
+        "Oxford",
+        "London",
+        "Edinburgh"
+      ],
+      "explanation": "Gelehrte gründeten die Royal Society 1660 in London, um Wissen durch Experiment und Austausch zu fördern."
+    },
+    "en": {
+      "question": "In which city was the Royal Society founded in 1660?",
+      "choices": [
+        "Paris",
+        "Oxford",
+        "London",
+        "Edinburgh"
+      ],
+      "explanation": "Scholars founded the Royal Society in London in 1660 to advance knowledge through experiment and exchange."
+    }
+  },
+  {
+    "id": "q-absolutismus-aufklaerung-57",
+    "epochId": "absolutismus-aufklaerung",
+    "difficulty": 1,
+    "answer": 1,
+    "de": {
+      "question": "Wie heißt das Schloss Friedrichs II. von Preußen in Potsdam?",
+      "choices": [
+        "Schönbrunn",
+        "Sanssouci",
+        "Versailles",
+        "Charlottenburg"
+      ],
+      "explanation": "Friedrich II. ließ sich ab 1745 das Schloss Sanssouci („ohne Sorge“) in Potsdam als Sommersitz bauen."
+    },
+    "en": {
+      "question": "What is the name of Frederick II of Prussia's palace in Potsdam?",
+      "choices": [
+        "Schönbrunn",
+        "Sanssouci",
+        "Versailles",
+        "Charlottenburg"
+      ],
+      "explanation": "From 1745 Frederick II had Sanssouci (\"without worry\") built in Potsdam as his summer residence."
+    }
+  },
+  {
+    "id": "q-absolutismus-aufklaerung-58",
+    "epochId": "absolutismus-aufklaerung",
+    "difficulty": 1,
+    "answer": 0,
+    "de": {
+      "question": "Welche Erfindung geht auf Benjamin Franklin zurück?",
+      "choices": [
+        "Der Blitzableiter",
+        "Die Dampfmaschine",
+        "Das Fernrohr",
+        "Das Thermometer"
+      ],
+      "explanation": "Franklin erforschte um 1750 die Elektrizität von Gewittern und entwickelte daraus den Blitzableiter."
+    },
+    "en": {
+      "question": "Which invention goes back to Benjamin Franklin?",
+      "choices": [
+        "The lightning rod",
+        "The steam engine",
+        "The telescope",
+        "The thermometer"
+      ],
+      "explanation": "Around 1750 Franklin studied the electricity of thunderstorms and developed the lightning rod from it."
+    }
+  },
+  {
+    "id": "q-absolutismus-aufklaerung-59",
+    "epochId": "absolutismus-aufklaerung",
+    "difficulty": 1,
+    "answer": 3,
+    "de": {
+      "question": "Welcher Konfession gehörten die Hugenotten in Frankreich an?",
+      "choices": [
+        "Sie waren Katholiken",
+        "Sie waren Orthodoxe",
+        "Sie waren Juden",
+        "Sie waren Protestanten (Calvinisten)"
+      ],
+      "explanation": "Die Hugenotten waren französische Protestanten, die der Lehre Johannes Calvins folgten."
+    },
+    "en": {
+      "question": "Which faith did the Huguenots in France belong to?",
+      "choices": [
+        "They were Catholics",
+        "They were Orthodox Christians",
+        "They were Jews",
+        "They were Protestants (Calvinists)"
+      ],
+      "explanation": "The Huguenots were French Protestants who followed the teachings of John Calvin."
+    }
+  },
+  {
+    "id": "q-absolutismus-aufklaerung-60",
+    "epochId": "absolutismus-aufklaerung",
+    "difficulty": 1,
+    "answer": 2,
+    "de": {
+      "question": "Aus welchem Land stammte der Physiker Isaac Newton?",
+      "choices": [
+        "Frankreich",
+        "Italien",
+        "England",
+        "Deutschland"
+      ],
+      "explanation": "Newton wurde 1643 in England geboren und lehrte an der Universität Cambridge."
+    },
+    "en": {
+      "question": "Which country did the physicist Isaac Newton come from?",
+      "choices": [
+        "France",
+        "Italy",
+        "England",
+        "Germany"
+      ],
+      "explanation": "Newton was born in England in 1643 and taught at the University of Cambridge."
+    }
+  },
+  {
+    "id": "q-absolutismus-aufklaerung-61",
+    "epochId": "absolutismus-aufklaerung",
+    "difficulty": 1,
+    "answer": 1,
+    "de": {
+      "question": "Welcher Komponist wurde 1756 in Salzburg geboren?",
+      "choices": [
+        "Johann Sebastian Bach",
+        "Wolfgang Amadeus Mozart",
+        "Ludwig van Beethoven",
+        "Georg Friedrich Händel"
+      ],
+      "explanation": "Mozart kam 1756 in Salzburg zur Welt und trat schon als Kind an den Höfen Europas auf."
+    },
+    "en": {
+      "question": "Which composer was born in Salzburg in 1756?",
+      "choices": [
+        "Johann Sebastian Bach",
+        "Wolfgang Amadeus Mozart",
+        "Ludwig van Beethoven",
+        "George Frideric Handel"
+      ],
+      "explanation": "Mozart was born in Salzburg in 1756 and performed at the courts of Europe as a child."
+    }
+  },
+  {
+    "id": "q-absolutismus-aufklaerung-62",
+    "epochId": "absolutismus-aufklaerung",
+    "difficulty": 2,
+    "answer": 0,
+    "de": {
+      "question": "In welchen beiden Städten wurde der Westfälische Frieden ausgehandelt?",
+      "choices": [
+        "Münster und Osnabrück",
+        "Köln und Aachen",
+        "Prag und Wien",
+        "Augsburg und Nürnberg"
+      ],
+      "explanation": "Die Gesandten verhandelten in den westfälischen Städten Münster und Osnabrück und beendeten 1648 den Krieg."
+    },
+    "en": {
+      "question": "In which two cities was the Peace of Westphalia negotiated?",
+      "choices": [
+        "Münster and Osnabrück",
+        "Cologne and Aachen",
+        "Prague and Vienna",
+        "Augsburg and Nuremberg"
+      ],
+      "explanation": "The envoys negotiated in the Westphalian cities of Münster and Osnabrück and ended the war in 1648."
+    }
+  },
+  {
+    "id": "q-absolutismus-aufklaerung-63",
+    "epochId": "absolutismus-aufklaerung",
+    "difficulty": 2,
+    "answer": 3,
+    "de": {
+      "question": "Wie viele Jahre regierte Ludwig XIV. als König von Frankreich?",
+      "choices": [
+        "41 Jahre",
+        "55 Jahre",
+        "63 Jahre",
+        "72 Jahre"
+      ],
+      "explanation": "Ludwig XIV. wurde 1643 als Kind König und regierte bis zu seinem Tod 1715, also 72 Jahre."
+    },
+    "en": {
+      "question": "For how many years did Louis XIV reign as King of France?",
+      "choices": [
+        "41 years",
+        "55 years",
+        "63 years",
+        "72 years"
+      ],
+      "explanation": "Louis XIV became king as a child in 1643 and reigned until his death in 1715, a total of 72 years."
+    }
+  },
+  {
+    "id": "q-absolutismus-aufklaerung-64",
+    "epochId": "absolutismus-aufklaerung",
+    "difficulty": 2,
+    "answer": 2,
+    "de": {
+      "question": "In welchem Land arbeitete der russische Zar Peter der Große 1697 auf einer Reise auf einer Schiffswerft?",
+      "choices": [
+        "In Spanien",
+        "In Schweden",
+        "In den Niederlanden",
+        "In Italien"
+      ],
+      "explanation": "Auf seiner Gesandtschaftsreise lernte Peter in den Niederlanden den Schiffbau, um Russland eine Flotte zu geben."
+    },
+    "en": {
+      "question": "In which country did the Russian tsar Peter the Great work in a shipyard during a journey in 1697?",
+      "choices": [
+        "Spain",
+        "Sweden",
+        "The Netherlands",
+        "Italy"
+      ],
+      "explanation": "On his Grand Embassy Peter learned shipbuilding in the Netherlands in order to give Russia a navy."
+    }
+  },
+  {
+    "id": "q-absolutismus-aufklaerung-65",
+    "epochId": "absolutismus-aufklaerung",
+    "difficulty": 2,
+    "answer": 1,
+    "de": {
+      "question": "Aus welcher Stadt stammte der Philosoph Jean-Jacques Rousseau?",
+      "choices": [
+        "Paris",
+        "Genf",
+        "Lyon",
+        "Brüssel"
+      ],
+      "explanation": "Rousseau wurde 1712 in Genf geboren und nannte sich selbst gern „Bürger von Genf“."
+    },
+    "en": {
+      "question": "Which city did the philosopher Jean-Jacques Rousseau come from?",
+      "choices": [
+        "Paris",
+        "Geneva",
+        "Lyon",
+        "Brussels"
+      ],
+      "explanation": "Rousseau was born in Geneva in 1712 and liked to call himself a \"citizen of Geneva.\""
+    }
+  },
+  {
+    "id": "q-absolutismus-aufklaerung-66",
+    "epochId": "absolutismus-aufklaerung",
+    "difficulty": 2,
+    "answer": 0,
+    "de": {
+      "question": "Unter welchem Namen wurde der Schriftsteller François-Marie Arouet berühmt?",
+      "choices": [
+        "Voltaire",
+        "Montesquieu",
+        "Molière",
+        "Diderot"
+      ],
+      "explanation": "François-Marie Arouet schrieb unter dem Namen Voltaire und wurde der bekannteste Autor der französischen Aufklärung."
+    },
+    "en": {
+      "question": "Under which name did the writer François-Marie Arouet become famous?",
+      "choices": [
+        "Voltaire",
+        "Montesquieu",
+        "Molière",
+        "Diderot"
+      ],
+      "explanation": "François-Marie Arouet wrote under the name Voltaire and became the best-known author of the French Enlightenment."
+    }
+  },
+  {
+    "id": "q-absolutismus-aufklaerung-67",
+    "epochId": "absolutismus-aufklaerung",
+    "difficulty": 2,
+    "answer": 3,
+    "de": {
+      "question": "Welcher katholische König musste England 1688 in der Glorious Revolution verlassen?",
+      "choices": [
+        "Karl I.",
+        "Karl II.",
+        "Heinrich VIII.",
+        "Jakob II."
+      ],
+      "explanation": "Das Parlament vertrieb den katholischen Jakob II.; an seine Stelle traten Wilhelm von Oranien und Maria II."
+    },
+    "en": {
+      "question": "Which Catholic king had to leave England in the Glorious Revolution of 1688?",
+      "choices": [
+        "Charles I",
+        "Charles II",
+        "Henry VIII",
+        "James II"
+      ],
+      "explanation": "Parliament drove out the Catholic James II; William of Orange and Mary II took his place."
+    }
+  },
+  {
+    "id": "q-absolutismus-aufklaerung-68",
+    "epochId": "absolutismus-aufklaerung",
+    "difficulty": 2,
+    "answer": 2,
+    "de": {
+      "question": "Welcher Komponist schrieb das Oratorium „Der Messias“?",
+      "choices": [
+        "Johann Sebastian Bach",
+        "Antonio Vivaldi",
+        "Georg Friedrich Händel",
+        "Joseph Haydn"
+      ],
+      "explanation": "Der in Halle geborene Händel komponierte den Messias 1741 in London; uraufgeführt wurde er 1742 in Dublin."
+    },
+    "en": {
+      "question": "Which composer wrote the oratorio \"Messiah\"?",
+      "choices": [
+        "Johann Sebastian Bach",
+        "Antonio Vivaldi",
+        "George Frideric Handel",
+        "Joseph Haydn"
+      ],
+      "explanation": "Halle-born Handel composed Messiah in London in 1741; it premiered in Dublin in 1742."
+    }
+  },
+  {
+    "id": "q-absolutismus-aufklaerung-69",
+    "epochId": "absolutismus-aufklaerung",
+    "difficulty": 2,
+    "answer": 1,
+    "de": {
+      "question": "Welcher deutsche Gelehrte entwickelte unabhängig von Newton die Infinitesimalrechnung?",
+      "choices": [
+        "Johannes Kepler",
+        "Gottfried Wilhelm Leibniz",
+        "Immanuel Kant",
+        "Otto von Guericke"
+      ],
+      "explanation": "Leibniz und Newton schufen die Infinitesimalrechnung unabhängig voneinander; Leibniz’ Schreibweise wird bis heute genutzt."
+    },
+    "en": {
+      "question": "Which German scholar developed calculus independently of Newton?",
+      "choices": [
+        "Johannes Kepler",
+        "Gottfried Wilhelm Leibniz",
+        "Immanuel Kant",
+        "Otto von Guericke"
+      ],
+      "explanation": "Leibniz and Newton created calculus independently of each other; Leibniz's notation is still used today."
+    }
+  },
+  {
+    "id": "q-absolutismus-aufklaerung-70",
+    "epochId": "absolutismus-aufklaerung",
+    "difficulty": 2,
+    "answer": 0,
+    "de": {
+      "question": "Welcher Astronom zeigte Anfang des 17. Jahrhunderts, dass die Planeten auf Ellipsenbahnen um die Sonne laufen?",
+      "choices": [
+        "Johannes Kepler",
+        "Galileo Galilei",
+        "Nikolaus Kopernikus",
+        "Tycho Brahe"
+      ],
+      "explanation": "Kepler wertete die Messungen Tycho Brahes aus und veröffentlichte 1609 die ersten seiner Planetengesetze."
+    },
+    "en": {
+      "question": "Which astronomer showed in the early 17th century that the planets move around the sun in elliptical orbits?",
+      "choices": [
+        "Johannes Kepler",
+        "Galileo Galilei",
+        "Nicolaus Copernicus",
+        "Tycho Brahe"
+      ],
+      "explanation": "Kepler analyzed Tycho Brahe's observations and published the first of his laws of planetary motion in 1609."
+    }
+  },
+  {
+    "id": "q-absolutismus-aufklaerung-71",
+    "epochId": "absolutismus-aufklaerung",
+    "difficulty": 2,
+    "answer": 3,
+    "de": {
+      "question": "Welcher schwedische König griff 1630 in den Dreißigjährigen Krieg ein und fiel 1632 in der Schlacht bei Lützen?",
+      "choices": [
+        "Karl XII.",
+        "Gustav Wasa",
+        "Christina",
+        "Gustav II. Adolf"
+      ],
+      "explanation": "Gustav II. Adolf landete 1630 in Pommern, um die Protestanten zu stützen, und starb 1632 bei Lützen."
+    },
+    "en": {
+      "question": "Which Swedish king entered the Thirty Years' War in 1630 and was killed at the Battle of Lützen in 1632?",
+      "choices": [
+        "Charles XII",
+        "Gustav Vasa",
+        "Christina",
+        "Gustavus Adolphus"
+      ],
+      "explanation": "Gustavus Adolphus landed in Pomerania in 1630 to support the Protestants and died at Lützen in 1632."
+    }
+  },
+  {
+    "id": "q-absolutismus-aufklaerung-72",
+    "epochId": "absolutismus-aufklaerung",
+    "difficulty": 3,
+    "answer": 2,
+    "de": {
+      "question": "Mit welchem Gesetz wollte Kaiser Karl VI. 1713 die Erbfolge seiner Tochter in den habsburgischen Ländern sichern?",
+      "choices": [
+        "Goldene Bulle",
+        "Augsburger Religionsfrieden",
+        "Pragmatische Sanktion",
+        "Edikt von Potsdam"
+      ],
+      "explanation": "Die Pragmatische Sanktion erlaubte die weibliche Erbfolge und sollte die Länder der Habsburger ungeteilt halten."
+    },
+    "en": {
+      "question": "With which law did Emperor Charles VI try in 1713 to secure his daughter's succession in the Habsburg lands?",
+      "choices": [
+        "The Golden Bull",
+        "The Peace of Augsburg",
+        "The Pragmatic Sanction",
+        "The Edict of Potsdam"
+      ],
+      "explanation": "The Pragmatic Sanction allowed female succession and was meant to keep the Habsburg lands undivided."
+    }
+  },
+  {
+    "id": "q-absolutismus-aufklaerung-73",
+    "epochId": "absolutismus-aufklaerung",
+    "difficulty": 3,
+    "answer": 1,
+    "de": {
+      "question": "Welcher Herrscher gewährte 1781 mit dem Toleranzpatent Protestanten und Orthodoxen in seinen Ländern freie Religionsausübung?",
+      "choices": [
+        "Friedrich II.",
+        "Joseph II.",
+        "Ludwig XV.",
+        "Peter der Große"
+      ],
+      "explanation": "Der Sohn Maria Theresias, Kaiser Joseph II., erlaubte 1781 nichtkatholischen Christen die private Religionsausübung."
+    },
+    "en": {
+      "question": "Which ruler granted Protestants and Orthodox Christians in his lands freedom of worship with the Patent of Toleration in 1781?",
+      "choices": [
+        "Frederick II",
+        "Joseph II",
+        "Louis XV",
+        "Peter the Great"
+      ],
+      "explanation": "Emperor Joseph II, Maria Theresa's son, allowed non-Catholic Christians to worship privately in 1781."
+    }
+  },
+  {
+    "id": "q-absolutismus-aufklaerung-74",
+    "epochId": "absolutismus-aufklaerung",
+    "difficulty": 3,
+    "answer": 0,
+    "de": {
+      "question": "Welcher Krieg endete 1713/14 mit den Friedensschlüssen von Utrecht und Rastatt?",
+      "choices": [
+        "Der Spanische Erbfolgekrieg",
+        "Der Dreißigjährige Krieg",
+        "Der Nordische Krieg",
+        "Der Siebenjährige Krieg"
+      ],
+      "explanation": "Der Streit um den spanischen Thron endete mit Philipp V. als König, aber ohne Vereinigung Spaniens mit Frankreich."
+    },
+    "en": {
+      "question": "Which war ended in 1713–14 with the peace treaties of Utrecht and Rastatt?",
+      "choices": [
+        "The War of the Spanish Succession",
+        "The Thirty Years' War",
+        "The Great Northern War",
+        "The Seven Years' War"
+      ],
+      "explanation": "The dispute over the Spanish throne ended with Philip V as king, but without uniting Spain and France."
+    }
+  },
+  {
+    "id": "q-absolutismus-aufklaerung-75",
+    "epochId": "absolutismus-aufklaerung",
+    "difficulty": 3,
+    "answer": 3,
+    "de": {
+      "question": "Welcher englische Arzt beschrieb 1628 den Blutkreislauf?",
+      "choices": [
+        "Edward Jenner",
+        "Robert Boyle",
+        "Robert Hooke",
+        "William Harvey"
+      ],
+      "explanation": "In seiner Schrift über die Bewegung des Herzens zeigte William Harvey 1628, dass das Herz das Blut im Kreis pumpt."
+    },
+    "en": {
+      "question": "Which English physician described the circulation of the blood in 1628?",
+      "choices": [
+        "Edward Jenner",
+        "Robert Boyle",
+        "Robert Hooke",
+        "William Harvey"
+      ],
+      "explanation": "In his work on the motion of the heart in 1628, William Harvey showed that the heart pumps blood in a circuit."
+    }
+  },
+  {
+    "id": "q-absolutismus-aufklaerung-76",
+    "epochId": "absolutismus-aufklaerung",
+    "difficulty": 3,
+    "answer": 2,
+    "de": {
+      "question": "Welcher schwedische Naturforscher führte die zweiteiligen wissenschaftlichen Namen für Pflanzen und Tiere ein?",
+      "choices": [
+        "Anders Celsius",
+        "Emanuel Swedenborg",
+        "Carl von Linné",
+        "Carl Wilhelm Scheele"
+      ],
+      "explanation": "Linné gab jeder Art einen Gattungs- und einen Artnamen, etwa Homo sapiens; das System gilt bis heute."
+    },
+    "en": {
+      "question": "Which Swedish naturalist introduced two-part scientific names for plants and animals?",
+      "choices": [
+        "Anders Celsius",
+        "Emanuel Swedenborg",
+        "Carl Linnaeus",
+        "Carl Wilhelm Scheele"
+      ],
+      "explanation": "Linnaeus gave each species a genus name and a species name, such as Homo sapiens; the system is still used."
+    }
+  },
+  {
+    "id": "q-absolutismus-aufklaerung-77",
+    "epochId": "absolutismus-aufklaerung",
+    "difficulty": 3,
+    "answer": 1,
+    "de": {
+      "question": "Welches englische Gesetz schützte ab 1679 vor Verhaftung ohne richterliche Prüfung?",
+      "choices": [
+        "Magna Carta",
+        "Habeas Corpus Act",
+        "Bill of Rights",
+        "Act of Settlement"
+      ],
+      "explanation": "Nach dem Habeas Corpus Act musste ein Gefangener rasch einem Richter vorgeführt werden."
+    },
+    "en": {
+      "question": "Which English law protected people from 1679 onward against imprisonment without review by a judge?",
+      "choices": [
+        "Magna Carta",
+        "The Habeas Corpus Act",
+        "The Bill of Rights",
+        "The Act of Settlement"
+      ],
+      "explanation": "Under the Habeas Corpus Act, a prisoner had to be brought before a judge promptly."
+    }
+  },
+  {
+    "id": "q-absolutismus-aufklaerung-78",
+    "epochId": "absolutismus-aufklaerung",
+    "difficulty": 3,
+    "answer": 1,
+    "de": {
+      "question": "In welchem Jahr ließ sich Kurfürst Friedrich III. von Brandenburg in Königsberg zum König in Preußen krönen?",
+      "choices": [
+        "1648",
+        "1701",
+        "1713",
+        "1740"
+      ],
+      "explanation": "Mit der Krönung 1701 wurde Preußen ein Königreich; Friedrich nannte sich fortan König Friedrich I."
+    },
+    "en": {
+      "question": "In which year did Elector Frederick III of Brandenburg crown himself King in Prussia at Königsberg?",
+      "choices": [
+        "1648",
+        "1701",
+        "1713",
+        "1740"
+      ],
+      "explanation": "With the coronation in 1701 Prussia became a kingdom; Frederick henceforth called himself King Frederick I."
+    }
+  },
+  {
+    "id": "q-absolutismus-aufklaerung-79",
+    "epochId": "absolutismus-aufklaerung",
+    "difficulty": 3,
+    "answer": 3,
+    "de": {
+      "question": "Welcher Astronom sagte voraus, dass ein bestimmter Komet um 1758 wiederkehren werde?",
+      "choices": [
+        "Isaac Newton",
+        "Johannes Kepler",
+        "Christiaan Huygens",
+        "Edmond Halley"
+      ],
+      "explanation": "Halley erkannte, dass mehrere Kometenerscheinungen derselbe Himmelskörper waren; er kehrte 1758 tatsächlich wieder."
+    },
+    "en": {
+      "question": "Which astronomer predicted that a certain comet would return around 1758?",
+      "choices": [
+        "Isaac Newton",
+        "Johannes Kepler",
+        "Christiaan Huygens",
+        "Edmond Halley"
+      ],
+      "explanation": "Halley realized several comet sightings were the same object; it did indeed return in 1758."
+    }
+  },
+  {
+    "id": "q-absolutismus-aufklaerung-80",
+    "epochId": "absolutismus-aufklaerung",
+    "difficulty": 3,
+    "answer": 2,
+    "de": {
+      "question": "Welcher kaiserliche Feldherr des Dreißigjährigen Krieges wurde 1634 in Eger ermordet?",
+      "choices": [
+        "Johann von Tilly",
+        "Gottfried Heinrich zu Pappenheim",
+        "Albrecht von Wallenstein",
+        "Ernst von Mansfeld"
+      ],
+      "explanation": "Wallenstein war beim Kaiser in Ungnade gefallen und wurde im Februar 1634 in Eger von Offizieren getötet."
+    },
+    "en": {
+      "question": "Which imperial commander of the Thirty Years' War was assassinated at Eger (Cheb) in 1634?",
+      "choices": [
+        "Johann von Tilly",
+        "Gottfried Heinrich zu Pappenheim",
+        "Albrecht von Wallenstein",
+        "Ernst von Mansfeld"
+      ],
+      "explanation": "Wallenstein had fallen out of favor with the emperor and was killed by officers at Eger in February 1634."
+    }
+  }
+]

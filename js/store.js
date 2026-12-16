@@ -153,3 +153,8 @@ export function grantShareReward(day, now = Date.now()) {
   write('shareDay', day);
   emit('adfree');
 }
+
+// Fortschritt zum Sammeln (seit 1.6): Alle Karteikarten-Fächer, gemeldete Erfolge.
+export function getAllCards() { return read('cards', {}) || {}; }
+export function getSeenAchievements() { return read('ach.seen', null); }
+export function setSeenAchievements(ids) { write('ach.seen', ids); }

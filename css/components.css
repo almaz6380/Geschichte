@@ -327,3 +327,85 @@ mark { background: color-mix(in srgb, var(--accent) 35%, transparent); color: in
   .lang-picker select { padding-inline-start: 24px; font-size: .8rem; max-width: 7.5em; }
   .lang-picker .lang-icon { inset-inline-start: 4px; width: 16px; height: 16px; }
 }
+
+/* ---------- Startseite 1.6: Bild, Rang, Zeitreise ---------- */
+.home-hero {
+  position: relative; border-radius: var(--radius); overflow: hidden; margin-bottom: 16px;
+  min-height: 300px; display: flex; align-items: flex-end;
+  background: radial-gradient(120% 90% at 80% 0%, #f2c98a 0%, #c9772f 45%, #6b2f12 100%);
+  background-size: cover; background-position: center;
+  box-shadow: var(--shadow); color: #fff;
+}
+.home-hero::before {
+  content: ""; position: absolute; inset: 0;
+  background: linear-gradient(180deg, rgba(20, 12, 6, 0) 25%, rgba(20, 12, 6, 0.55) 60%, rgba(20, 12, 6, 0.88) 100%);
+}
+.home-hero-inner { position: relative; padding: 22px 20px 20px; width: 100%; }
+.home-hero h1 { color: #fff; margin: 0 0 6px; font-size: 2.1rem; text-shadow: 0 2px 12px rgba(0, 0, 0, 0.45); }
+.home-hero p { margin: 0 0 16px; color: rgba(255, 255, 255, 0.92); text-shadow: 0 1px 8px rgba(0, 0, 0, 0.5); }
+.home-hero .btn-big, .btn-big { font-size: 1.1rem; padding: 14px 26px; min-height: 52px; width: 100%; justify-content: center; }
+.hero-links { display: flex; flex-wrap: wrap; gap: 6px 18px; margin-top: 14px; }
+.hero-links a { color: #fff; font-weight: 600; text-decoration: underline; text-underline-offset: 3px; text-decoration-color: rgba(255, 255, 255, 0.5); }
+
+.rank-card { display: flex; align-items: center; gap: 14px; margin-bottom: 16px; }
+.rank-badge {
+  flex: none; width: 52px; height: 52px; border-radius: 50%; display: grid; place-items: center;
+  background: var(--accent); color: var(--accent-contrast); font-family: var(--font-serif); font-size: 1.5rem; font-weight: 700;
+  box-shadow: inset 0 -3px 0 rgba(0, 0, 0, 0.18);
+}
+.rank-text { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 2px; }
+.rank-text .title { font-family: var(--font-serif); font-weight: 700; font-size: 1.15rem; }
+.rank-text .sub { font-size: 0.88rem; color: var(--text-muted); }
+.rank-text .progress { margin-top: 6px; }
+.rank-ach { flex: none; font-weight: 700; font-size: 0.9rem; color: var(--text-muted); }
+
+.stars { color: #d99a1e; letter-spacing: 1px; white-space: nowrap; }
+.stars-off { color: var(--border); }
+.tile-meta .stars { margin-inline-start: auto; }
+
+.epoch-scroller {
+  display: grid; grid-auto-flow: column; grid-auto-columns: minmax(170px, 46%); gap: 12px;
+  overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: 8px; margin-inline: -4px; padding-inline: 4px;
+}
+.epoch-card {
+  position: relative; scroll-snap-align: start; border-radius: var(--radius); overflow: hidden; min-height: 190px;
+  display: flex; align-items: flex-end; text-decoration: none; color: #fff;
+  background: linear-gradient(160deg, color-mix(in srgb, var(--epoch-color) 70%, #fff) 0%, var(--epoch-color) 55%, color-mix(in srgb, var(--epoch-color) 60%, #000) 100%);
+  background-size: cover; background-position: center; box-shadow: var(--shadow);
+}
+.epoch-card::before { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(0, 0, 0, 0) 35%, rgba(0, 0, 0, 0.78) 100%); }
+.epoch-card-body { position: relative; padding: 12px; display: flex; flex-direction: column; gap: 3px; }
+.epoch-card .epoch-range { font-size: 0.72rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.04em; opacity: 0.9; }
+.epoch-card .title { font-family: var(--font-serif); font-weight: 700; font-size: 1.02rem; line-height: 1.2; }
+.epoch-card .stars-off { color: rgba(255, 255, 255, 0.35); }
+@media (min-width: 720px) { .epoch-scroller { grid-auto-columns: 220px; } }
+
+.epoch-tile.has-img { padding-top: 0; }
+.epoch-tile .epoch-img {
+  display: block; height: 140px; margin: 0 -16px 12px; margin-inline-start: -22px;
+  background-size: cover; background-position: center;
+}
+.home-random { margin-bottom: 16px; }
+
+/* Rang & Erfolge */
+.rank-list { list-style: none; padding: 6px 16px; margin: 0; }
+.rank-list li { display: flex; justify-content: space-between; padding: 10px 0; border-bottom: 1px solid var(--border); color: var(--text-muted); }
+.rank-list li:last-child { border-bottom: 0; }
+.rank-list li.done { color: var(--text); }
+.rank-list li.current .title { color: var(--accent); font-weight: 700; }
+.ach-grid { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 10px; }
+.ach { display: flex; gap: 12px; align-items: center; opacity: 0.6; }
+.ach.done { opacity: 1; border-color: color-mix(in srgb, var(--accent) 45%, var(--border)); }
+.ach-icon { font-size: 1.7rem; flex: none; width: 40px; text-align: center; }
+.ach .title { display: block; font-weight: 700; }
+.ach .sub { display: block; font-size: 0.85rem; color: var(--text-muted); }
+
+.home-hero .btn-primary { background: var(--accent); color: var(--accent-contrast); border-color: transparent; box-shadow: 0 6px 18px rgba(0,0,0,.3); }
+
+/* Epochen-Kopf mit gemaltem Bild (seit 1.6), Text bleibt durch den Verlauf lesbar. */
+.hero.has-img {
+  background:
+    linear-gradient(180deg, rgba(10, 6, 3, 0.15) 0%, rgba(10, 6, 3, 0.55) 55%, rgba(10, 6, 3, 0.85) 100%),
+    var(--hero-img) center / cover no-repeat;
+  padding-top: 150px;
+}

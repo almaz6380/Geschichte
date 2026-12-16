@@ -82,3 +82,18 @@
 .flash-rate { justify-content: center; margin-top: 16px; }
 .daily-home { margin-bottom: 12px; border-inline-start: 6px solid var(--accent); }
 .daily-home h3 { margin: 4px 0 10px; }
+
+/* Wahr oder falsch (seit 1.6) */
+.tf-card { text-align: center; }
+.tf-claim { min-height: 190px; display: flex; flex-direction: column; justify-content: center; gap: 8px; margin: 14px 0; }
+.tf-ask { font-size: 0.85rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: var(--text-muted); }
+.tf-main { font-family: var(--font-serif); font-size: 1.35rem; font-weight: 700; line-height: 1.25; }
+.tf-mid { color: var(--text-muted); font-weight: 600; }
+.tf-big { font-family: var(--font-serif); font-size: 2rem; font-weight: 700; color: var(--accent); }
+.tf-big.tf-epoch { font-size: 1.25rem; }
+.tf-buttons { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 12px; }
+.tf-buttons .btn { min-height: 60px; font-size: 1.15rem; justify-content: center; }
+.tf-no { background: var(--bg-muted); }
+.tf-card.tf-wrong { animation: tf-shake 0.35s; }
+@keyframes tf-shake { 25% { transform: translateX(-6px); } 75% { transform: translateX(6px); } }
+@media (prefers-reduced-motion: reduce) { .tf-card.tf-wrong { animation: none; } }

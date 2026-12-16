@@ -1,0 +1,730 @@
+[
+  {
+    "id": "q-mittelalter-53",
+    "epochId": "mittelalter",
+    "difficulty": 1,
+    "answer": 3,
+    "de": {
+      "question": "Wer gründete um 1209 den Orden der Minderbrüder, die Franziskaner?",
+      "choices": [
+        "Benedikt von Nursia",
+        "Thomas von Aquin",
+        "Dominikus",
+        "Franz von Assisi"
+      ],
+      "explanation": "Franz von Assisi erhielt um 1209/1210 vom Papst die Erlaubnis, mit seinen Gefährten in Armut zu leben und zu predigen."
+    },
+    "en": {
+      "question": "Who founded the order of Friars Minor, the Franciscans, around 1209?",
+      "choices": [
+        "Benedict of Nursia",
+        "Thomas Aquinas",
+        "Dominic",
+        "Francis of Assisi"
+      ],
+      "explanation": "Around 1209/1210 Francis of Assisi received papal permission for himself and his companions to live in poverty and preach."
+    }
+  },
+  {
+    "id": "q-mittelalter-54",
+    "epochId": "mittelalter",
+    "difficulty": 1,
+    "answer": 2,
+    "de": {
+      "question": "Von welchen Tieren stammten vor allem die Flöhe, die im Mittelalter die Pest übertrugen?",
+      "choices": [
+        "Von Hunden",
+        "Von Pferden",
+        "Von Ratten",
+        "Von Vögeln"
+      ],
+      "explanation": "Der Pesterreger wurde durch Flöhe übertragen, die vor allem auf Ratten lebten."
+    },
+    "en": {
+      "question": "Which animals mainly carried the fleas that spread plague in the Middle Ages?",
+      "choices": [
+        "Dogs",
+        "Horses",
+        "Rats",
+        "Birds"
+      ],
+      "explanation": "The plague bacterium was transmitted by fleas that lived mainly on rats."
+    }
+  },
+  {
+    "id": "q-mittelalter-55",
+    "epochId": "mittelalter",
+    "difficulty": 1,
+    "answer": 1,
+    "de": {
+      "question": "Welcher böhmische Reformator wurde 1415 auf dem Konzil von Konstanz als Ketzer verbrannt?",
+      "choices": [
+        "Martin Luther",
+        "Jan Hus",
+        "John Wyclif",
+        "Jan Žižka"
+      ],
+      "explanation": "Das Konzil ließ Jan Hus trotz eines zugesagten freien Geleits 1415 als Ketzer verbrennen."
+    },
+    "en": {
+      "question": "Which Bohemian reformer was burned as a heretic at the Council of Constance in 1415?",
+      "choices": [
+        "Martin Luther",
+        "Jan Hus",
+        "John Wycliffe",
+        "Jan Žižka"
+      ],
+      "explanation": "Despite a promise of safe conduct, the council had Jan Hus burned as a heretic in 1415."
+    }
+  },
+  {
+    "id": "q-mittelalter-56",
+    "epochId": "mittelalter",
+    "difficulty": 1,
+    "answer": 0,
+    "de": {
+      "question": "Wie viele Kurfürsten legte die Goldene Bulle von 1356 für die Königswahl fest?",
+      "choices": [
+        "Sieben",
+        "Fünf",
+        "Neun",
+        "Zwölf"
+      ],
+      "explanation": "Die Goldene Bulle bestimmte drei geistliche und vier weltliche Fürsten zu Kurfürsten, die den König wählten."
+    },
+    "en": {
+      "question": "How many prince-electors did the Golden Bull of 1356 establish for electing the king?",
+      "choices": [
+        "Seven",
+        "Five",
+        "Nine",
+        "Twelve"
+      ],
+      "explanation": "The Golden Bull named three ecclesiastical and four secular princes as electors who chose the king."
+    }
+  },
+  {
+    "id": "q-mittelalter-57",
+    "epochId": "mittelalter",
+    "difficulty": 1,
+    "answer": 3,
+    "de": {
+      "question": "Welches Volk unterwarf Karl der Große in rund dreißig Jahren Krieg und zwang es zum Christentum?",
+      "choices": [
+        "Die Langobarden",
+        "Die Awaren",
+        "Die Wikinger",
+        "Die Sachsen"
+      ],
+      "explanation": "Karl führte über drei Jahrzehnte Krieg gegen die Sachsen, unterwarf sie und zwang sie zur Taufe."
+    },
+    "en": {
+      "question": "Which people did Charlemagne subdue in some thirty years of war and force to accept Christianity?",
+      "choices": [
+        "The Lombards",
+        "The Avars",
+        "The Vikings",
+        "The Saxons"
+      ],
+      "explanation": "Charlemagne fought the Saxons for over three decades, subdued them and forced them to be baptized."
+    }
+  },
+  {
+    "id": "q-mittelalter-58",
+    "epochId": "mittelalter",
+    "difficulty": 1,
+    "answer": 2,
+    "de": {
+      "question": "Mit welchem kurzen Leitsatz wird die Lebensweise nach der Benediktsregel oft zusammengefasst?",
+      "choices": [
+        "Veni, vidi, vici – ich kam, sah und siegte",
+        "Carpe diem – nutze den Tag",
+        "Ora et labora – bete und arbeite",
+        "Divide et impera – teile und herrsche"
+      ],
+      "explanation": "Die Benediktsregel teilte den Tag zwischen Gebet, Lesung und Handarbeit auf; man fasst sie oft mit „ora et labora“ zusammen."
+    },
+    "en": {
+      "question": "Which short motto is often used to sum up life under the Rule of Saint Benedict?",
+      "choices": [
+        "Veni, vidi, vici – I came, I saw, I conquered",
+        "Carpe diem – seize the day",
+        "Ora et labora – pray and work",
+        "Divide et impera – divide and rule"
+      ],
+      "explanation": "The Rule divided the day between prayer, reading and manual work and is often summed up as \"ora et labora.\""
+    }
+  },
+  {
+    "id": "q-mittelalter-59",
+    "epochId": "mittelalter",
+    "difficulty": 1,
+    "answer": 1,
+    "de": {
+      "question": "In welchem Jahr eroberten die Teilnehmer des Ersten Kreuzzugs Jerusalem?",
+      "choices": [
+        "1066",
+        "1099",
+        "1187",
+        "1204"
+      ],
+      "explanation": "Nach dem Marsch durch Kleinasien und der Belagerung Antiochias nahmen die Kreuzfahrer 1099 Jerusalem ein."
+    },
+    "en": {
+      "question": "In what year did the participants of the First Crusade capture Jerusalem?",
+      "choices": [
+        "1066",
+        "1099",
+        "1187",
+        "1204"
+      ],
+      "explanation": "After marching through Asia Minor and besieging Antioch, the crusaders took Jerusalem in 1099."
+    }
+  },
+  {
+    "id": "q-mittelalter-60",
+    "epochId": "mittelalter",
+    "difficulty": 1,
+    "answer": 0,
+    "de": {
+      "question": "In welcher Stadt versammelten sich die Vertreter der Hansestädte 1356 zum ersten Hansetag?",
+      "choices": [
+        "Lübeck",
+        "Hamburg",
+        "Köln",
+        "Danzig"
+      ],
+      "explanation": "1356 trafen sich die Städte erstmals in Lübeck, das als „Königin der Hanse“ ihr Mittelpunkt wurde."
+    },
+    "en": {
+      "question": "In which city did representatives of the Hanseatic towns meet for the first Hanseatic Diet in 1356?",
+      "choices": [
+        "Lübeck",
+        "Hamburg",
+        "Cologne",
+        "Danzig"
+      ],
+      "explanation": "In 1356 the towns met for the first time in Lübeck, which became the center of the Hanseatic League."
+    }
+  },
+  {
+    "id": "q-mittelalter-61",
+    "epochId": "mittelalter",
+    "difficulty": 1,
+    "answer": 3,
+    "de": {
+      "question": "Welches Zeichen trugen die Teilnehmer der Kreuzzüge auf ihrer Kleidung?",
+      "choices": [
+        "Einen Halbmond",
+        "Einen Adler",
+        "Eine Lilie",
+        "Ein Kreuz"
+      ],
+      "explanation": "Wer das Gelübde ablegte, „nahm das Kreuz“ und heftete ein Stoffkreuz an seine Kleidung; daher der Name Kreuzzug."
+    },
+    "en": {
+      "question": "Which sign did crusaders wear on their clothing?",
+      "choices": [
+        "A crescent",
+        "An eagle",
+        "A lily",
+        "A cross"
+      ],
+      "explanation": "Those who took the vow \"took the cross\" and sewed a cloth cross onto their clothing, which gave the crusades their name."
+    }
+  },
+  {
+    "id": "q-mittelalter-62",
+    "epochId": "mittelalter",
+    "difficulty": 2,
+    "answer": 2,
+    "de": {
+      "question": "In welcher Stadt ließ sich der Frankenkönig Chlodwig um 498 taufen?",
+      "choices": [
+        "Paris",
+        "Aachen",
+        "Reims",
+        "Tours"
+      ],
+      "explanation": "Bischof Remigius taufte Chlodwig um 498 in Reims; später wurden dort die französischen Könige gekrönt."
+    },
+    "en": {
+      "question": "In which city was the Frankish king Clovis baptized around 498?",
+      "choices": [
+        "Paris",
+        "Aachen",
+        "Reims",
+        "Tours"
+      ],
+      "explanation": "Bishop Remigius baptized Clovis in Reims around 498; French kings were later crowned there."
+    }
+  },
+  {
+    "id": "q-mittelalter-63",
+    "epochId": "mittelalter",
+    "difficulty": 2,
+    "answer": 1,
+    "de": {
+      "question": "Welcher Kaiser erließ 1356 die Goldene Bulle?",
+      "choices": [
+        "Friedrich II.",
+        "Karl IV.",
+        "Otto I.",
+        "Heinrich IV."
+      ],
+      "explanation": "Karl IV. erließ die Goldene Bulle auf den Hoftagen in Nürnberg und Metz, um die Königswahl zu regeln."
+    },
+    "en": {
+      "question": "Which emperor issued the Golden Bull in 1356?",
+      "choices": [
+        "Frederick II",
+        "Charles IV",
+        "Otto I",
+        "Henry IV"
+      ],
+      "explanation": "Charles IV issued the Golden Bull at the diets of Nuremberg and Metz to regulate the royal election."
+    }
+  },
+  {
+    "id": "q-mittelalter-64",
+    "epochId": "mittelalter",
+    "difficulty": 2,
+    "answer": 0,
+    "de": {
+      "question": "Gegen welche muslimische Dynastie siegten christliche Könige 1212 bei Las Navas de Tolosa?",
+      "choices": [
+        "Die Almohaden",
+        "Die Abbasiden",
+        "Die Osmanen",
+        "Die Fatimiden"
+      ],
+      "explanation": "Kastilien, Aragón und Navarra schlugen 1212 das Heer des Almohaden-Kalifen und schwächten dessen Herrschaft in Spanien."
+    },
+    "en": {
+      "question": "Against which Muslim dynasty did Christian kings win the Battle of Las Navas de Tolosa in 1212?",
+      "choices": [
+        "The Almohads",
+        "The Abbasids",
+        "The Ottomans",
+        "The Fatimids"
+      ],
+      "explanation": "Castile, Aragon and Navarre defeated the Almohad caliph's army in 1212, weakening Almohad rule in Spain."
+    }
+  },
+  {
+    "id": "q-mittelalter-65",
+    "epochId": "mittelalter",
+    "difficulty": 2,
+    "answer": 3,
+    "de": {
+      "question": "Welcher englische König beanspruchte die französische Krone und löste 1337 den Hundertjährigen Krieg aus?",
+      "choices": [
+        "Heinrich V.",
+        "Richard Löwenherz",
+        "Johann Ohneland",
+        "Eduard III."
+      ],
+      "explanation": "Eduard III. war Enkel eines französischen Königs und erhob deshalb Anspruch auf die Krone Frankreichs."
+    },
+    "en": {
+      "question": "Which English king claimed the French crown and started the Hundred Years' War in 1337?",
+      "choices": [
+        "Henry V",
+        "Richard the Lionheart",
+        "King John",
+        "Edward III"
+      ],
+      "explanation": "Edward III was the grandson of a French king and therefore claimed the crown of France."
+    }
+  },
+  {
+    "id": "q-mittelalter-66",
+    "epochId": "mittelalter",
+    "difficulty": 2,
+    "answer": 2,
+    "de": {
+      "question": "In welchem Jahr wurde Otto I. in Rom zum Kaiser gekrönt?",
+      "choices": [
+        "936",
+        "955",
+        "962",
+        "1024"
+      ],
+      "explanation": "Nach seinem Sieg auf dem Lechfeld wurde Otto I. 962 in Rom vom Papst zum Kaiser gekrönt."
+    },
+    "en": {
+      "question": "In what year was Otto I crowned emperor in Rome?",
+      "choices": [
+        "936",
+        "955",
+        "962",
+        "1024"
+      ],
+      "explanation": "After his victory at the Lechfeld, Otto I was crowned emperor by the pope in Rome in 962."
+    }
+  },
+  {
+    "id": "q-mittelalter-67",
+    "epochId": "mittelalter",
+    "difficulty": 2,
+    "answer": 1,
+    "de": {
+      "question": "Welcher Papst setzte Karl dem Großen im Jahr 800 die Kaiserkrone auf?",
+      "choices": [
+        "Gregor VII.",
+        "Leo III.",
+        "Urban II.",
+        "Innozenz III."
+      ],
+      "explanation": "Papst Leo III. krönte Karl am 25. Dezember 800 in der Peterskirche, nachdem Karl ihn gegen seine Gegner geschützt hatte."
+    },
+    "en": {
+      "question": "Which pope placed the imperial crown on Charlemagne's head in 800?",
+      "choices": [
+        "Gregory VII",
+        "Leo III",
+        "Urban II",
+        "Innocent III"
+      ],
+      "explanation": "Pope Leo III crowned Charlemagne in St. Peter's on December 25, 800, after Charlemagne had protected him from his enemies."
+    }
+  },
+  {
+    "id": "q-mittelalter-68",
+    "epochId": "mittelalter",
+    "difficulty": 2,
+    "answer": 0,
+    "de": {
+      "question": "Wer erhielt im Vertrag von Verdun 843 das Mittelreich und den Kaisertitel?",
+      "choices": [
+        "Lothar I.",
+        "Karl der Kahle",
+        "Ludwig der Deutsche",
+        "Ludwig der Fromme"
+      ],
+      "explanation": "Lothar I. bekam ein langgestrecktes Mittelreich von der Nordsee bis Italien und den Kaisertitel."
+    },
+    "en": {
+      "question": "Who received the Middle Kingdom and the imperial title in the Treaty of Verdun in 843?",
+      "choices": [
+        "Lothair I",
+        "Charles the Bald",
+        "Louis the German",
+        "Louis the Pious"
+      ],
+      "explanation": "Lothair I received a long Middle Kingdom stretching from the North Sea to Italy, together with the imperial title."
+    }
+  },
+  {
+    "id": "q-mittelalter-69",
+    "epochId": "mittelalter",
+    "difficulty": 2,
+    "answer": 3,
+    "de": {
+      "question": "Welcher Papst sprach 1076 im Investiturstreit den Bann über König Heinrich IV. aus?",
+      "choices": [
+        "Urban II.",
+        "Leo III.",
+        "Innozenz III.",
+        "Gregor VII."
+      ],
+      "explanation": "Als Heinrich IV. Gregor VII. für abgesetzt erklärte, bannte der Papst den König und entband seine Untertanen vom Treueid."
+    },
+    "en": {
+      "question": "Which pope excommunicated King Henry IV in 1076 during the Investiture Controversy?",
+      "choices": [
+        "Urban II",
+        "Leo III",
+        "Innocent III",
+        "Gregory VII"
+      ],
+      "explanation": "When Henry IV declared Gregory VII deposed, the pope excommunicated the king and released his subjects from their oaths."
+    }
+  },
+  {
+    "id": "q-mittelalter-70",
+    "epochId": "mittelalter",
+    "difficulty": 2,
+    "answer": 2,
+    "de": {
+      "question": "Welcher Heerführer des Ersten Kreuzzugs wurde nach der Eroberung Jerusalems 1099 der erste Herrscher der Stadt?",
+      "choices": [
+        "Raimund von Toulouse",
+        "Richard Löwenherz",
+        "Gottfried von Bouillon",
+        "Friedrich Barbarossa"
+      ],
+      "explanation": "Gottfried von Bouillon übernahm die Herrschaft, nannte sich aber nicht König, sondern Beschützer des Heiligen Grabes."
+    },
+    "en": {
+      "question": "Which leader of the First Crusade became the first ruler of Jerusalem after its capture in 1099?",
+      "choices": [
+        "Raymond of Toulouse",
+        "Richard the Lionheart",
+        "Godfrey of Bouillon",
+        "Frederick Barbarossa"
+      ],
+      "explanation": "Godfrey of Bouillon took power but called himself Defender of the Holy Sepulchre rather than king."
+    }
+  },
+  {
+    "id": "q-mittelalter-71",
+    "epochId": "mittelalter",
+    "difficulty": 2,
+    "answer": 1,
+    "de": {
+      "question": "Welchem Orden schloss sich Thomas von Aquin gegen den Willen seiner Familie an?",
+      "choices": [
+        "Den Benediktinern",
+        "Den Dominikanern",
+        "Den Franziskanern",
+        "Den Zisterziensern"
+      ],
+      "explanation": "Thomas trat in den Bettelorden der Dominikaner ein und wurde einer der bedeutendsten Theologen des Mittelalters."
+    },
+    "en": {
+      "question": "Which order did Thomas Aquinas join against his family's wishes?",
+      "choices": [
+        "The Benedictines",
+        "The Dominicans",
+        "The Franciscans",
+        "The Cistercians"
+      ],
+      "explanation": "Thomas joined the mendicant Dominican order and became one of the most important theologians of the Middle Ages."
+    }
+  },
+  {
+    "id": "q-mittelalter-72",
+    "epochId": "mittelalter",
+    "difficulty": 3,
+    "answer": 0,
+    "de": {
+      "question": "Welcher Papst wurde 1417 auf dem Konzil von Konstanz gewählt und beendete das Große Schisma?",
+      "choices": [
+        "Martin V.",
+        "Gregor XII.",
+        "Urban VI.",
+        "Bonifatius VIII."
+      ],
+      "explanation": "Das Konzil setzte die rivalisierenden Päpste ab und wählte 1417 Martin V., womit die Kirchenspaltung endete."
+    },
+    "en": {
+      "question": "Which pope was elected at the Council of Constance in 1417, ending the Great Schism?",
+      "choices": [
+        "Martin V",
+        "Gregory XII",
+        "Urban VI",
+        "Boniface VIII"
+      ],
+      "explanation": "The council removed the rival popes and elected Martin V in 1417, ending the split in the church."
+    }
+  },
+  {
+    "id": "q-mittelalter-73",
+    "epochId": "mittelalter",
+    "difficulty": 3,
+    "answer": 3,
+    "de": {
+      "question": "Auf wessen Drängen trat 1414 das Konzil von Konstanz zusammen?",
+      "choices": [
+        "Kaiser Karl IV.",
+        "Papst Martin V.",
+        "Jan Hus",
+        "König Sigismund"
+      ],
+      "explanation": "König Sigismund drängte auf das Konzil, um die Spaltung der Kirche zwischen mehreren Päpsten zu beenden."
+    },
+    "en": {
+      "question": "At whose urging did the Council of Constance convene in 1414?",
+      "choices": [
+        "Emperor Charles IV",
+        "Pope Martin V",
+        "Jan Hus",
+        "King Sigismund"
+      ],
+      "explanation": "King Sigismund pressed for the council to end the split of the church between several popes."
+    }
+  },
+  {
+    "id": "q-mittelalter-74",
+    "epochId": "mittelalter",
+    "difficulty": 3,
+    "answer": 2,
+    "de": {
+      "question": "Auf welcher Wiese musste Johann Ohneland 1215 die Magna Carta besiegeln?",
+      "choices": [
+        "Hastings",
+        "Agincourt",
+        "Runnymede",
+        "Bosworth"
+      ],
+      "explanation": "Am 15. Juni 1215 besiegelte König Johann auf der Wiese von Runnymede an der Themse die Magna Carta."
+    },
+    "en": {
+      "question": "In which meadow did King John have to seal Magna Carta in 1215?",
+      "choices": [
+        "Hastings",
+        "Agincourt",
+        "Runnymede",
+        "Bosworth"
+      ],
+      "explanation": "On June 15, 1215, King John sealed Magna Carta in the meadow of Runnymede on the Thames."
+    }
+  },
+  {
+    "id": "q-mittelalter-75",
+    "epochId": "mittelalter",
+    "difficulty": 3,
+    "answer": 1,
+    "de": {
+      "question": "Über welche sizilianische Hafenstadt gelangte der Schwarze Tod 1347 nach Westeuropa?",
+      "choices": [
+        "Palermo",
+        "Messina",
+        "Neapel",
+        "Genua"
+      ],
+      "explanation": "Genuesische Schiffe aus der Krim brachten die Pest im Herbst 1347 nach Messina, von wo sie sich ausbreitete."
+    },
+    "en": {
+      "question": "Through which Sicilian port did the Black Death reach Western Europe in 1347?",
+      "choices": [
+        "Palermo",
+        "Messina",
+        "Naples",
+        "Genoa"
+      ],
+      "explanation": "Genoese ships from Crimea brought the plague to Messina in the fall of 1347, from where it spread."
+    }
+  },
+  {
+    "id": "q-mittelalter-76",
+    "epochId": "mittelalter",
+    "difficulty": 3,
+    "answer": 0,
+    "de": {
+      "question": "Wer stiftete 910 das Kloster Cluny und unterstellte es allein dem Papst?",
+      "choices": [
+        "Wilhelm der Fromme von Aquitanien",
+        "Karl der Große",
+        "Otto der Große",
+        "Benedikt von Aniane"
+      ],
+      "explanation": "In der Stiftungsurkunde verzichtete Herzog Wilhelm der Fromme auf jeden Einfluss und unterstellte Cluny dem Papst."
+    },
+    "en": {
+      "question": "Who founded the monastery of Cluny in 910 and placed it under the pope alone?",
+      "choices": [
+        "William the Pious of Aquitaine",
+        "Charlemagne",
+        "Otto the Great",
+        "Benedict of Aniane"
+      ],
+      "explanation": "In the founding charter Duke William the Pious renounced all influence and placed Cluny under the pope."
+    }
+  },
+  {
+    "id": "q-mittelalter-77",
+    "epochId": "mittelalter",
+    "difficulty": 3,
+    "answer": 3,
+    "de": {
+      "question": "Welcher Bischof verteidigte 955 Augsburg gegen die Ungarn?",
+      "choices": [
+        "Bonifatius",
+        "Remigius",
+        "Willibrord",
+        "Ulrich"
+      ],
+      "explanation": "Bischof Ulrich hielt Augsburg, bis Otto I. das Heer der Ungarn auf dem Lechfeld besiegte."
+    },
+    "en": {
+      "question": "Which bishop defended Augsburg against the Hungarians in 955?",
+      "choices": [
+        "Boniface",
+        "Remigius",
+        "Willibrord",
+        "Ulrich"
+      ],
+      "explanation": "Bishop Ulrich held Augsburg until Otto I defeated the Hungarian army at the Lechfeld."
+    }
+  },
+  {
+    "id": "q-mittelalter-78",
+    "epochId": "mittelalter",
+    "difficulty": 3,
+    "answer": 2,
+    "de": {
+      "question": "Wo gründete Hildegard von Bingen um 1150 ein eigenes Kloster?",
+      "choices": [
+        "In Cluny",
+        "In Montecassino",
+        "Auf dem Rupertsberg bei Bingen",
+        "Auf dem Disibodenberg"
+      ],
+      "explanation": "Hildegard verließ den Disibodenberg und gründete um 1150 für ihre Frauengemeinschaft ein Kloster auf dem Rupertsberg."
+    },
+    "en": {
+      "question": "Where did Hildegard of Bingen found her own convent around 1150?",
+      "choices": [
+        "At Cluny",
+        "At Monte Cassino",
+        "On the Rupertsberg near Bingen",
+        "On the Disibodenberg"
+      ],
+      "explanation": "Hildegard left the Disibodenberg and founded a convent for her community on the Rupertsberg around 1150."
+    }
+  },
+  {
+    "id": "q-mittelalter-79",
+    "epochId": "mittelalter",
+    "difficulty": 3,
+    "answer": 1,
+    "de": {
+      "question": "Welcher Rechtsgelehrte machte Bologna mit dem Studium des römischen Rechts berühmt?",
+      "choices": [
+        "Abaelard",
+        "Irnerius",
+        "Albertus Magnus",
+        "Wilhelm von Ockham"
+      ],
+      "explanation": "Gelehrte wie Irnerius lehrten in Bologna das wiederentdeckte römische Recht Justinians und zogen Studenten aus ganz Europa an."
+    },
+    "en": {
+      "question": "Which legal scholar made Bologna famous for the study of Roman law?",
+      "choices": [
+        "Abelard",
+        "Irnerius",
+        "Albertus Magnus",
+        "William of Ockham"
+      ],
+      "explanation": "Scholars such as Irnerius taught Justinian's rediscovered Roman law in Bologna and drew students from all over Europe."
+    }
+  },
+  {
+    "id": "q-mittelalter-80",
+    "epochId": "mittelalter",
+    "difficulty": 3,
+    "answer": 0,
+    "de": {
+      "question": "Welcher Papst erlaubte Franz von Assisi und seinen Gefährten, in Armut zu leben und zu predigen?",
+      "choices": [
+        "Innozenz III.",
+        "Gregor VII.",
+        "Urban II.",
+        "Bonifatius VIII."
+      ],
+      "explanation": "Um 1209/1210 erhielt Franziskus von Innozenz III. die Erlaubnis; 1223 wurde die Ordensregel bestätigt."
+    },
+    "en": {
+      "question": "Which pope allowed Francis of Assisi and his companions to live in poverty and preach?",
+      "choices": [
+        "Innocent III",
+        "Gregory VII",
+        "Urban II",
+        "Boniface VIII"
+      ],
+      "explanation": "Around 1209/1210 Francis received permission from Innocent III; the rule of the order was confirmed in 1223."
+    }
+  }
+]

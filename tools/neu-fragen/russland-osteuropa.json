@@ -1,0 +1,730 @@
+[
+  {
+    "id": "q-russland-osteuropa-53",
+    "epochId": "russland-osteuropa",
+    "difficulty": 1,
+    "answer": 2,
+    "de": {
+      "question": "Gegen wen siegte Alexander von Nowgorod 1240 an der Newa, was ihm den Beinamen Newski eintrug?",
+      "choices": [
+        "Gegen die Mongolen",
+        "Gegen den Deutschen Orden",
+        "Gegen die Schweden",
+        "Gegen die Polen"
+      ],
+      "explanation": "1240 schlug Alexander die Schweden an der Newa; danach nannte man ihn Newski."
+    },
+    "en": {
+      "question": "Whom did Alexander of Novgorod defeat on the Neva in 1240, earning him the name Nevsky?",
+      "choices": [
+        "The Mongols",
+        "The Teutonic Order",
+        "The Swedes",
+        "The Poles"
+      ],
+      "explanation": "In 1240 Alexander defeated the Swedes on the Neva, and afterward he was called Nevsky."
+    }
+  },
+  {
+    "id": "q-russland-osteuropa-54",
+    "epochId": "russland-osteuropa",
+    "difficulty": 1,
+    "answer": 1,
+    "de": {
+      "question": "Von welchem lateinischen Wort leitet sich der Titel Zar ab?",
+      "choices": [
+        "Rex",
+        "Caesar",
+        "Dominus",
+        "Imperator"
+      ],
+      "explanation": "Der Titel Zar geht auf „Caesar“ zurück und stellte den Moskauer Herrscher auf eine Stufe mit den byzantinischen Kaisern."
+    },
+    "en": {
+      "question": "From which Latin word is the title tsar derived?",
+      "choices": [
+        "Rex",
+        "Caesar",
+        "Dominus",
+        "Imperator"
+      ],
+      "explanation": "The title tsar goes back to \"Caesar\" and put the ruler of Moscow on a level with the Byzantine emperors."
+    }
+  },
+  {
+    "id": "q-russland-osteuropa-55",
+    "epochId": "russland-osteuropa",
+    "difficulty": 1,
+    "answer": 0,
+    "de": {
+      "question": "Welche Stadt am Pazifik ist der Endpunkt der Transsibirischen Eisenbahn?",
+      "choices": [
+        "Wladiwostok",
+        "Irkutsk",
+        "Nowosibirsk",
+        "Murmansk"
+      ],
+      "explanation": "1891 legte der Thronfolger Nikolaus in Wladiwostok den Grundstein; seit 1904 fuhr man durchgehend bis zum Pazifik."
+    },
+    "en": {
+      "question": "Which city on the Pacific is the end point of the Trans-Siberian Railway?",
+      "choices": [
+        "Vladivostok",
+        "Irkutsk",
+        "Novosibirsk",
+        "Murmansk"
+      ],
+      "explanation": "In 1891 the heir to the throne Nicholas laid the foundation stone in Vladivostok; from 1904 trains ran all the way to the Pacific."
+    }
+  },
+  {
+    "id": "q-russland-osteuropa-56",
+    "epochId": "russland-osteuropa",
+    "difficulty": 1,
+    "answer": 3,
+    "de": {
+      "question": "In welchem Fluss ließ Wladimir I. 988 die Bevölkerung Kiews taufen?",
+      "choices": [
+        "In der Wolga",
+        "Im Don",
+        "In der Newa",
+        "Im Dnjepr"
+      ],
+      "explanation": "Nach seiner eigenen Taufe ließ Wladimir die Bewohner Kiews im Dnjepr taufen."
+    },
+    "en": {
+      "question": "In which river did Vladimir I have the people of Kyiv baptized in 988?",
+      "choices": [
+        "The Volga",
+        "The Don",
+        "The Neva",
+        "The Dnieper"
+      ],
+      "explanation": "After his own baptism, Vladimir had the inhabitants of Kyiv baptized in the Dnieper."
+    }
+  },
+  {
+    "id": "q-russland-osteuropa-57",
+    "epochId": "russland-osteuropa",
+    "difficulty": 1,
+    "answer": 2,
+    "de": {
+      "question": "Welches Großreich war im 14. Jahrhundert das letzte heidnische Europas?",
+      "choices": [
+        "Polen",
+        "Ungarn",
+        "Litauen",
+        "Schweden"
+      ],
+      "explanation": "Litauen hielt am alten Glauben fest, bis Großfürst Jogaila sich nach der Union von Krewo 1386 taufen ließ."
+    },
+    "en": {
+      "question": "Which great realm was the last pagan state in Europe in the 14th century?",
+      "choices": [
+        "Poland",
+        "Hungary",
+        "Lithuania",
+        "Sweden"
+      ],
+      "explanation": "Lithuania kept its old faith until Grand Duke Jogaila was baptized in 1386 after the Union of Krewo."
+    }
+  },
+  {
+    "id": "q-russland-osteuropa-58",
+    "epochId": "russland-osteuropa",
+    "difficulty": 1,
+    "answer": 1,
+    "de": {
+      "question": "Nach welchem Fluss erhielt Dmitri von Moskau den Beinamen Donskoi?",
+      "choices": [
+        "Nach der Donau",
+        "Nach dem Don",
+        "Nach dem Dnjepr",
+        "Nach der Wolga"
+      ],
+      "explanation": "Das Kulikowo-Feld liegt am Don; nach dem Sieg von 1380 nannte man Dmitri deshalb Donskoi."
+    },
+    "en": {
+      "question": "After which river did Dmitry of Moscow receive the name Donskoy?",
+      "choices": [
+        "The Danube",
+        "The Don",
+        "The Dnieper",
+        "The Volga"
+      ],
+      "explanation": "The Kulikovo Field lies on the Don, so after the victory of 1380 Dmitry was called Donskoy."
+    }
+  },
+  {
+    "id": "q-russland-osteuropa-59",
+    "epochId": "russland-osteuropa",
+    "difficulty": 1,
+    "answer": 0,
+    "de": {
+      "question": "In welcher Stadt begann im November 1830 der polnische Aufstand gegen die russische Herrschaft?",
+      "choices": [
+        "In Warschau",
+        "In Krakau",
+        "In Danzig",
+        "In Wilna"
+      ],
+      "explanation": "Am 29. November 1830 stürmten Offiziersschüler in Warschau das Belweder, den Sitz des Großfürsten Konstantin."
+    },
+    "en": {
+      "question": "In which city did the Polish uprising against Russian rule begin in November 1830?",
+      "choices": [
+        "Warsaw",
+        "Kraków",
+        "Danzig",
+        "Vilnius"
+      ],
+      "explanation": "On November 29, 1830, officer cadets in Warsaw stormed the Belweder, residence of Grand Duke Constantine."
+    }
+  },
+  {
+    "id": "q-russland-osteuropa-60",
+    "epochId": "russland-osteuropa",
+    "difficulty": 1,
+    "answer": 3,
+    "de": {
+      "question": "In welchem Land arbeitete Peter der Große 1697 inkognito auf Werften?",
+      "choices": [
+        "In Frankreich",
+        "In Spanien",
+        "In Schweden",
+        "In den Niederlanden"
+      ],
+      "explanation": "Auf seiner Reise durch Westeuropa arbeitete Peter auf holländischen Werften und holte Fachleute nach Russland."
+    },
+    "en": {
+      "question": "In which country did Peter the Great work incognito in shipyards in 1697?",
+      "choices": [
+        "France",
+        "Spain",
+        "Sweden",
+        "The Netherlands"
+      ],
+      "explanation": "On his journey through Western Europe, Peter worked in Dutch shipyards and brought experts back to Russia."
+    }
+  },
+  {
+    "id": "q-russland-osteuropa-61",
+    "epochId": "russland-osteuropa",
+    "difficulty": 1,
+    "answer": 2,
+    "de": {
+      "question": "In welchem Krieg kämpfte Tadeusz Kościuszko, bevor er 1794 den Aufstand in Polen anführte?",
+      "choices": [
+        "Im Dreißigjährigen Krieg",
+        "Im Krimkrieg",
+        "Im Amerikanischen Unabhängigkeitskrieg",
+        "Im Hundertjährigen Krieg"
+      ],
+      "explanation": "Kościuszko diente als Offizier im Amerikanischen Unabhängigkeitskrieg und kehrte danach nach Polen zurück."
+    },
+    "en": {
+      "question": "In which war did Tadeusz Kościuszko fight before leading the uprising in Poland in 1794?",
+      "choices": [
+        "The Thirty Years' War",
+        "The Crimean War",
+        "The American Revolutionary War",
+        "The Hundred Years' War"
+      ],
+      "explanation": "Kościuszko served as an officer in the American Revolutionary War and then returned to Poland."
+    }
+  },
+  {
+    "id": "q-russland-osteuropa-62",
+    "epochId": "russland-osteuropa",
+    "difficulty": 2,
+    "answer": 1,
+    "de": {
+      "question": "In welchem Jahr wird Moskau zum ersten Mal erwähnt?",
+      "choices": [
+        "988",
+        "1147",
+        "1240",
+        "1325"
+      ],
+      "explanation": "Moskau wird 1147 erstmals erwähnt und war lange ein kleiner Fürstensitz im Schatten von Wladimir und Twer."
+    },
+    "en": {
+      "question": "In what year is Moscow first mentioned?",
+      "choices": [
+        "988",
+        "1147",
+        "1240",
+        "1325"
+      ],
+      "explanation": "Moscow is first mentioned in 1147 and long remained a small princely seat overshadowed by Vladimir and Tver."
+    }
+  },
+  {
+    "id": "q-russland-osteuropa-63",
+    "epochId": "russland-osteuropa",
+    "difficulty": 2,
+    "answer": 0,
+    "de": {
+      "question": "Wie hieß St. Petersburg ab 1914?",
+      "choices": [
+        "Petrograd",
+        "Leningrad",
+        "Moskau",
+        "Nowgorod"
+      ],
+      "explanation": "Zu Beginn des Ersten Weltkriegs erhielt St. Petersburg den russischer klingenden Namen Petrograd."
+    },
+    "en": {
+      "question": "What was St. Petersburg called from 1914?",
+      "choices": [
+        "Petrograd",
+        "Leningrad",
+        "Moscow",
+        "Novgorod"
+      ],
+      "explanation": "At the start of World War I, St. Petersburg was given the more Russian-sounding name Petrograd."
+    }
+  },
+  {
+    "id": "q-russland-osteuropa-64",
+    "epochId": "russland-osteuropa",
+    "difficulty": 2,
+    "answer": 3,
+    "de": {
+      "question": "Welcher Kosakenführer begann 1582 die Eroberung Sibiriens?",
+      "choices": [
+        "Stenka Rasin",
+        "Bohdan Chmelnyzkyj",
+        "Iwan Mazepa",
+        "Jermak"
+      ],
+      "explanation": "Jermak zog 1582 mit wenigen hundert Männern über den Ural und eroberte die Hauptstadt des Khans Kutschum."
+    },
+    "en": {
+      "question": "Which Cossack leader began the conquest of Siberia in 1582?",
+      "choices": [
+        "Stenka Razin",
+        "Bohdan Khmelnytsky",
+        "Ivan Mazepa",
+        "Yermak"
+      ],
+      "explanation": "In 1582 Yermak crossed the Urals with a few hundred men and captured the capital of Khan Kuchum."
+    }
+  },
+  {
+    "id": "q-russland-osteuropa-65",
+    "epochId": "russland-osteuropa",
+    "difficulty": 2,
+    "answer": 2,
+    "de": {
+      "question": "Wer wurde 1598 nach dem Aussterben der Moskauer Rjurikiden zum Zaren gewählt?",
+      "choices": [
+        "Michail Romanow",
+        "Iwan IV.",
+        "Boris Godunow",
+        "Wassili Schuiski"
+      ],
+      "explanation": "Boris Godunow, der Schwager Fjodors I., wurde 1598 Zar; seine Herrschaft überschattete eine schwere Hungersnot."
+    },
+    "en": {
+      "question": "Who was elected tsar in 1598 after the Moscow line of the Rurikids died out?",
+      "choices": [
+        "Michael Romanov",
+        "Ivan IV",
+        "Boris Godunov",
+        "Vasily Shuisky"
+      ],
+      "explanation": "Boris Godunov, brother-in-law of Feodor I, became tsar in 1598; a severe famine overshadowed his reign."
+    }
+  },
+  {
+    "id": "q-russland-osteuropa-66",
+    "epochId": "russland-osteuropa",
+    "difficulty": 2,
+    "answer": 1,
+    "de": {
+      "question": "Welche Kathedrale ließ Jaroslaw der Weise nach der Chronik 1037 in Kiew gründen?",
+      "choices": [
+        "Die Basilius-Kathedrale",
+        "Die Sophienkathedrale",
+        "Die Hagia Sophia",
+        "Die Mariä-Entschlafens-Kathedrale"
+      ],
+      "explanation": "Jaroslaw befestigte Kiew mit dem Goldenen Tor und gründete die Sophienkathedrale, deren Mosaiken erhalten sind."
+    },
+    "en": {
+      "question": "Which cathedral did Yaroslav the Wise found in Kyiv in 1037, according to the chronicle?",
+      "choices": [
+        "St. Basil's Cathedral",
+        "St. Sophia's Cathedral",
+        "The Hagia Sophia",
+        "The Dormition Cathedral"
+      ],
+      "explanation": "Yaroslav fortified Kyiv with the Golden Gate and founded St. Sophia's Cathedral, whose mosaics survive."
+    }
+  },
+  {
+    "id": "q-russland-osteuropa-67",
+    "epochId": "russland-osteuropa",
+    "difficulty": 2,
+    "answer": 0,
+    "de": {
+      "question": "Welcher litauische Großfürst kämpfte 1410 bei Grunwald an der Seite König Władysławs II. Jagiełło?",
+      "choices": [
+        "Vytautas",
+        "Gediminas",
+        "Mindaugas",
+        "Algirdas"
+      ],
+      "explanation": "König Władysław II. Jagiełło und sein Vetter, Großfürst Vytautas, führten das polnisch-litauische Heer."
+    },
+    "en": {
+      "question": "Which Lithuanian grand duke fought alongside King Władysław II Jagiełło at Grunwald in 1410?",
+      "choices": [
+        "Vytautas",
+        "Gediminas",
+        "Mindaugas",
+        "Algirdas"
+      ],
+      "explanation": "King Władysław II Jagiełło and his cousin, Grand Duke Vytautas, led the Polish-Lithuanian army."
+    }
+  },
+  {
+    "id": "q-russland-osteuropa-68",
+    "epochId": "russland-osteuropa",
+    "difficulty": 2,
+    "answer": 3,
+    "de": {
+      "question": "Mit wie vielen Fingern sollten sich die Gläubigen nach Patriarch Nikons Reform bekreuzigen?",
+      "choices": [
+        "Mit zwei",
+        "Mit einem",
+        "Mit fünf",
+        "Mit drei"
+      ],
+      "explanation": "Nikon glich die Riten dem griechischen Vorbild an: drei statt zwei Finger beim Kreuzzeichen; viele lehnten das ab."
+    },
+    "en": {
+      "question": "With how many fingers were believers to cross themselves after Patriarch Nikon's reform?",
+      "choices": [
+        "Two",
+        "One",
+        "Five",
+        "Three"
+      ],
+      "explanation": "Nikon brought the rites into line with Greek practice: three fingers instead of two for the sign of the cross; many rejected this."
+    }
+  },
+  {
+    "id": "q-russland-osteuropa-69",
+    "epochId": "russland-osteuropa",
+    "difficulty": 2,
+    "answer": 2,
+    "de": {
+      "question": "Welcher König stand an der Spitze der Reformer, die 1791 die polnische Verfassung durchsetzten?",
+      "choices": [
+        "Jan III. Sobieski",
+        "Władysław II. Jagiełło",
+        "Stanisław August Poniatowski",
+        "Sigismund III."
+      ],
+      "explanation": "Reformer um König Stanisław August Poniatowski setzten am 3. Mai 1791 die Verfassung durch."
+    },
+    "en": {
+      "question": "Which king led the reformers who pushed through the Polish constitution of 1791?",
+      "choices": [
+        "John III Sobieski",
+        "Władysław II Jagiełło",
+        "Stanisław August Poniatowski",
+        "Sigismund III"
+      ],
+      "explanation": "Reformers around King Stanisław August Poniatowski pushed the constitution through on May 3, 1791."
+    }
+  },
+  {
+    "id": "q-russland-osteuropa-70",
+    "epochId": "russland-osteuropa",
+    "difficulty": 2,
+    "answer": 1,
+    "de": {
+      "question": "An welchem Tag begannen 1917 in Petrograd die Streiks, die zur Februarrevolution führten?",
+      "choices": [
+        "Am Neujahrstag",
+        "Am Internationalen Frauentag",
+        "Am Ostersonntag",
+        "Am Geburtstag des Zaren"
+      ],
+      "explanation": "Am Frauentag, dem 8. März nach heutigem Kalender, streikten Textilarbeiterinnen; binnen Tagen weitete sich der Protest aus."
+    },
+    "en": {
+      "question": "On which day did the strikes that led to the February Revolution begin in Petrograd in 1917?",
+      "choices": [
+        "New Year's Day",
+        "International Women's Day",
+        "Easter Sunday",
+        "The tsar's birthday"
+      ],
+      "explanation": "On Women's Day, March 8 by today's calendar, women textile workers went on strike; within days the protest spread."
+    }
+  },
+  {
+    "id": "q-russland-osteuropa-71",
+    "epochId": "russland-osteuropa",
+    "difficulty": 2,
+    "answer": 0,
+    "de": {
+      "question": "Welchen Zaren, ihren Ehemann, stürzte Katharina die Große 1762?",
+      "choices": [
+        "Peter III.",
+        "Peter den Großen",
+        "Iwan VI.",
+        "Paul I."
+      ],
+      "explanation": "Katharina stürzte 1762 ihren Mann Peter III. und regierte danach selbst als Kaiserin."
+    },
+    "en": {
+      "question": "Which tsar, her husband, did Catherine the Great overthrow in 1762?",
+      "choices": [
+        "Peter III",
+        "Peter the Great",
+        "Ivan VI",
+        "Paul I"
+      ],
+      "explanation": "In 1762 Catherine overthrew her husband Peter III and then ruled as empress herself."
+    }
+  },
+  {
+    "id": "q-russland-osteuropa-72",
+    "epochId": "russland-osteuropa",
+    "difficulty": 3,
+    "answer": 3,
+    "de": {
+      "question": "Welche Kaufmannsfamilie warb Jermak und seine Kosaken zum Schutz ihrer Besitzungen am Ural an?",
+      "choices": [
+        "Die Romanows",
+        "Die Fugger",
+        "Die Godunows",
+        "Die Stroganows"
+      ],
+      "explanation": "Die Stroganows warben Kosaken unter Jermak an, der 1582 über den Ural nach Sibirien zog."
+    },
+    "en": {
+      "question": "Which merchant family hired Yermak and his Cossacks to protect their holdings in the Urals?",
+      "choices": [
+        "The Romanovs",
+        "The Fuggers",
+        "The Godunovs",
+        "The Stroganovs"
+      ],
+      "explanation": "The Stroganovs hired Cossacks under Yermak, who crossed the Urals into Siberia in 1582."
+    }
+  },
+  {
+    "id": "q-russland-osteuropa-73",
+    "epochId": "russland-osteuropa",
+    "difficulty": 3,
+    "answer": 2,
+    "de": {
+      "question": "Welcher Khan verlor 1582 seine Hauptstadt Qaschliq an Jermak?",
+      "choices": [
+        "Achmat",
+        "Mamai",
+        "Kutschum",
+        "Batu"
+      ],
+      "explanation": "Jermak eroberte 1582 Qaschliq, die Hauptstadt des sibirischen Khans Kutschum."
+    },
+    "en": {
+      "question": "Which khan lost his capital Qashliq to Yermak in 1582?",
+      "choices": [
+        "Akhmat",
+        "Mamai",
+        "Kuchum",
+        "Batu"
+      ],
+      "explanation": "In 1582 Yermak captured Qashliq, the capital of the Siberian khan Kuchum."
+    }
+  },
+  {
+    "id": "q-russland-osteuropa-74",
+    "epochId": "russland-osteuropa",
+    "difficulty": 3,
+    "answer": 1,
+    "de": {
+      "question": "Als wer gab sich der Thronanwärter aus, der 1605 mit polnischer Hilfe in Moskau einzog?",
+      "choices": [
+        "Als Iwan der Schreckliche",
+        "Als Fjodors verstorbener Bruder Dmitri",
+        "Als Rjurik",
+        "Als Sohn Boris Godunows"
+      ],
+      "explanation": "Ein Mann, der sich als Fjodors toter Bruder Dmitri ausgab, zog 1605 in Moskau ein – ein Höhepunkt der Zeit der Wirren."
+    },
+    "en": {
+      "question": "Who did the pretender claim to be who entered Moscow with Polish support in 1605?",
+      "choices": [
+        "Ivan the Terrible",
+        "Feodor's late brother Dmitry",
+        "Rurik",
+        "Boris Godunov's son"
+      ],
+      "explanation": "A man claiming to be Feodor's dead brother Dmitry entered Moscow in 1605, a high point of the Time of Troubles."
+    }
+  },
+  {
+    "id": "q-russland-osteuropa-75",
+    "epochId": "russland-osteuropa",
+    "difficulty": 3,
+    "answer": 0,
+    "de": {
+      "question": "Welcher Stamm erschlug um 945 den Kiewer Fürsten Igor, den Mann Olgas?",
+      "choices": [
+        "Die Drewljanen",
+        "Die Petschenegen",
+        "Die Chasaren",
+        "Die Polanen"
+      ],
+      "explanation": "Die Drewljanen erschlugen Igor bei der Eintreibung von Tribut; danach regierte Olga für ihren Sohn Swjatoslaw."
+    },
+    "en": {
+      "question": "Which tribe killed Prince Igor of Kyiv, Olga's husband, around 945?",
+      "choices": [
+        "The Drevlians",
+        "The Pechenegs",
+        "The Khazars",
+        "The Polianians"
+      ],
+      "explanation": "The Drevlians killed Igor while he was collecting tribute; afterward Olga ruled for her son Sviatoslav."
+    }
+  },
+  {
+    "id": "q-russland-osteuropa-76",
+    "epochId": "russland-osteuropa",
+    "difficulty": 3,
+    "answer": 3,
+    "de": {
+      "question": "An welchem Fluss besiegte Iwan III. 1471 das Heer Nowgorods?",
+      "choices": [
+        "An der Ugra",
+        "Am Don",
+        "An der Newa",
+        "An der Schelon"
+      ],
+      "explanation": "Als Nowgorod Anlehnung an Litauen suchte, besiegte Iwan III. 1471 sein Heer an der Schelon."
+    },
+    "en": {
+      "question": "On which river did Ivan III defeat Novgorod's army in 1471?",
+      "choices": [
+        "The Ugra",
+        "The Don",
+        "The Neva",
+        "The Shelon"
+      ],
+      "explanation": "When Novgorod sought support from Lithuania, Ivan III defeated its army on the Shelon in 1471."
+    }
+  },
+  {
+    "id": "q-russland-osteuropa-77",
+    "epochId": "russland-osteuropa",
+    "difficulty": 3,
+    "answer": 2,
+    "de": {
+      "question": "Welcher Khan der Großen Horde stand Iwan III. 1480 an der Ugra gegenüber?",
+      "choices": [
+        "Mamai",
+        "Batu",
+        "Achmat",
+        "Kutschum"
+      ],
+      "explanation": "Khan Achmat zog 1480 heran, erhielt aber keine Hilfe aus Litauen und zog nach wochenlangem Warten ab."
+    },
+    "en": {
+      "question": "Which khan of the Great Horde faced Ivan III on the Ugra in 1480?",
+      "choices": [
+        "Mamai",
+        "Batu",
+        "Akhmat",
+        "Kuchum"
+      ],
+      "explanation": "Khan Akhmat advanced in 1480 but received no help from Lithuania and withdrew after weeks of waiting."
+    }
+  },
+  {
+    "id": "q-russland-osteuropa-78",
+    "epochId": "russland-osteuropa",
+    "difficulty": 3,
+    "answer": 1,
+    "de": {
+      "question": "Welcher Metropolit krönte Iwan IV. 1547 im Kreml zum Zaren?",
+      "choices": [
+        "Nikon",
+        "Makari",
+        "Filaret",
+        "Alexi"
+      ],
+      "explanation": "Metropolit Makari krönte Iwan am 16. Januar 1547 in der Mariä-Entschlafens-Kathedrale des Kreml."
+    },
+    "en": {
+      "question": "Which metropolitan crowned Ivan IV tsar in the Kremlin in 1547?",
+      "choices": [
+        "Nikon",
+        "Makary",
+        "Filaret",
+        "Alexius"
+      ],
+      "explanation": "Metropolitan Makary crowned Ivan on January 16, 1547, in the Kremlin's Dormition Cathedral."
+    }
+  },
+  {
+    "id": "q-russland-osteuropa-79",
+    "epochId": "russland-osteuropa",
+    "difficulty": 3,
+    "answer": 0,
+    "de": {
+      "question": "Welche heutige Stadt in Alaska war als Nowo-Archangelsk Sitz der russischen Kolonie?",
+      "choices": [
+        "Sitka",
+        "Anchorage",
+        "Juneau",
+        "Fairbanks"
+      ],
+      "explanation": "Die Russisch-Amerikanische Kompanie verwaltete Alaska ab 1808 von Nowo-Archangelsk, dem heutigen Sitka, aus."
+    },
+    "en": {
+      "question": "Which present-day city in Alaska was the seat of the Russian colony as Novo-Arkhangelsk?",
+      "choices": [
+        "Sitka",
+        "Anchorage",
+        "Juneau",
+        "Fairbanks"
+      ],
+      "explanation": "From 1808 the Russian-American Company administered Alaska from Novo-Arkhangelsk, today's Sitka."
+    }
+  },
+  {
+    "id": "q-russland-osteuropa-80",
+    "epochId": "russland-osteuropa",
+    "difficulty": 3,
+    "answer": 3,
+    "de": {
+      "question": "Welcher Priester führte am Blutsonntag 1905 den Zug der Arbeiter zum Winterpalast?",
+      "choices": [
+        "Nikon",
+        "Rasputin",
+        "Filaret",
+        "Georgi Gapon"
+      ],
+      "explanation": "Der Priester Georgi Gapon führte den friedlichen Zug an, der dem Zaren eine Bittschrift übergeben wollte."
+    },
+    "en": {
+      "question": "Which priest led the workers' march to the Winter Palace on Bloody Sunday in 1905?",
+      "choices": [
+        "Nikon",
+        "Rasputin",
+        "Filaret",
+        "Georgy Gapon"
+      ],
+      "explanation": "The priest Georgy Gapon led the peaceful march that wanted to hand the tsar a petition."
+    }
+  }
+]

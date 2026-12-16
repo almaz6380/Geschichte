@@ -1,0 +1,730 @@
+[
+  {
+    "id": "q-lateinamerika-53",
+    "epochId": "lateinamerika",
+    "difficulty": 1,
+    "answer": 1,
+    "de": {
+      "question": "Welcher Herrscher regierte das Aztekenreich, als die Spanier 1519 nach Tenochtitlan kamen?",
+      "choices": [
+        "Atahualpa",
+        "Moctezuma II.",
+        "Túpac Amaru II.",
+        "Huáscar"
+      ],
+      "explanation": "Moctezuma II. herrschte in Tenochtitlan, als Hernán Cortés mit seinen Truppen dort eintraf."
+    },
+    "en": {
+      "question": "Which ruler governed the Aztec Empire when the Spaniards reached Tenochtitlan in 1519?",
+      "choices": [
+        "Atahualpa",
+        "Moctezuma II",
+        "Túpac Amaru II",
+        "Huáscar"
+      ],
+      "explanation": "Moctezuma II ruled in Tenochtitlan when Hernán Cortés and his troops arrived there."
+    }
+  },
+  {
+    "id": "q-lateinamerika-54",
+    "epochId": "lateinamerika",
+    "difficulty": 1,
+    "answer": 0,
+    "de": {
+      "question": "Welche heutige Hauptstadt entstand auf den Ruinen der Aztekenhauptstadt Tenochtitlan?",
+      "choices": [
+        "Mexiko-Stadt",
+        "Lima",
+        "Bogotá",
+        "Havanna"
+      ],
+      "explanation": "Nach der Eroberung 1521 bauten die Spanier auf den Trümmern Tenochtitlans ihre Hauptstadt Mexiko-Stadt."
+    },
+    "en": {
+      "question": "Which present-day capital was built on the ruins of the Aztec capital Tenochtitlan?",
+      "choices": [
+        "Mexico City",
+        "Lima",
+        "Bogotá",
+        "Havana"
+      ],
+      "explanation": "After the conquest of 1521, the Spaniards built their capital, Mexico City, on the ruins of Tenochtitlan."
+    }
+  },
+  {
+    "id": "q-lateinamerika-55",
+    "epochId": "lateinamerika",
+    "difficulty": 1,
+    "answer": 3,
+    "de": {
+      "question": "Welcher Priester löste 1810 mit dem „Ruf von Dolores“ den mexikanischen Unabhängigkeitskampf aus?",
+      "choices": [
+        "Antonio de Montesinos",
+        "Bartolomé de Las Casas",
+        "José Martí",
+        "Miguel Hidalgo"
+      ],
+      "explanation": "Der Dorfpfarrer Miguel Hidalgo rief im September 1810 in Dolores zum Aufstand gegen die spanische Herrschaft auf."
+    },
+    "en": {
+      "question": "Which priest started the Mexican struggle for independence in 1810 with the \"Cry of Dolores\"?",
+      "choices": [
+        "Antonio de Montesinos",
+        "Bartolomé de Las Casas",
+        "José Martí",
+        "Miguel Hidalgo"
+      ],
+      "explanation": "Village priest Miguel Hidalgo called for an uprising against Spanish rule in Dolores in September 1810."
+    }
+  },
+  {
+    "id": "q-lateinamerika-56",
+    "epochId": "lateinamerika",
+    "difficulty": 1,
+    "answer": 2,
+    "de": {
+      "question": "Welchen Ehrennamen trug Simón Bolívar?",
+      "choices": [
+        "Der Sonnenkönig",
+        "Der Eiserne Kanzler",
+        "Der Befreier (El Libertador)",
+        "Der Vater der Armen"
+      ],
+      "explanation": "Bolívar befreite weite Teile Südamerikas von der spanischen Herrschaft und wurde deshalb El Libertador genannt."
+    },
+    "en": {
+      "question": "What honorary title did Simón Bolívar carry?",
+      "choices": [
+        "The Sun King",
+        "The Iron Chancellor",
+        "The Liberator (El Libertador)",
+        "The Father of the Poor"
+      ],
+      "explanation": "Bolívar freed large parts of South America from Spanish rule and was therefore called El Libertador."
+    }
+  },
+  {
+    "id": "q-lateinamerika-57",
+    "epochId": "lateinamerika",
+    "difficulty": 1,
+    "answer": 1,
+    "de": {
+      "question": "Welcher südamerikanische Staat ist nach Simón Bolívar benannt?",
+      "choices": [
+        "Venezuela",
+        "Bolivien",
+        "Kolumbien",
+        "Ecuador"
+      ],
+      "explanation": "Das frühere Oberperu nannte sich nach der Unabhängigkeit 1825 zu Ehren Simón Bolívars Bolivien."
+    },
+    "en": {
+      "question": "Which South American country is named after Simón Bolívar?",
+      "choices": [
+        "Venezuela",
+        "Bolivia",
+        "Colombia",
+        "Ecuador"
+      ],
+      "explanation": "After independence in 1825, the former Upper Peru named itself Bolivia in honor of Simón Bolívar."
+    }
+  },
+  {
+    "id": "q-lateinamerika-58",
+    "epochId": "lateinamerika",
+    "difficulty": 1,
+    "answer": 0,
+    "de": {
+      "question": "Welche aus Europa eingeschleppte Krankheit tötete im 16. Jahrhundert Millionen Indigene in Amerika?",
+      "choices": [
+        "Pocken",
+        "Malaria",
+        "Pest",
+        "Cholera"
+      ],
+      "explanation": "Gegen die Pocken hatten die Menschen in Amerika keine Abwehrkräfte; Epidemien rafften große Teile der Bevölkerung hinweg."
+    },
+    "en": {
+      "question": "Which disease brought from Europe killed millions of Indigenous people in the Americas in the 16th century?",
+      "choices": [
+        "Smallpox",
+        "Malaria",
+        "Plague",
+        "Cholera"
+      ],
+      "explanation": "People in the Americas had no immunity to smallpox; epidemics wiped out large parts of the population."
+    }
+  },
+  {
+    "id": "q-lateinamerika-59",
+    "epochId": "lateinamerika",
+    "difficulty": 1,
+    "answer": 3,
+    "de": {
+      "question": "Warum ist Portugiesisch bis heute die Amtssprache Brasiliens?",
+      "choices": [
+        "Weil Portugiesen das Land 1822 eroberten",
+        "Weil die Indigenen Portugiesisch sprachen",
+        "Weil der Vertrag von Paris es so bestimmte",
+        "Weil Brasilien eine portugiesische Kolonie war"
+      ],
+      "explanation": "Brasilien gehörte vom Jahr 1500 bis zur Unabhängigkeit 1822 zum Kolonialreich Portugals."
+    },
+    "en": {
+      "question": "Why is Portuguese still the official language of Brazil today?",
+      "choices": [
+        "Because the Portuguese conquered it in 1822",
+        "Because the Indigenous peoples spoke Portuguese",
+        "Because the Treaty of Paris required it",
+        "Because Brazil was a Portuguese colony"
+      ],
+      "explanation": "Brazil belonged to the Portuguese colonial empire from 1500 until its independence in 1822."
+    }
+  },
+  {
+    "id": "q-lateinamerika-60",
+    "epochId": "lateinamerika",
+    "difficulty": 1,
+    "answer": 2,
+    "de": {
+      "question": "Was war das Besondere an Haiti bei seiner Unabhängigkeit 1804?",
+      "choices": [
+        "Es war die erste Monarchie Amerikas",
+        "Es war die erste Kolonie Spaniens",
+        "Es war der erste Staat, den ehemals versklavte Menschen gründeten",
+        "Es hatte nie zu einem europäischen Staat gehört"
+      ],
+      "explanation": "Haiti entstand aus einem Aufstand der Versklavten in Saint-Domingue und war der erste von ihnen gegründete Staat."
+    },
+    "en": {
+      "question": "What was special about Haiti when it became independent in 1804?",
+      "choices": [
+        "It was the first monarchy in the Americas",
+        "It was Spain's first colony",
+        "It was the first state founded by formerly enslaved people",
+        "It had never belonged to a European power"
+      ],
+      "explanation": "Haiti grew out of an uprising of enslaved people in Saint-Domingue and was the first state they founded."
+    }
+  },
+  {
+    "id": "q-lateinamerika-61",
+    "epochId": "lateinamerika",
+    "difficulty": 1,
+    "answer": 1,
+    "de": {
+      "question": "Welcher Staat begann 1904 mit dem Bau des Panamakanals?",
+      "choices": [
+        "Frankreich",
+        "Die USA",
+        "Großbritannien",
+        "Kolumbien"
+      ],
+      "explanation": "Nach der Abspaltung Panamas von Kolumbien begannen die USA 1904 den Kanal zwischen Atlantik und Pazifik zu bauen."
+    },
+    "en": {
+      "question": "Which country began building the Panama Canal in 1904?",
+      "choices": [
+        "France",
+        "The United States",
+        "Great Britain",
+        "Colombia"
+      ],
+      "explanation": "After Panama split from Colombia, the United States began building the canal between the Atlantic and Pacific in 1904."
+    }
+  },
+  {
+    "id": "q-lateinamerika-62",
+    "epochId": "lateinamerika",
+    "difficulty": 2,
+    "answer": 0,
+    "de": {
+      "question": "Welche Stadt gründete Francisco Pizarro 1535 an der Küste Perus?",
+      "choices": [
+        "Lima",
+        "Cusco",
+        "Quito",
+        "Santiago de Chile"
+      ],
+      "explanation": "Pizarro gründete Lima nahe der Küste; die Stadt wurde zur Hauptstadt des Vizekönigreichs Peru."
+    },
+    "en": {
+      "question": "Which city did Francisco Pizarro found on the coast of Peru in 1535?",
+      "choices": [
+        "Lima",
+        "Cusco",
+        "Quito",
+        "Santiago de Chile"
+      ],
+      "explanation": "Pizarro founded Lima near the coast; the city became the capital of the Viceroyalty of Peru."
+    }
+  },
+  {
+    "id": "q-lateinamerika-63",
+    "epochId": "lateinamerika",
+    "difficulty": 2,
+    "answer": 3,
+    "de": {
+      "question": "Welcher ehemalige Sklave führte die Haitianische Revolution an und starb 1803 in französischer Haft?",
+      "choices": [
+        "Jean-Jacques Dessalines",
+        "Zumbi dos Palmares",
+        "Simón Bolívar",
+        "Toussaint Louverture"
+      ],
+      "explanation": "Toussaint Louverture führte Saint-Domingue an die Schwelle der Unabhängigkeit, wurde aber gefangen genommen und nach Frankreich gebracht."
+    },
+    "en": {
+      "question": "Which former slave led the Haitian Revolution and died in French captivity in 1803?",
+      "choices": [
+        "Jean-Jacques Dessalines",
+        "Zumbi dos Palmares",
+        "Simón Bolívar",
+        "Toussaint Louverture"
+      ],
+      "explanation": "Toussaint Louverture led Saint-Domingue to the brink of independence but was captured and taken to France."
+    }
+  },
+  {
+    "id": "q-lateinamerika-64",
+    "epochId": "lateinamerika",
+    "difficulty": 2,
+    "answer": 2,
+    "de": {
+      "question": "In welchem Jahr begann der Aufstand der Versklavten in der Kolonie Saint-Domingue?",
+      "choices": [
+        "1776",
+        "1789",
+        "1791",
+        "1804"
+      ],
+      "explanation": "Im August 1791 erhoben sich die Versklavten im Norden von Saint-Domingue; daraus ging die Haitianische Revolution hervor."
+    },
+    "en": {
+      "question": "In which year did the uprising of enslaved people in the colony of Saint-Domingue begin?",
+      "choices": [
+        "1776",
+        "1789",
+        "1791",
+        "1804"
+      ],
+      "explanation": "In August 1791 enslaved people rose up in northern Saint-Domingue, starting the Haitian Revolution."
+    }
+  },
+  {
+    "id": "q-lateinamerika-65",
+    "epochId": "lateinamerika",
+    "difficulty": 2,
+    "answer": 1,
+    "de": {
+      "question": "Wer unterzeichnete 1888 als Regentin das Gesetz, das die Sklaverei in Brasilien abschaffte?",
+      "choices": [
+        "Kaiserin Leopoldina",
+        "Prinzessin Isabel",
+        "Königin Maria I.",
+        "Prinzessin Carlota Joaquina"
+      ],
+      "explanation": "Die Kronprinzessin Isabel vertrat ihren Vater Pedro II. und unterzeichnete am 13. Mai 1888 das Goldene Gesetz."
+    },
+    "en": {
+      "question": "Who signed the law abolishing slavery in Brazil in 1888 while serving as regent?",
+      "choices": [
+        "Empress Leopoldina",
+        "Princess Isabel",
+        "Queen Maria I",
+        "Princess Carlota Joaquina"
+      ],
+      "explanation": "Crown Princess Isabel stood in for her father Pedro II and signed the Golden Law on May 13, 1888."
+    }
+  },
+  {
+    "id": "q-lateinamerika-66",
+    "epochId": "lateinamerika",
+    "difficulty": 2,
+    "answer": 0,
+    "de": {
+      "question": "Wer war der letzte Anführer des Quilombo von Palmares?",
+      "choices": [
+        "Zumbi",
+        "Toussaint Louverture",
+        "Túpac Amaru II.",
+        "Aleijadinho"
+      ],
+      "explanation": "Zumbi verteidigte Palmares bis zu dessen Zerstörung und wurde 1695 getötet; heute ist er ein Symbol des Widerstands."
+    },
+    "en": {
+      "question": "Who was the last leader of the quilombo of Palmares?",
+      "choices": [
+        "Zumbi",
+        "Toussaint Louverture",
+        "Túpac Amaru II",
+        "Aleijadinho"
+      ],
+      "explanation": "Zumbi defended Palmares until its destruction and was killed in 1695; today he is a symbol of resistance."
+    }
+  },
+  {
+    "id": "q-lateinamerika-67",
+    "epochId": "lateinamerika",
+    "difficulty": 2,
+    "answer": 3,
+    "de": {
+      "question": "Welche Stadt gründeten die Portugiesen 1549 als erste Hauptstadt Brasiliens?",
+      "choices": [
+        "Rio de Janeiro",
+        "São Paulo",
+        "Recife",
+        "Salvador da Bahia"
+      ],
+      "explanation": "Mit dem ersten Generalgouverneur entstand 1549 Salvador; Rio de Janeiro wurde erst 1763 Hauptstadt."
+    },
+    "en": {
+      "question": "Which city did the Portuguese found in 1549 as Brazil's first capital?",
+      "choices": [
+        "Rio de Janeiro",
+        "São Paulo",
+        "Recife",
+        "Salvador da Bahia"
+      ],
+      "explanation": "Salvador was founded in 1549 together with the first governor-general; Rio de Janeiro became the capital only in 1763."
+    }
+  },
+  {
+    "id": "q-lateinamerika-68",
+    "epochId": "lateinamerika",
+    "difficulty": 2,
+    "answer": 2,
+    "de": {
+      "question": "In welchem Jahr wurde Mexiko von Spanien unabhängig?",
+      "choices": [
+        "1804",
+        "1810",
+        "1821",
+        "1848"
+      ],
+      "explanation": "Elf Jahre nach Hidalgos Aufruf löste sich Neuspanien 1821 als Mexiko von Spanien."
+    },
+    "en": {
+      "question": "In which year did Mexico become independent from Spain?",
+      "choices": [
+        "1804",
+        "1810",
+        "1821",
+        "1848"
+      ],
+      "explanation": "Eleven years after Hidalgo's call to arms, New Spain broke away from Spain as Mexico in 1821."
+    }
+  },
+  {
+    "id": "q-lateinamerika-69",
+    "epochId": "lateinamerika",
+    "difficulty": 2,
+    "answer": 1,
+    "de": {
+      "question": "Die Aufnahme welchen Gebiets in die USA führte 1846 zum Krieg zwischen den USA und Mexiko?",
+      "choices": [
+        "Kalifornien",
+        "Texas",
+        "Florida",
+        "Louisiana"
+      ],
+      "explanation": "Die USA hatten 1845 das von Mexiko abgefallene Texas aufgenommen; der Streit um die Grenze führte 1846 zum Krieg."
+    },
+    "en": {
+      "question": "The annexation of which territory by the United States led to war with Mexico in 1846?",
+      "choices": [
+        "California",
+        "Texas",
+        "Florida",
+        "Louisiana"
+      ],
+      "explanation": "In 1845 the United States annexed Texas, which had broken away from Mexico; the border dispute led to war in 1846."
+    }
+  },
+  {
+    "id": "q-lateinamerika-70",
+    "epochId": "lateinamerika",
+    "difficulty": 2,
+    "answer": 0,
+    "de": {
+      "question": "Was geschah 1867 mit Maximilian, dem Kaiser von Mexiko?",
+      "choices": [
+        "Er wurde von den Republikanern hingerichtet",
+        "Er kehrte als Kaiser nach Österreich zurück",
+        "Er floh nach Brasilien",
+        "Er wurde Präsident Mexikos"
+      ],
+      "explanation": "Nach dem Abzug der französischen Truppen wurde Maximilian gefangen genommen und 1867 in Querétaro erschossen."
+    },
+    "en": {
+      "question": "What happened to Maximilian, Emperor of Mexico, in 1867?",
+      "choices": [
+        "He was executed by the republicans",
+        "He returned to Austria as emperor",
+        "He fled to Brazil",
+        "He became president of Mexico"
+      ],
+      "explanation": "After the French troops withdrew, Maximilian was captured and shot at Querétaro in 1867."
+    }
+  },
+  {
+    "id": "q-lateinamerika-71",
+    "epochId": "lateinamerika",
+    "difficulty": 2,
+    "answer": 3,
+    "de": {
+      "question": "Über welche spanische Stadt lief im 16. Jahrhundert der gesamte Handel mit Amerika, kontrolliert von der Casa de Contratación?",
+      "choices": [
+        "Barcelona",
+        "Madrid",
+        "Valencia",
+        "Sevilla"
+      ],
+      "explanation": "Die 1503 gegründete Casa de Contratación in Sevilla überwachte Schiffe, Waren und Auswanderer nach Amerika."
+    },
+    "en": {
+      "question": "Through which Spanish city did all trade with the Americas pass in the 16th century, controlled by the Casa de Contratación?",
+      "choices": [
+        "Barcelona",
+        "Madrid",
+        "Valencia",
+        "Seville"
+      ],
+      "explanation": "The Casa de Contratación, founded in Seville in 1503, supervised ships, goods and emigrants bound for the Americas."
+    }
+  },
+  {
+    "id": "q-lateinamerika-72",
+    "epochId": "lateinamerika",
+    "difficulty": 3,
+    "answer": 2,
+    "de": {
+      "question": "Welcher Seefahrer und Mönch fand 1565 die Rückroute von den Philippinen über den Pazifik nach Amerika?",
+      "choices": [
+        "Ferdinand Magellan",
+        "Juan Sebastián Elcano",
+        "Andrés de Urdaneta",
+        "Vasco Núñez de Balboa"
+      ],
+      "explanation": "Urdaneta segelte 1565 weit nach Norden und nutzte die Westwinde; so wurde die Manila-Galeone erst möglich."
+    },
+    "en": {
+      "question": "Which navigator and friar found the return route from the Philippines across the Pacific to the Americas in 1565?",
+      "choices": [
+        "Ferdinand Magellan",
+        "Juan Sebastián Elcano",
+        "Andrés de Urdaneta",
+        "Vasco Núñez de Balboa"
+      ],
+      "explanation": "In 1565 Urdaneta sailed far north to catch the westerlies, which made the Manila galleon route possible."
+    }
+  },
+  {
+    "id": "q-lateinamerika-73",
+    "epochId": "lateinamerika",
+    "difficulty": 3,
+    "answer": 1,
+    "de": {
+      "question": "In welchen Städten gründete die spanische Krone 1551 die ersten Universitäten auf dem amerikanischen Festland?",
+      "choices": [
+        "Cusco und Quito",
+        "Lima und Mexiko-Stadt",
+        "Bogotá und Havanna",
+        "Buenos Aires und Santiago"
+      ],
+      "explanation": "Die Krone gründete 1551 Universitäten in Lima und Mexiko-Stadt, den Hauptstädten der beiden Vizekönigreiche."
+    },
+    "en": {
+      "question": "In which cities did the Spanish Crown found the first universities on the American mainland in 1551?",
+      "choices": [
+        "Cusco and Quito",
+        "Lima and Mexico City",
+        "Bogotá and Havana",
+        "Buenos Aires and Santiago"
+      ],
+      "explanation": "In 1551 the Crown founded universities in Lima and Mexico City, the capitals of its two viceroyalties."
+    }
+  },
+  {
+    "id": "q-lateinamerika-74",
+    "epochId": "lateinamerika",
+    "difficulty": 3,
+    "answer": 0,
+    "de": {
+      "question": "Wer rechtfertigte in der Disputation von Valladolid 1550/51 gegen Las Casas die Eroberung Amerikas?",
+      "choices": [
+        "Juan Ginés de Sepúlveda",
+        "Francisco de Vitoria",
+        "Antonio de Mendoza",
+        "Bernardino de Sahagún"
+      ],
+      "explanation": "Der Gelehrte Juan Ginés de Sepúlveda vertrat die Gegenposition zu Bartolomé de Las Casas."
+    },
+    "en": {
+      "question": "Who defended the conquest of the Americas against Las Casas at the Valladolid debate of 1550–51?",
+      "choices": [
+        "Juan Ginés de Sepúlveda",
+        "Francisco de Vitoria",
+        "Antonio de Mendoza",
+        "Bernardino de Sahagún"
+      ],
+      "explanation": "The scholar Juan Ginés de Sepúlveda argued the opposing position to Bartolomé de Las Casas."
+    }
+  },
+  {
+    "id": "q-lateinamerika-75",
+    "epochId": "lateinamerika",
+    "difficulty": 3,
+    "answer": 3,
+    "de": {
+      "question": "Wie heißen die ersten Vorschriften, mit denen die spanische Krone 1512 das Leben der Indigenen in der Encomienda regeln wollte?",
+      "choices": [
+        "Neue Gesetze",
+        "Gesetze von Toro",
+        "Edikt von Granada",
+        "Gesetze von Burgos"
+      ],
+      "explanation": "Nach der Kritik der Dominikaner erließ die Krone 1512 die Gesetze von Burgos; 1542 folgten die Neuen Gesetze."
+    },
+    "en": {
+      "question": "What were the first regulations called with which the Spanish Crown tried to govern the lives of Indigenous people in the encomienda in 1512?",
+      "choices": [
+        "The New Laws",
+        "The Laws of Toro",
+        "The Edict of Granada",
+        "The Laws of Burgos"
+      ],
+      "explanation": "After criticism from the Dominicans, the Crown issued the Laws of Burgos in 1512; the New Laws followed in 1542."
+    }
+  },
+  {
+    "id": "q-lateinamerika-76",
+    "epochId": "lateinamerika",
+    "difficulty": 3,
+    "answer": 2,
+    "de": {
+      "question": "Gegen welchen Bruder hatte Atahualpa kurz vor der Ankunft der Spanier einen Bürgerkrieg um die Inkaherrschaft geführt?",
+      "choices": [
+        "Manco Inca",
+        "Pachacútec",
+        "Huáscar",
+        "Túpac Yupanqui"
+      ],
+      "explanation": "Atahualpa hatte seinen Halbbruder Huáscar besiegt; das durch den Krieg geschwächte Reich erleichterte Pizarros Eroberung."
+    },
+    "en": {
+      "question": "Against which brother had Atahualpa fought a civil war for the Inca throne shortly before the Spaniards arrived?",
+      "choices": [
+        "Manco Inca",
+        "Pachacuti",
+        "Huáscar",
+        "Túpac Yupanqui"
+      ],
+      "explanation": "Atahualpa had defeated his half-brother Huáscar; the war-weakened empire made Pizarro's conquest easier."
+    }
+  },
+  {
+    "id": "q-lateinamerika-77",
+    "epochId": "lateinamerika",
+    "difficulty": 3,
+    "answer": 1,
+    "de": {
+      "question": "Bei welchem Ort schlug José de San Martín 1817 nach der Überquerung der Anden die spanischen Truppen?",
+      "choices": [
+        "Boyacá",
+        "Chacabuco",
+        "Ayacucho",
+        "Carabobo"
+      ],
+      "explanation": "Kurz nach dem Marsch über die Anden siegte die Andenarmee im Februar 1817 bei Chacabuco in Chile."
+    },
+    "en": {
+      "question": "Where did José de San Martín defeat the Spanish forces in 1817 after crossing the Andes?",
+      "choices": [
+        "Boyacá",
+        "Chacabuco",
+        "Ayacucho",
+        "Carabobo"
+      ],
+      "explanation": "Shortly after the march over the Andes, the Army of the Andes won at Chacabuco in Chile in February 1817."
+    }
+  },
+  {
+    "id": "q-lateinamerika-78",
+    "epochId": "lateinamerika",
+    "difficulty": 3,
+    "answer": 0,
+    "de": {
+      "question": "Mit welchem Sieg 1819 sicherte Simón Bolívar die Unabhängigkeit des heutigen Kolumbien?",
+      "choices": [
+        "Schlacht von Boyacá",
+        "Schlacht von Chacabuco",
+        "Schlacht von Maipú",
+        "Schlacht von Pichincha"
+      ],
+      "explanation": "Nach dem Zug über die Anden besiegte Bolívar die Spanier 1819 bei Boyacá und zog in Bogotá ein."
+    },
+    "en": {
+      "question": "With which victory in 1819 did Simón Bolívar secure the independence of present-day Colombia?",
+      "choices": [
+        "The Battle of Boyacá",
+        "The Battle of Chacabuco",
+        "The Battle of Maipú",
+        "The Battle of Pichincha"
+      ],
+      "explanation": "After crossing the Andes, Bolívar defeated the Spaniards at Boyacá in 1819 and entered Bogotá."
+    }
+  },
+  {
+    "id": "q-lateinamerika-79",
+    "epochId": "lateinamerika",
+    "difficulty": 3,
+    "answer": 3,
+    "de": {
+      "question": "Wie heißt der erste kubanische Unabhängigkeitskrieg gegen Spanien von 1868 bis 1878?",
+      "choices": [
+        "Salpeterkrieg",
+        "Kastenkrieg",
+        "Tausend-Tage-Krieg",
+        "Zehnjähriger Krieg"
+      ],
+      "explanation": "Kubanische Pflanzer und Freigelassene kämpften zehn Jahre gegen die spanische Herrschaft, jedoch ohne Sieg."
+    },
+    "en": {
+      "question": "What is the name of Cuba's first war of independence against Spain, from 1868 to 1878?",
+      "choices": [
+        "The War of the Pacific",
+        "The Caste War",
+        "The Thousand Days' War",
+        "The Ten Years' War"
+      ],
+      "explanation": "Cuban planters and freed people fought Spanish rule for ten years, but without victory."
+    }
+  },
+  {
+    "id": "q-lateinamerika-80",
+    "epochId": "lateinamerika",
+    "difficulty": 3,
+    "answer": 2,
+    "de": {
+      "question": "Wer rief 1910 zum Aufstand gegen Porfirio Díaz auf und löste damit die Mexikanische Revolution aus?",
+      "choices": [
+        "Benito Juárez",
+        "Agustín de Iturbide",
+        "Francisco Madero",
+        "Antonio López de Santa Anna"
+      ],
+      "explanation": "Francisco Madero forderte freie Wahlen und rief nach seiner Flucht 1910 zum bewaffneten Aufstand auf."
+    },
+    "en": {
+      "question": "Who called for an uprising against Porfirio Díaz in 1910 and thereby started the Mexican Revolution?",
+      "choices": [
+        "Benito Juárez",
+        "Agustín de Iturbide",
+        "Francisco Madero",
+        "Antonio López de Santa Anna"
+      ],
+      "explanation": "Francisco Madero demanded free elections and, after fleeing, called for armed revolt in 1910."
+    }
+  }
+]

@@ -1,5 +1,7 @@
 import { DB } from './data.js';
-import { isBookmarked, toggleBookmark } from './store.js';
+import { isBookmarked, toggleBookmark, getQuizProgress } from './store.js';
+import { starsFor } from './progress.js';
+import { epochImage } from './images.js';
 import { t, plural, getLocale } from './i18n.js';
 
 export function esc(s) {
@@ -84,13 +86,28 @@ export function epochTile(e, index) {
   const n = DB.eventsByEpoch.get(e.id)?.length ?? 0;
   const p = DB.personsByEpoch.get(e.id)?.length ?? 0;
   return `
-    <a class="card card-link epoch-tile" href="#/epoche/${e.id}" style="--epoch-color:${e.color}">
+    <a class="card card-link epoch-tile${epochImage(e.id) ? ' has-img' : ''}" href="#/epoche/${e.id}" style="--epoch-color:${e.color}">
+      ${epochImage(e.id) ? `<span class="epoch-img" style="background-image:url('${epochImage(e.id)}')" aria-hidden="true"></span>` : ''}
       <span class="epoch-num" aria-hidden="true">${index ?? e.order}</span>
       <div class="epoch-range">${esc(epochRange(e))}</div>
       <h3>${esc(e.title)}</h3>
       <p class="muted">${esc(e.summary)}</p>
-      <div class="tile-meta"><span>${plural(n, 'unit.event')}</span><span>${plural(p, 'unit.person')}</span></div>
+      <div class="tile-meta"><span>${plural(n, 'unit.event')}</span><span>${plural(p, 'unit.person')}</span>${starsSpan(starsFor(getQuizProgress()[e.id]))}</div>
     </a>`;
+}
+
+// ★★☆ – Sterne je Epoche aus dem Quiz (50 % / 80 % / alles richtig).
+export function starsSpan(n) {
+  return `<span class="stars" aria-label="${esc(t('stars.label', { n }))}">${'★'.repeat(n)}<span class="stars-off">${'★'.repeat(3 - n)}</span></span>`;
+}
+
+// Kleine Bildkarte für die Zeitreise auf der Startseite.
+export function epochCard(e) {
+  const img = epochImage(e.id);
+  return `<a class="epoch-card${img ? ' has-img' : ''}" href="#/epoche/${e.id}" style="--epoch-color:${e.color}${img ? `;background-image:url('${img}')` : ''}">
+    <span class="epoch-card-body"><span class="epoch-range">${esc(epochRange(e))}</span>
+    <span class="title">${esc(e.title)}</span>${starsSpan(starsFor(getQuizProgress()[e.id]))}</span>
+  </a>`;
 }
 
 export function themeTile(th) {

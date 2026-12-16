@@ -1,0 +1,730 @@
+[
+  {
+    "id": "q-ozeanien-pazifik-53",
+    "epochId": "ozeanien-pazifik",
+    "difficulty": 1,
+    "answer": 2,
+    "de": {
+      "question": "Unter welchem Namen ist Rapa Nui in Europa vor allem bekannt?",
+      "choices": [
+        "Weihnachtsinsel",
+        "Pfingstinsel",
+        "Osterinsel",
+        "Neujahrsinsel"
+      ],
+      "explanation": "Der Niederländer Jacob Roggeveen erreichte die Insel am Ostersonntag 1722 und nannte sie Osterinsel."
+    },
+    "en": {
+      "question": "By what name is Rapa Nui mainly known in Europe?",
+      "choices": [
+        "Christmas Island",
+        "Pentecost Island",
+        "Easter Island",
+        "New Year Island"
+      ],
+      "explanation": "The Dutchman Jacob Roggeveen reached the island on Easter Sunday 1722 and named it Easter Island."
+    }
+  },
+  {
+    "id": "q-ozeanien-pazifik-54",
+    "epochId": "ozeanien-pazifik",
+    "difficulty": 1,
+    "answer": 0,
+    "de": {
+      "question": "In welchem heutigen Land sind die Māori die indigene Bevölkerung?",
+      "choices": [
+        "Neuseeland",
+        "Australien",
+        "Indonesien",
+        "Chile"
+      ],
+      "explanation": "Die Māori stammen von ostpolynesischen Seefahrern ab, die Neuseeland um 1250 besiedelten."
+    },
+    "en": {
+      "question": "In which present-day country are the Māori the Indigenous people?",
+      "choices": [
+        "New Zealand",
+        "Australia",
+        "Indonesia",
+        "Chile"
+      ],
+      "explanation": "The Māori descend from East Polynesian seafarers who settled New Zealand around 1250."
+    }
+  },
+  {
+    "id": "q-ozeanien-pazifik-55",
+    "epochId": "ozeanien-pazifik",
+    "difficulty": 1,
+    "answer": 3,
+    "de": {
+      "question": "Mit welchen Booten überquerten die polynesischen Seefahrer weite Meeresstrecken?",
+      "choices": [
+        "Mit Galeeren",
+        "Mit Dampfschiffen",
+        "Mit Flößen aus Schilf",
+        "Mit Auslegerkanus"
+      ],
+      "explanation": "Auslegerkanus und große Doppelrumpfkanus waren stabil genug für lange Fahrten über den offenen Ozean."
+    },
+    "en": {
+      "question": "In which boats did Polynesian seafarers cross long stretches of ocean?",
+      "choices": [
+        "Galleys",
+        "Steamships",
+        "Reed rafts",
+        "Outrigger canoes"
+      ],
+      "explanation": "Outrigger canoes and large double-hulled canoes were stable enough for long voyages across the open ocean."
+    }
+  },
+  {
+    "id": "q-ozeanien-pazifik-56",
+    "epochId": "ozeanien-pazifik",
+    "difficulty": 1,
+    "answer": 1,
+    "de": {
+      "question": "Wie werden die Ureinwohner des australischen Festlands meist genannt?",
+      "choices": [
+        "Inuit",
+        "Aborigines",
+        "Māori",
+        "Ainu"
+      ],
+      "explanation": "Die Aborigines leben seit Zehntausenden von Jahren in Australien."
+    },
+    "en": {
+      "question": "What are the Indigenous people of mainland Australia usually called?",
+      "choices": [
+        "Inuit",
+        "Aboriginal Australians",
+        "Māori",
+        "Ainu"
+      ],
+      "explanation": "Aboriginal Australians have lived in Australia for tens of thousands of years."
+    }
+  },
+  {
+    "id": "q-ozeanien-pazifik-57",
+    "epochId": "ozeanien-pazifik",
+    "difficulty": 1,
+    "answer": 2,
+    "de": {
+      "question": "Für welches Land unternahm James Cook seine Pazifikreisen?",
+      "choices": [
+        "Frankreich",
+        "Spanien",
+        "Großbritannien",
+        "die Niederlande"
+      ],
+      "explanation": "James Cook war Kapitän der britischen Marine und segelte im Auftrag Großbritanniens."
+    },
+    "en": {
+      "question": "For which country did James Cook make his Pacific voyages?",
+      "choices": [
+        "France",
+        "Spain",
+        "Great Britain",
+        "the Netherlands"
+      ],
+      "explanation": "James Cook was a captain in the British navy and sailed on behalf of Great Britain."
+    }
+  },
+  {
+    "id": "q-ozeanien-pazifik-58",
+    "epochId": "ozeanien-pazifik",
+    "difficulty": 1,
+    "answer": 0,
+    "de": {
+      "question": "Woran orientierten sich polynesische Seefahrer ohne Kompass?",
+      "choices": [
+        "An Sternen, Wellen und Vögeln",
+        "An Leuchttürmen an den Küsten",
+        "An gedruckten Seekarten",
+        "An Funksignalen"
+      ],
+      "explanation": "Polynesische Navigatoren lasen den Sternenhimmel, die Dünung des Meeres und den Flug von Seevögeln."
+    },
+    "en": {
+      "question": "What did Polynesian seafarers use to find their way without a compass?",
+      "choices": [
+        "Stars, waves and birds",
+        "Lighthouses on the coasts",
+        "Printed nautical charts",
+        "Radio signals"
+      ],
+      "explanation": "Polynesian navigators read the night sky, the ocean swells and the flight of seabirds."
+    }
+  },
+  {
+    "id": "q-ozeanien-pazifik-59",
+    "epochId": "ozeanien-pazifik",
+    "difficulty": 1,
+    "answer": 3,
+    "de": {
+      "question": "Wie heißt der bekannte rhythmische Tanz der Māori mit Rufen und Stampfen?",
+      "choices": [
+        "Hula",
+        "Tango",
+        "Samba",
+        "Haka"
+      ],
+      "explanation": "Der Haka ist ein traditioneller Tanz der Māori, der etwa zur Begrüßung oder vor einem Kampf aufgeführt wurde."
+    },
+    "en": {
+      "question": "What is the well-known rhythmic Māori dance with chanting and stamping called?",
+      "choices": [
+        "Hula",
+        "Tango",
+        "Samba",
+        "Haka"
+      ],
+      "explanation": "The haka is a traditional Māori dance performed, for example, to welcome guests or before a battle."
+    }
+  },
+  {
+    "id": "q-ozeanien-pazifik-60",
+    "epochId": "ozeanien-pazifik",
+    "difficulty": 1,
+    "answer": 1,
+    "de": {
+      "question": "Wie heißt Neuseeland in der Sprache der Māori?",
+      "choices": [
+        "Hawaiki",
+        "Aotearoa",
+        "Rapa Nui",
+        "Tahiti"
+      ],
+      "explanation": "Aotearoa wird meist als „Land der langen weißen Wolke“ übersetzt."
+    },
+    "en": {
+      "question": "What is New Zealand called in the Māori language?",
+      "choices": [
+        "Hawaiki",
+        "Aotearoa",
+        "Rapa Nui",
+        "Tahiti"
+      ],
+      "explanation": "Aotearoa is usually translated as “land of the long white cloud.”"
+    }
+  },
+  {
+    "id": "q-ozeanien-pazifik-61",
+    "epochId": "ozeanien-pazifik",
+    "difficulty": 1,
+    "answer": 2,
+    "de": {
+      "question": "In wessen Auftrag segelte der Portugiese Ferdinand Magellan?",
+      "choices": [
+        "Im Auftrag Portugals",
+        "Im Auftrag Englands",
+        "Im Auftrag Spaniens",
+        "Im Auftrag Venedigs"
+      ],
+      "explanation": "Magellan war Portugiese, leitete die Flotte aber im Dienst der spanischen Krone."
+    },
+    "en": {
+      "question": "On whose behalf did the Portuguese Ferdinand Magellan sail?",
+      "choices": [
+        "Portugal",
+        "England",
+        "Spain",
+        "Venice"
+      ],
+      "explanation": "Magellan was Portuguese, but he led the fleet in the service of the Spanish crown."
+    }
+  },
+  {
+    "id": "q-ozeanien-pazifik-62",
+    "epochId": "ozeanien-pazifik",
+    "difficulty": 2,
+    "answer": 1,
+    "de": {
+      "question": "Wie viele Kolonien schlossen sich 1901 zum Australischen Bund zusammen?",
+      "choices": [
+        "Vier",
+        "Sechs",
+        "Acht",
+        "Zehn"
+      ],
+      "explanation": "Die sechs Kolonien New South Wales, Victoria, Queensland, South Australia, Western Australia und Tasmanien wurden zu Bundesstaaten."
+    },
+    "en": {
+      "question": "How many colonies joined together in 1901 to form the Commonwealth of Australia?",
+      "choices": [
+        "Four",
+        "Six",
+        "Eight",
+        "Ten"
+      ],
+      "explanation": "The six colonies of New South Wales, Victoria, Queensland, South Australia, Western Australia and Tasmania became states."
+    }
+  },
+  {
+    "id": "q-ozeanien-pazifik-63",
+    "epochId": "ozeanien-pazifik",
+    "difficulty": 2,
+    "answer": 3,
+    "de": {
+      "question": "Womit gelang es Kamehameha I., seine Rivalen auf Hawaiʻi zu unterwerfen?",
+      "choices": [
+        "Mit Hilfe der spanischen Flotte",
+        "Durch eine Heirat mit einer britischen Prinzessin",
+        "Durch Kauf der Inseln",
+        "Mit europäischen Waffen und Beratern"
+      ],
+      "explanation": "Kamehameha nutzte europäische Feuerwaffen und Berater, um die Inseln zu einem Königreich zu vereinen."
+    },
+    "en": {
+      "question": "How did Kamehameha I manage to subdue his rivals on Hawaiʻi?",
+      "choices": [
+        "With help from the Spanish fleet",
+        "By marrying a British princess",
+        "By buying the islands",
+        "With European weapons and advisers"
+      ],
+      "explanation": "Kamehameha used European firearms and advisers to unite the islands into a kingdom."
+    }
+  },
+  {
+    "id": "q-ozeanien-pazifik-64",
+    "epochId": "ozeanien-pazifik",
+    "difficulty": 2,
+    "answer": 0,
+    "de": {
+      "question": "Welche drei Inseln oder Inselgruppen bilden die Ecken des Polynesischen Dreiecks?",
+      "choices": [
+        "Hawaiʻi, Neuseeland und Rapa Nui",
+        "Fidschi, Tonga und Samoa",
+        "Tahiti, Guam und Tasmanien",
+        "Neuguinea, Hawaiʻi und Neukaledonien"
+      ],
+      "explanation": "Das Polynesische Dreieck reicht von Hawaiʻi im Norden über Rapa Nui im Osten bis Neuseeland im Südwesten."
+    },
+    "en": {
+      "question": "Which three islands or island groups form the corners of the Polynesian Triangle?",
+      "choices": [
+        "Hawaiʻi, New Zealand and Rapa Nui",
+        "Fiji, Tonga and Samoa",
+        "Tahiti, Guam and Tasmania",
+        "New Guinea, Hawaiʻi and New Caledonia"
+      ],
+      "explanation": "The Polynesian Triangle stretches from Hawaiʻi in the north via Rapa Nui in the east to New Zealand in the southwest."
+    }
+  },
+  {
+    "id": "q-ozeanien-pazifik-65",
+    "epochId": "ozeanien-pazifik",
+    "difficulty": 2,
+    "answer": 2,
+    "de": {
+      "question": "Wo kam James Cook 1779 ums Leben?",
+      "choices": [
+        "Auf Tahiti",
+        "In Neuseeland",
+        "Auf Hawaiʻi",
+        "In Australien"
+      ],
+      "explanation": "Cook wurde 1779 in der Kealakekua-Bucht auf Hawaiʻi bei einem Streit mit Einheimischen getötet."
+    },
+    "en": {
+      "question": "Where did James Cook lose his life in 1779?",
+      "choices": [
+        "On Tahiti",
+        "In New Zealand",
+        "On Hawaiʻi",
+        "In Australia"
+      ],
+      "explanation": "Cook was killed in 1779 at Kealakekua Bay on Hawaiʻi during a clash with local people."
+    }
+  },
+  {
+    "id": "q-ozeanien-pazifik-66",
+    "epochId": "ozeanien-pazifik",
+    "difficulty": 2,
+    "answer": 1,
+    "de": {
+      "question": "In welchem heutigen Land starb Ferdinand Magellan 1521?",
+      "choices": [
+        "In Indonesien",
+        "Auf den Philippinen",
+        "In Japan",
+        "In Chile"
+      ],
+      "explanation": "Magellan fiel 1521 auf der Insel Mactan auf den Philippinen; seine Mannschaft setzte die Reise fort."
+    },
+    "en": {
+      "question": "In which present-day country did Ferdinand Magellan die in 1521?",
+      "choices": [
+        "Indonesia",
+        "The Philippines",
+        "Japan",
+        "Chile"
+      ],
+      "explanation": "Magellan was killed in 1521 on the island of Mactan in the Philippines; his crew continued the voyage."
+    }
+  },
+  {
+    "id": "q-ozeanien-pazifik-67",
+    "epochId": "ozeanien-pazifik",
+    "difficulty": 2,
+    "answer": 3,
+    "de": {
+      "question": "Was gelang König George Tupou I. für Tonga?",
+      "choices": [
+        "Er verkaufte Tonga an Großbritannien",
+        "Er machte Tonga zu einer Kolonie Frankreichs",
+        "Er gründete die Stadt Sydney",
+        "Er bewahrte Tonga vor der Kolonisierung"
+      ],
+      "explanation": "George Tupou I. einte Tonga und festigte es als eigenständige Monarchie, die nie Kolonie wurde."
+    },
+    "en": {
+      "question": "What did King George Tupou I achieve for Tonga?",
+      "choices": [
+        "He sold Tonga to Britain",
+        "He made Tonga a French colony",
+        "He founded the city of Sydney",
+        "He kept Tonga from being colonized"
+      ],
+      "explanation": "George Tupou I united Tonga and secured it as an independent monarchy that never became a colony."
+    }
+  },
+  {
+    "id": "q-ozeanien-pazifik-68",
+    "epochId": "ozeanien-pazifik",
+    "difficulty": 2,
+    "answer": 0,
+    "de": {
+      "question": "Worum kämpften Māori-Stämme in den Neuseelandkriegen ab 1845 vor allem?",
+      "choices": [
+        "Um Land und Selbstbestimmung",
+        "Um Goldminen",
+        "Um die Vorherrschaft auf Hawaiʻi",
+        "Um den Walfang vor Australien"
+      ],
+      "explanation": "In den Neuseelandkriegen verteidigten Māori ihr Land und ihre Selbstbestimmung gegen britische Truppen."
+    },
+    "en": {
+      "question": "What did Māori tribes mainly fight for in the New Zealand Wars from 1845 onward?",
+      "choices": [
+        "Land and self-determination",
+        "Gold mines",
+        "Dominance over Hawaiʻi",
+        "Whaling off Australia"
+      ],
+      "explanation": "In the New Zealand Wars, Māori defended their land and self-determination against British troops."
+    }
+  },
+  {
+    "id": "q-ozeanien-pazifik-69",
+    "epochId": "ozeanien-pazifik",
+    "difficulty": 2,
+    "answer": 2,
+    "de": {
+      "question": "Welches Ziel verfolgte die 1858 gegründete Māori-Königsbewegung?",
+      "choices": [
+        "Den Anschluss an Australien",
+        "Die Einführung des Christentums",
+        "Weitere Landverkäufe an die Kolonisten zu stoppen",
+        "Den Bau einer Eisenbahn"
+      ],
+      "explanation": "Die Stämme wählten einen gemeinsamen König, um den Verkauf ihres Landes an Siedler aufzuhalten."
+    },
+    "en": {
+      "question": "What was the goal of the Māori King Movement founded in 1858?",
+      "choices": [
+        "Joining Australia",
+        "Introducing Christianity",
+        "Stopping further land sales to colonists",
+        "Building a railroad"
+      ],
+      "explanation": "The tribes chose a common king in order to halt the sale of their land to settlers."
+    }
+  },
+  {
+    "id": "q-ozeanien-pazifik-70",
+    "epochId": "ozeanien-pazifik",
+    "difficulty": 2,
+    "answer": 1,
+    "de": {
+      "question": "Aus wie vielen Schiffen bestand die First Fleet, die 1788 Australien erreichte?",
+      "choices": [
+        "Aus drei",
+        "Aus elf",
+        "Aus dreißig",
+        "Aus hundert"
+      ],
+      "explanation": "Die First Fleet umfasste elf Schiffe mit Sträflingen, Soldaten und Beamten."
+    },
+    "en": {
+      "question": "How many ships made up the First Fleet that reached Australia in 1788?",
+      "choices": [
+        "Three",
+        "Eleven",
+        "Thirty",
+        "One hundred"
+      ],
+      "explanation": "The First Fleet consisted of eleven ships carrying convicts, soldiers and officials."
+    }
+  },
+  {
+    "id": "q-ozeanien-pazifik-71",
+    "epochId": "ozeanien-pazifik",
+    "difficulty": 2,
+    "answer": 3,
+    "de": {
+      "question": "Welches Land führte 1893 als erstes landesweit das Wahlrecht für Frauen ein?",
+      "choices": [
+        "Großbritannien",
+        "Australien",
+        "Die USA",
+        "Neuseeland"
+      ],
+      "explanation": "In Neuseeland durften Frauen 1893 als erste landesweit an Parlamentswahlen teilnehmen."
+    },
+    "en": {
+      "question": "Which country was the first to introduce nationwide voting rights for women in 1893?",
+      "choices": [
+        "Great Britain",
+        "Australia",
+        "The United States",
+        "New Zealand"
+      ],
+      "explanation": "In 1893, women in New Zealand became the first to vote in nationwide parliamentary elections."
+    }
+  },
+  {
+    "id": "q-ozeanien-pazifik-72",
+    "epochId": "ozeanien-pazifik",
+    "difficulty": 3,
+    "answer": 0,
+    "de": {
+      "question": "Wie hieß das Schiff, mit dem James Cook seine erste Pazifikreise unternahm?",
+      "choices": [
+        "Endeavour",
+        "Bounty",
+        "Victoria",
+        "Mayflower"
+      ],
+      "explanation": "Cook segelte von 1768 bis 1771 mit der HMS Endeavour um die Welt."
+    },
+    "en": {
+      "question": "What was the name of the ship on which James Cook made his first Pacific voyage?",
+      "choices": [
+        "Endeavour",
+        "Bounty",
+        "Victoria",
+        "Mayflower"
+      ],
+      "explanation": "Cook sailed around the world on HMS Endeavour from 1768 to 1771."
+    }
+  },
+  {
+    "id": "q-ozeanien-pazifik-73",
+    "epochId": "ozeanien-pazifik",
+    "difficulty": 3,
+    "answer": 2,
+    "de": {
+      "question": "Was sollte James Cook auf seiner ersten Reise 1769 auf Tahiti beobachten?",
+      "choices": [
+        "Eine Sonnenfinsternis",
+        "Den Halleyschen Kometen",
+        "Den Durchgang der Venus vor der Sonne",
+        "Einen Vulkanausbruch"
+      ],
+      "explanation": "Auf Tahiti beobachtete Cooks Mannschaft 1769 den Venustransit, um die Entfernung zur Sonne zu berechnen."
+    },
+    "en": {
+      "question": "What was James Cook supposed to observe on Tahiti during his first voyage in 1769?",
+      "choices": [
+        "A solar eclipse",
+        "Halley's Comet",
+        "The transit of Venus across the Sun",
+        "A volcanic eruption"
+      ],
+      "explanation": "On Tahiti in 1769, Cook's crew observed the transit of Venus to help calculate the distance to the Sun."
+    }
+  },
+  {
+    "id": "q-ozeanien-pazifik-74",
+    "epochId": "ozeanien-pazifik",
+    "difficulty": 3,
+    "answer": 3,
+    "de": {
+      "question": "Welche Inselgruppe erreichte Abel Tasman 1643 als erster bekannter Europäer?",
+      "choices": [
+        "Hawaiʻi",
+        "Samoa",
+        "Neukaledonien",
+        "Fidschi"
+      ],
+      "explanation": "Nach Tasmanien und Neuseeland sichtete Tasman 1643 auch die Fidschi-Inseln."
+    },
+    "en": {
+      "question": "Which island group did Abel Tasman reach in 1643 as the first known European?",
+      "choices": [
+        "Hawaiʻi",
+        "Samoa",
+        "New Caledonia",
+        "Fiji"
+      ],
+      "explanation": "After Tasmania and New Zealand, Tasman also sighted the Fiji Islands in 1643."
+    }
+  },
+  {
+    "id": "q-ozeanien-pazifik-75",
+    "epochId": "ozeanien-pazifik",
+    "difficulty": 3,
+    "answer": 1,
+    "de": {
+      "question": "Womit belegte der Navigator Tupaia das geografische Wissen der Polynesier?",
+      "choices": [
+        "Mit einem Kompass aus Muscheln",
+        "Mit einer Karte zahlreicher pazifischer Inseln",
+        "Mit einem Logbuch in lateinischer Schrift",
+        "Mit einem Globus aus Holz"
+      ],
+      "explanation": "Tupaia zeichnete für Cook eine Karte mit vielen Inseln, die die Polynesier ohne Schrift kannten."
+    },
+    "en": {
+      "question": "How did the navigator Tupaia demonstrate the geographic knowledge of the Polynesians?",
+      "choices": [
+        "With a compass made of shells",
+        "With a map of many Pacific islands",
+        "With a logbook in Latin script",
+        "With a wooden globe"
+      ],
+      "explanation": "Tupaia drew a map for Cook showing many islands that Polynesians knew without writing."
+    }
+  },
+  {
+    "id": "q-ozeanien-pazifik-76",
+    "epochId": "ozeanien-pazifik",
+    "difficulty": 3,
+    "answer": 0,
+    "de": {
+      "question": "Wohin reiste Bennelong 1792 zusammen mit Arthur Phillip?",
+      "choices": [
+        "Nach England",
+        "Nach Neuseeland",
+        "Nach Indien",
+        "Nach Amerika"
+      ],
+      "explanation": "Bennelong begleitete Gouverneur Phillip 1792 nach England und kehrte später nach Sydney zurück."
+    },
+    "en": {
+      "question": "Where did Bennelong travel with Arthur Phillip in 1792?",
+      "choices": [
+        "To England",
+        "To New Zealand",
+        "To India",
+        "To America"
+      ],
+      "explanation": "Bennelong accompanied Governor Phillip to England in 1792 and later returned to Sydney."
+    }
+  },
+  {
+    "id": "q-ozeanien-pazifik-77",
+    "epochId": "ozeanien-pazifik",
+    "difficulty": 3,
+    "answer": 2,
+    "de": {
+      "question": "Auf welcher Insel liegt die Hafenstadt Makassar, deren Seeleute jedes Jahr nach Nordaustralien fuhren?",
+      "choices": [
+        "Java",
+        "Borneo",
+        "Sulawesi",
+        "Neuguinea"
+      ],
+      "explanation": "Makassar liegt auf Sulawesi im heutigen Indonesien."
+    },
+    "en": {
+      "question": "On which island is the port city of Makassar, whose sailors traveled to northern Australia every year?",
+      "choices": [
+        "Java",
+        "Borneo",
+        "Sulawesi",
+        "New Guinea"
+      ],
+      "explanation": "Makassar lies on Sulawesi in present-day Indonesia."
+    }
+  },
+  {
+    "id": "q-ozeanien-pazifik-78",
+    "epochId": "ozeanien-pazifik",
+    "difficulty": 3,
+    "answer": 1,
+    "de": {
+      "question": "Wie heißen die steinernen Plattformen, auf denen die Moai von Rapa Nui stehen?",
+      "choices": [
+        "Pā",
+        "Ahu",
+        "Marae",
+        "Heiau"
+      ],
+      "explanation": "Die Moai wurden auf zeremoniellen Steinplattformen, den Ahu, meist nahe der Küste aufgestellt."
+    },
+    "en": {
+      "question": "What are the stone platforms called on which the moai of Rapa Nui stand?",
+      "choices": [
+        "Pā",
+        "Ahu",
+        "Marae",
+        "Heiau"
+      ],
+      "explanation": "The moai were set up on ceremonial stone platforms called ahu, mostly near the coast."
+    }
+  },
+  {
+    "id": "q-ozeanien-pazifik-79",
+    "epochId": "ozeanien-pazifik",
+    "difficulty": 3,
+    "answer": 3,
+    "de": {
+      "question": "In welcher Stadt tagte das australische Bundesparlament ab 1901 vorläufig?",
+      "choices": [
+        "Sydney",
+        "Canberra",
+        "Perth",
+        "Melbourne"
+      ],
+      "explanation": "Bis zur Fertigstellung der neuen Hauptstadt Canberra tagte das Parlament von 1901 bis 1927 in Melbourne."
+    },
+    "en": {
+      "question": "In which city did the Australian federal parliament meet provisionally from 1901?",
+      "choices": [
+        "Sydney",
+        "Canberra",
+        "Perth",
+        "Melbourne"
+      ],
+      "explanation": "Until the new capital Canberra was ready, parliament met in Melbourne from 1901 to 1927."
+    }
+  },
+  {
+    "id": "q-ozeanien-pazifik-80",
+    "epochId": "ozeanien-pazifik",
+    "difficulty": 3,
+    "answer": 0,
+    "de": {
+      "question": "Auf welche Insel zogen sich die Meuterer der „Bounty“ zurück?",
+      "choices": [
+        "Pitcairn",
+        "Tahiti",
+        "Hawaiʻi",
+        "Tasmanien"
+      ],
+      "explanation": "Nach der Meuterei von 1789 ließen sich einige Meuterer mit Tahitiern auf der abgelegenen Insel Pitcairn nieder."
+    },
+    "en": {
+      "question": "To which island did the mutineers of the Bounty retreat?",
+      "choices": [
+        "Pitcairn",
+        "Tahiti",
+        "Hawaiʻi",
+        "Tasmania"
+      ],
+      "explanation": "After the mutiny of 1789, some of the mutineers settled with Tahitians on remote Pitcairn Island."
+    }
+  }
+]

@@ -196,8 +196,13 @@ function prepareInterstitial() {
 // Nach jedem Rundenende (Quiz, Duell, Tägliche Challenge, Spiele, Karten) aufrufen.
 // Die Anzeige ist vorgeladen und erscheint sofort, nicht erst Sekunden später über dem Ergebnis.
 // Danach fragt rundeBeendet() (review.js) höchstens, wenn keine Vollbildanzeige kam.
+// Weitere Aufgaben nach jedem Rundenende (z. B. Erfolge melden), registriert von app.js.
+const afterRound = [];
+export function onRoundFinished(fn) { afterRound.push(fn); }
+
 export function roundFinished() {
   rounds++;
+  for (const fn of afterRound) { try { fn(); } catch (e) { console.warn(e); } }
   const zeigt = !isAdFree() && ready && interstitialReady && rounds >= INTERSTITIAL_FIRST_ROUND
     && Date.now() - lastInterstitial >= INTERSTITIAL_GAP_MS;
   rundeBeendet(zeigt);

@@ -1,6 +1,8 @@
 import { DB, randomEvent } from '../data.js';
-import { esc, epochTile, themeTile, regionTile, formatRange, regionChip, epochChip, setTitle, sectionHead, progressBar } from '../ui.js';
-import { getQuizProgress, isInstallHintDismissed, dismissInstallHint, getDaily } from '../store.js';
+import { esc, epochCard, formatRange, regionChip, epochChip, setTitle, sectionHead } from '../ui.js';
+import { rankCard } from './achievements.js';
+import { startImage } from '../images.js';
+import { isInstallHintDismissed, dismissInstallHint, getDaily } from '../store.js';
 import { dateKey, currentStreak, playedToday, EMPTY_DAILY } from '../daily.js';
 import { t, plural } from '../i18n.js';
 import { AUF_WELLAPPS } from '../version.js';
@@ -12,11 +14,6 @@ export function render(el, params, ctx) {
   setTitle('');
   const ev = randomEvent();
   const epoch = ev ? DB.epochsById.get(ev.epochId) : null;
-  const progress = getQuizProgress();
-  const mastered = DB.epochs.filter((e) => {
-    const p = progress[e.id];
-    return p && p.total && p.best / p.total >= 0.8;
-  }).length;
 
   const daily = getDaily() || EMPTY_DAILY();
   const today = dateKey();
@@ -28,24 +25,22 @@ export function render(el, params, ctx) {
   const showIosHint = !window.wgIsNative && !AUF_WELLAPPS && isIOS && !standalone && !isInstallHintDismissed();
   const showAndroidHint = !AUF_WELLAPPS && !standalone && !isInstallHintDismissed() && window.wgInstall?.available();
 
+  const hero = startImage();
   el.innerHTML = `
-    <section class="intro">
-      <h1>${esc(t('app.name'))}</h1>
-      <p>${esc(t('home.intro'))}</p>
-      <div class="stats-row">
-        <div class="stat"><b>${DB.epochs.length}</b><span>${esc(t('unit.epoch.other'))}</span></div>
-        <div class="stat"><b>${DB.themes.length}</b><span>${esc(t('unit.theme.other'))}</span></div>
-        <div class="stat"><b>${DB.events.length}</b><span>${esc(t('unit.event.other'))}</span></div>
-        <div class="stat"><b>${DB.persons.length}</b><span>${esc(t('unit.person.other'))}</span></div>
-        <div class="stat"><b>${DB.glossary.length}</b><span>${esc(t('unit.term.other'))}</span></div>
-        <div class="stat"><b>${DB.quiz.length}</b><span>${esc(t('home.stat.quiz'))}</span></div>
-      </div>
-      <div class="btn-row">
-        <a class="btn btn-primary" href="#/epochen">${esc(t('home.cta.epochs'))}</a>
-        <a class="btn" href="#/zeitleiste">${esc(t('home.cta.timeline'))}</a>
-        <a class="btn" href="#/quiz">${esc(t('home.cta.quiz'))}</a>
+    <section class="home-hero${hero ? ' has-img' : ''}"${hero ? ` style="background-image:url('${hero}')"` : ''}>
+      <div class="home-hero-inner">
+        <h1>${esc(t('app.name'))}</h1>
+        <p>${esc(t('home.hero.sub'))}</p>
+        <a class="btn btn-primary btn-big" href="#/epochen">${esc(t('home.hero.cta'))}</a>
+        <div class="hero-links">
+          <a href="#/quiz">${esc(t('home.cta.quiz'))}</a>
+          <a href="#/zeitleiste">${esc(t('home.cta.timeline'))}</a>
+          <a href="#/spiel/wahr-falsch">${esc(t('tf.title'))}</a>
+        </div>
       </div>
     </section>
+
+    ${rankCard()}
 
     ${showIosHint ? `
     <section class="card install-hint" id="ios-hint">
@@ -69,7 +64,7 @@ export function render(el, params, ctx) {
       </div>
     </section>
 
-    <div class="two-col">
+    <div class="home-random">
       ${ev ? `
       <section class="card random-card" style="--epoch-color:${epoch?.color}">
         <div class="muted">${esc(t('home.random.kicker'))}</div>
@@ -78,31 +73,11 @@ export function render(el, params, ctx) {
         <p class="muted">${esc(ev.summary)}</p>
         <div class="btn-row" style="margin-bottom:0"><a class="btn btn-small" href="#/ereignis/${ev.id}">${esc(t('home.random.more'))}</a><button type="button" class="btn btn-small" id="random-again">${esc(t('home.random.again'))}</button></div>
       </section>` : ''}
-      <section class="card">
-        <div class="muted">${esc(t('home.progress.kicker'))}</div>
-        <h3>${esc(t('home.progress.title', { done: mastered, total: DB.epochs.length }))}</h3>
-        ${progressBar(DB.epochs.length ? (mastered / DB.epochs.length) * 100 : 0, t('home.progress.label'))}
-        <p class="muted" style="margin-top:8px">${esc(t('home.progress.hint'))}</p>
-        <a class="btn btn-small" href="#/quiz">${esc(t('home.progress.link'))}</a>
-      </section>
     </div>
 
     <section class="section">
       ${sectionHead(t('home.section.epochs'), null, `<a href="#/epochen">${esc(t('home.showall'))}</a>`)}
-      <p class="muted">${esc(t('home.epochs.note'))}</p>
-      <div class="card-grid">${DB.epochs.map((e, i) => epochTile(e, i + 1)).join('')}</div>
-    </section>
-
-    ${DB.themes.length ? `
-    <section class="section">
-      ${sectionHead(t('home.section.themes'), null, `<a href="#/themen">${esc(t('home.showall'))}</a>`)}
-      <p class="muted">${esc(t('home.themes.note'))}</p>
-      <div class="card-grid">${DB.themes.map(themeTile).join('')}</div>
-    </section>` : ''}
-
-    <section class="section">
-      ${sectionHead(t('home.section.regions'), null, `<a href="#/regionen">${esc(t('home.showall'))}</a>`)}
-      <div class="card-grid card-grid-compact">${DB.regions.map(regionTile).join('')}</div>
+      <div class="epoch-scroller">${DB.epochs.map(epochCard).join('')}</div>
     </section>
 
     <section class="section">

@@ -1,4 +1,5 @@
 import { DB, centuryKey, centuryLabel } from '../data.js';
+import { epochImage } from '../images.js';
 import { esc, epochRange, eventItem, personCard, termItem, bookmarkButton, regionChip, themeChip, tagChips, setTitle, backLink, sectionHead, bindAnchorScroll } from '../ui.js';
 import { render as notFound } from './notfound.js';
 import { getQuizProgress } from '../store.js';
@@ -54,7 +55,7 @@ export function render(el, { slug }) {
 
   el.innerHTML = `
     ${backLink('#/epochen', t('epoch.back'))}
-    <header class="hero" style="--epoch-color:${e.color}">
+    <header class="hero${epochImage(e.id) ? ' has-img' : ''}" style="--epoch-color:${e.color}${epochImage(e.id) ? `;--hero-img:url('${epochImage(e.id)}')` : ''}">
       <div class="hero-range">${esc(t('epoch.hero.position', { index: idx + 1, total: DB.epochs.length }))} · ${esc(epochRange(e))}</div>
       <h1>${esc(e.title)}</h1>
       <p>${esc(e.summary)}</p>

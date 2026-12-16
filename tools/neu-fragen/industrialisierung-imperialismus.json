@@ -1,0 +1,730 @@
+[
+  {
+    "id": "q-industrialisierung-imperialismus-53",
+    "epochId": "industrialisierung-imperialismus",
+    "difficulty": 1,
+    "answer": 1,
+    "de": {
+      "question": "Wer meldete 1886 in Mannheim einen Wagen mit Benzinmotor zum Patent an und gilt als Erfinder des Automobils?",
+      "choices": [
+        "Henry Ford",
+        "Carl Benz",
+        "Rudolf Diesel",
+        "Ferdinand Porsche"
+      ],
+      "explanation": "Carl Benz erhielt 1886 das Patent auf seinen dreirädrigen Motorwagen."
+    },
+    "en": {
+      "question": "Who patented a vehicle with a gasoline engine in Mannheim in 1886 and is regarded as the inventor of the automobile?",
+      "choices": [
+        "Henry Ford",
+        "Carl Benz",
+        "Rudolf Diesel",
+        "Ferdinand Porsche"
+      ],
+      "explanation": "Carl Benz received the patent for his three-wheeled motor car in 1886."
+    }
+  },
+  {
+    "id": "q-industrialisierung-imperialismus-54",
+    "epochId": "industrialisierung-imperialismus",
+    "difficulty": 1,
+    "answer": 0,
+    "de": {
+      "question": "Welcher Unternehmer führte 1913 das bewegte Fließband in der Autoproduktion ein?",
+      "choices": [
+        "Henry Ford",
+        "Carl Benz",
+        "Gottlieb Daimler",
+        "Thomas Edison"
+      ],
+      "explanation": "Henry Ford ließ das Modell T in Detroit am Fließband bauen; Autos wurden dadurch viel billiger."
+    },
+    "en": {
+      "question": "Which entrepreneur introduced the moving assembly line in car production in 1913?",
+      "choices": [
+        "Henry Ford",
+        "Carl Benz",
+        "Gottlieb Daimler",
+        "Thomas Edison"
+      ],
+      "explanation": "Henry Ford had the Model T built on an assembly line in Detroit, which made cars much cheaper."
+    }
+  },
+  {
+    "id": "q-industrialisierung-imperialismus-55",
+    "epochId": "industrialisierung-imperialismus",
+    "difficulty": 1,
+    "answer": 3,
+    "de": {
+      "question": "Welcher Präsident führte die USA durch den Bürgerkrieg von 1861 bis 1865?",
+      "choices": [
+        "George Washington",
+        "Thomas Jefferson",
+        "Theodore Roosevelt",
+        "Abraham Lincoln"
+      ],
+      "explanation": "Abraham Lincoln, der 16. Präsident, bewahrte im Bürgerkrieg die Union und trieb die Abschaffung der Sklaverei voran."
+    },
+    "en": {
+      "question": "Which president led the United States through the Civil War from 1861 to 1865?",
+      "choices": [
+        "George Washington",
+        "Thomas Jefferson",
+        "Theodore Roosevelt",
+        "Abraham Lincoln"
+      ],
+      "explanation": "Abraham Lincoln, the 16th president, preserved the Union in the Civil War and pushed for the abolition of slavery."
+    }
+  },
+  {
+    "id": "q-industrialisierung-imperialismus-56",
+    "epochId": "industrialisierung-imperialismus",
+    "difficulty": 1,
+    "answer": 2,
+    "de": {
+      "question": "Wer war der erste Reichskanzler des 1871 gegründeten Deutschen Kaiserreichs?",
+      "choices": [
+        "Wilhelm I.",
+        "Leo von Caprivi",
+        "Otto von Bismarck",
+        "Helmuth von Moltke"
+      ],
+      "explanation": "Bismarck hatte die Einigung als preußischer Ministerpräsident vorangetrieben und wurde 1871 erster Reichskanzler."
+    },
+    "en": {
+      "question": "Who was the first chancellor of the German Empire founded in 1871?",
+      "choices": [
+        "Wilhelm I",
+        "Leo von Caprivi",
+        "Otto von Bismarck",
+        "Helmuth von Moltke"
+      ],
+      "explanation": "As Prussian prime minister, Bismarck had driven unification and became the first imperial chancellor in 1871."
+    }
+  },
+  {
+    "id": "q-industrialisierung-imperialismus-57",
+    "epochId": "industrialisierung-imperialismus",
+    "difficulty": 1,
+    "answer": 1,
+    "de": {
+      "question": "In welcher Stadt wurde 1863 das Rote Kreuz gegründet?",
+      "choices": [
+        "Paris",
+        "Genf",
+        "Wien",
+        "Berlin"
+      ],
+      "explanation": "Auf Anregung Henry Dunants entstand 1863 in Genf das Komitee, aus dem das Internationale Rote Kreuz wurde."
+    },
+    "en": {
+      "question": "In which city was the Red Cross founded in 1863?",
+      "choices": [
+        "Paris",
+        "Geneva",
+        "Vienna",
+        "Berlin"
+      ],
+      "explanation": "At Henry Dunant's suggestion, the committee that became the International Red Cross was founded in Geneva in 1863."
+    }
+  },
+  {
+    "id": "q-industrialisierung-imperialismus-58",
+    "epochId": "industrialisierung-imperialismus",
+    "difficulty": 1,
+    "answer": 0,
+    "de": {
+      "question": "Wer ließ 1876 in den USA das Telefon patentieren?",
+      "choices": [
+        "Alexander Graham Bell",
+        "Thomas Edison",
+        "Samuel Morse",
+        "Nikola Tesla"
+      ],
+      "explanation": "Alexander Graham Bell erhielt 1876 das Patent auf das Telefon, das Sprache elektrisch übertrug."
+    },
+    "en": {
+      "question": "Who patented the telephone in the United States in 1876?",
+      "choices": [
+        "Alexander Graham Bell",
+        "Thomas Edison",
+        "Samuel Morse",
+        "Nikola Tesla"
+      ],
+      "explanation": "Alexander Graham Bell received the patent for the telephone, which transmitted speech electrically, in 1876."
+    }
+  },
+  {
+    "id": "q-industrialisierung-imperialismus-59",
+    "epochId": "industrialisierung-imperialismus",
+    "difficulty": 1,
+    "answer": 3,
+    "de": {
+      "question": "Welche Wissenschaftlerin erhielt 1903 als erste Frau einen Nobelpreis?",
+      "choices": [
+        "Bertha von Suttner",
+        "Lise Meitner",
+        "Florence Nightingale",
+        "Marie Curie"
+      ],
+      "explanation": "Marie Curie bekam 1903 den Nobelpreis für Physik und erhielt 1911 einen zweiten für Chemie."
+    },
+    "en": {
+      "question": "Which scientist became the first woman to receive a Nobel Prize in 1903?",
+      "choices": [
+        "Bertha von Suttner",
+        "Lise Meitner",
+        "Florence Nightingale",
+        "Marie Curie"
+      ],
+      "explanation": "Marie Curie received the Nobel Prize in Physics in 1903 and a second one in Chemistry in 1911."
+    }
+  },
+  {
+    "id": "q-industrialisierung-imperialismus-60",
+    "epochId": "industrialisierung-imperialismus",
+    "difficulty": 1,
+    "answer": 2,
+    "de": {
+      "question": "Wer entdeckte 1895 Strahlen, mit denen man in den Körper hineinsehen kann?",
+      "choices": [
+        "Robert Koch",
+        "Max Planck",
+        "Wilhelm Conrad Röntgen",
+        "Louis Pasteur"
+      ],
+      "explanation": "Röntgen entdeckte 1895 die nach ihm benannten Strahlen und erhielt dafür 1901 den ersten Nobelpreis für Physik."
+    },
+    "en": {
+      "question": "Who discovered rays in 1895 that make it possible to see inside the body?",
+      "choices": [
+        "Robert Koch",
+        "Max Planck",
+        "Wilhelm Conrad Röntgen",
+        "Louis Pasteur"
+      ],
+      "explanation": "Röntgen discovered X-rays in 1895 and received the first Nobel Prize in Physics for it in 1901."
+    }
+  },
+  {
+    "id": "q-industrialisierung-imperialismus-61",
+    "epochId": "industrialisierung-imperialismus",
+    "difficulty": 1,
+    "answer": 1,
+    "de": {
+      "question": "Welches Passagierschiff sank 1912 auf seiner ersten Fahrt nach dem Zusammenstoß mit einem Eisberg?",
+      "choices": [
+        "Die Lusitania",
+        "Die Titanic",
+        "Die Great Eastern",
+        "Die Bismarck"
+      ],
+      "explanation": "Die Titanic galt als unsinkbar, ging aber im April 1912 im Nordatlantik unter; rund 1.500 Menschen starben."
+    },
+    "en": {
+      "question": "Which passenger ship sank on its maiden voyage in 1912 after hitting an iceberg?",
+      "choices": [
+        "The Lusitania",
+        "The Titanic",
+        "The Great Eastern",
+        "The Bismarck"
+      ],
+      "explanation": "The Titanic was thought unsinkable but sank in the North Atlantic in April 1912; about 1,500 people died."
+    }
+  },
+  {
+    "id": "q-industrialisierung-imperialismus-62",
+    "epochId": "industrialisierung-imperialismus",
+    "difficulty": 2,
+    "answer": 0,
+    "de": {
+      "question": "Welches Buch der Pazifistin Bertha von Suttner wurde 1889 zu einem Erfolg der Friedensbewegung?",
+      "choices": [
+        "Die Waffen nieder!",
+        "Im Westen nichts Neues",
+        "Krieg und Frieden",
+        "Onkel Toms Hütte"
+      ],
+      "explanation": "Suttners Roman Die Waffen nieder! schilderte das Leid des Krieges; 1905 erhielt sie den Friedensnobelpreis."
+    },
+    "en": {
+      "question": "Which book by the pacifist Bertha von Suttner became a success of the peace movement in 1889?",
+      "choices": [
+        "Lay Down Your Arms!",
+        "All Quiet on the Western Front",
+        "War and Peace",
+        "Uncle Tom's Cabin"
+      ],
+      "explanation": "Suttner's novel Lay Down Your Arms! depicted the suffering of war; she received the Nobel Peace Prize in 1905."
+    }
+  },
+  {
+    "id": "q-industrialisierung-imperialismus-63",
+    "epochId": "industrialisierung-imperialismus",
+    "difficulty": 2,
+    "answer": 3,
+    "de": {
+      "question": "Welche Auszeichnung erhielt der Rotkreuz-Gründer Henry Dunant 1901 als einer der Ersten?",
+      "choices": [
+        "Den Nobelpreis für Medizin",
+        "Die Ehrenlegion",
+        "Den Titel eines Grafen",
+        "Den Friedensnobelpreis"
+      ],
+      "explanation": "Dunant teilte sich 1901 den ersten Friedensnobelpreis mit dem französischen Pazifisten Frédéric Passy."
+    },
+    "en": {
+      "question": "Which honor did Red Cross founder Henry Dunant receive in 1901 as one of the very first?",
+      "choices": [
+        "The Nobel Prize in Medicine",
+        "The Legion of Honor",
+        "The title of count",
+        "The Nobel Peace Prize"
+      ],
+      "explanation": "In 1901 Dunant shared the first Nobel Peace Prize with the French pacifist Frédéric Passy."
+    }
+  },
+  {
+    "id": "q-industrialisierung-imperialismus-64",
+    "epochId": "industrialisierung-imperialismus",
+    "difficulty": 2,
+    "answer": 2,
+    "de": {
+      "question": "Welcher Ingenieur baute die Dampflokomotiven für die ersten öffentlichen Eisenbahnen in Nordengland?",
+      "choices": [
+        "James Watt",
+        "Isambard Kingdom Brunel",
+        "George Stephenson",
+        "Richard Arkwright"
+      ],
+      "explanation": "Stephenson lieferte 1825 die Lokomotive für die Strecke Stockton–Darlington; 1829 folgte seine berühmte „Rocket“."
+    },
+    "en": {
+      "question": "Which engineer built the steam locomotives for the first public railways in northern England?",
+      "choices": [
+        "James Watt",
+        "Isambard Kingdom Brunel",
+        "George Stephenson",
+        "Richard Arkwright"
+      ],
+      "explanation": "Stephenson supplied the locomotive for the Stockton–Darlington line in 1825; his famous \"Rocket\" followed in 1829."
+    }
+  },
+  {
+    "id": "q-industrialisierung-imperialismus-65",
+    "epochId": "industrialisierung-imperialismus",
+    "difficulty": 2,
+    "answer": 1,
+    "de": {
+      "question": "Zwischen welchen Städten fuhr 1835 die erste Eisenbahn in Deutschland?",
+      "choices": [
+        "Leipzig und Dresden",
+        "Nürnberg und Fürth",
+        "Berlin und Potsdam",
+        "Köln und Bonn"
+      ],
+      "explanation": "Am 7. Dezember 1835 fuhr die Lokomotive „Adler“ auf der Ludwigseisenbahn von Nürnberg nach Fürth."
+    },
+    "en": {
+      "question": "Between which cities did the first railway in Germany run in 1835?",
+      "choices": [
+        "Leipzig and Dresden",
+        "Nuremberg and Fürth",
+        "Berlin and Potsdam",
+        "Cologne and Bonn"
+      ],
+      "explanation": "On December 7, 1835, the locomotive \"Adler\" ran on the Ludwig Railway from Nuremberg to Fürth."
+    }
+  },
+  {
+    "id": "q-industrialisierung-imperialismus-66",
+    "epochId": "industrialisierung-imperialismus",
+    "difficulty": 2,
+    "answer": 0,
+    "de": {
+      "question": "Mit welcher Erklärung verkündete Abraham Lincoln 1863 die Freiheit der Versklavten in den abtrünnigen Südstaaten?",
+      "choices": [
+        "Emanzipationsproklamation",
+        "Gettysburg-Rede",
+        "Monroe-Doktrin",
+        "Unabhängigkeitserklärung"
+      ],
+      "explanation": "Die Emanzipationsproklamation trat am 1. Januar 1863 in Kraft und machte den Krieg auch zu einem Kampf gegen die Sklaverei."
+    },
+    "en": {
+      "question": "With which declaration did Abraham Lincoln proclaim the freedom of enslaved people in the rebelling Southern states in 1863?",
+      "choices": [
+        "The Emancipation Proclamation",
+        "The Gettysburg Address",
+        "The Monroe Doctrine",
+        "The Declaration of Independence"
+      ],
+      "explanation": "The Emancipation Proclamation took effect on January 1, 1863, and made the war a struggle against slavery as well."
+    }
+  },
+  {
+    "id": "q-industrialisierung-imperialismus-67",
+    "epochId": "industrialisierung-imperialismus",
+    "difficulty": 2,
+    "answer": 3,
+    "de": {
+      "question": "Was geschah im April 1865, wenige Tage nach dem Ende des Bürgerkriegs, mit Abraham Lincoln?",
+      "choices": [
+        "Er trat freiwillig zurück",
+        "Er wurde zum Kaiser ausgerufen",
+        "Er ging nach Europa ins Exil",
+        "Er wurde in einem Theater erschossen"
+      ],
+      "explanation": "Der Südstaaten-Anhänger John Wilkes Booth schoss Lincoln am 14. April 1865 in Washington nieder; er starb am Tag darauf."
+    },
+    "en": {
+      "question": "What happened to Abraham Lincoln in April 1865, a few days after the end of the Civil War?",
+      "choices": [
+        "He resigned voluntarily",
+        "He was proclaimed emperor",
+        "He went into exile in Europe",
+        "He was shot in a theater"
+      ],
+      "explanation": "Confederate sympathizer John Wilkes Booth shot Lincoln in Washington on April 14, 1865; he died the next day."
+    }
+  },
+  {
+    "id": "q-industrialisierung-imperialismus-68",
+    "epochId": "industrialisierung-imperialismus",
+    "difficulty": 2,
+    "answer": 2,
+    "de": {
+      "question": "Wessen Herrschaft beendete die Meiji-Restauration in Japan 1868?",
+      "choices": [
+        "Die Herrschaft der Mongolen",
+        "Die Herrschaft der Kolonialmacht Großbritannien",
+        "Die Herrschaft der Shogune",
+        "Die Herrschaft der Samurai-Republik"
+      ],
+      "explanation": "Der letzte Tokugawa-Shogun gab die Macht ab; Kaiser Meiji stand nun wieder an der Spitze des Staates."
+    },
+    "en": {
+      "question": "Whose rule did the Meiji Restoration in Japan end in 1868?",
+      "choices": [
+        "The rule of the Mongols",
+        "The rule of the British colonial power",
+        "The rule of the shoguns",
+        "The rule of a samurai republic"
+      ],
+      "explanation": "The last Tokugawa shogun gave up power; Emperor Meiji now stood at the head of the state again."
+    }
+  },
+  {
+    "id": "q-industrialisierung-imperialismus-69",
+    "epochId": "industrialisierung-imperialismus",
+    "difficulty": 2,
+    "answer": 1,
+    "de": {
+      "question": "Welche Stadt wurde 1871 Hauptstadt des geeinten Königreichs Italien?",
+      "choices": [
+        "Turin",
+        "Rom",
+        "Florenz",
+        "Mailand"
+      ],
+      "explanation": "Italienische Truppen besetzten 1870 Rom; im folgenden Jahr wurde die Stadt Hauptstadt des Königreichs."
+    },
+    "en": {
+      "question": "Which city became the capital of the united Kingdom of Italy in 1871?",
+      "choices": [
+        "Turin",
+        "Rome",
+        "Florence",
+        "Milan"
+      ],
+      "explanation": "Italian troops occupied Rome in 1870; the following year it became the capital of the kingdom."
+    }
+  },
+  {
+    "id": "q-industrialisierung-imperialismus-70",
+    "epochId": "industrialisierung-imperialismus",
+    "difficulty": 2,
+    "answer": 0,
+    "de": {
+      "question": "Gegen welches Land kämpften Großbritannien, Frankreich und das Osmanische Reich im Krimkrieg 1853–1856?",
+      "choices": [
+        "Russland",
+        "Österreich",
+        "Preußen",
+        "Griechenland"
+      ],
+      "explanation": "Der Krimkrieg richtete sich gegen die Ausdehnung Russlands zum Schwarzen Meer und zum Bosporus."
+    },
+    "en": {
+      "question": "Which country did Great Britain, France and the Ottoman Empire fight in the Crimean War of 1853–1856?",
+      "choices": [
+        "Russia",
+        "Austria",
+        "Prussia",
+        "Greece"
+      ],
+      "explanation": "The Crimean War was fought against Russia's expansion toward the Black Sea and the Bosporus."
+    }
+  },
+  {
+    "id": "q-industrialisierung-imperialismus-71",
+    "epochId": "industrialisierung-imperialismus",
+    "difficulty": 2,
+    "answer": 3,
+    "de": {
+      "question": "Gegen wen führte Großbritannien von 1899 bis 1902 den Burenkrieg im südlichen Afrika?",
+      "choices": [
+        "Gegen das Königreich der Zulu",
+        "Gegen das Deutsche Reich",
+        "Gegen Portugal",
+        "Gegen die Burenrepubliken Transvaal und Oranje-Freistaat"
+      ],
+      "explanation": "Die Nachfahren niederländischer Siedler wehrten sich in ihren Republiken gegen die britische Herrschaft und unterlagen."
+    },
+    "en": {
+      "question": "Against whom did Great Britain fight the Boer War in southern Africa from 1899 to 1902?",
+      "choices": [
+        "The Zulu Kingdom",
+        "The German Empire",
+        "Portugal",
+        "The Boer republics of Transvaal and the Orange Free State"
+      ],
+      "explanation": "Descendants of Dutch settlers resisted British rule in their republics and were defeated."
+    }
+  },
+  {
+    "id": "q-industrialisierung-imperialismus-72",
+    "epochId": "industrialisierung-imperialismus",
+    "difficulty": 3,
+    "answer": 1,
+    "de": {
+      "question": "In welchem Jahr beschloss das britische Parlament die Abschaffung der Sklaverei im gesamten Empire?",
+      "choices": [
+        "1807",
+        "1833",
+        "1848",
+        "1865"
+      ],
+      "explanation": "Das Gesetz von 1833 befreite rund 800.000 versklavte Menschen in den Kolonien; 1807 war bereits der Sklavenhandel verboten worden."
+    },
+    "en": {
+      "question": "In which year did the British Parliament pass the abolition of slavery throughout the Empire?",
+      "choices": [
+        "1807",
+        "1833",
+        "1848",
+        "1865"
+      ],
+      "explanation": "The 1833 act freed about 800,000 enslaved people in the colonies; the slave trade had already been banned in 1807."
+    }
+  },
+  {
+    "id": "q-industrialisierung-imperialismus-73",
+    "epochId": "industrialisierung-imperialismus",
+    "difficulty": 3,
+    "answer": 1,
+    "de": {
+      "question": "Welcher französische Diplomat leitete den Bau des Suezkanals?",
+      "choices": [
+        "Gustave Eiffel",
+        "Ferdinand de Lesseps",
+        "Georges-Eugène Haussmann",
+        "Jules Ferry"
+      ],
+      "explanation": "Ferdinand de Lesseps gründete die Suezkanal-Gesellschaft; der Kanal wurde 1869 eröffnet."
+    },
+    "en": {
+      "question": "Which French diplomat directed the construction of the Suez Canal?",
+      "choices": [
+        "Gustave Eiffel",
+        "Ferdinand de Lesseps",
+        "Georges-Eugène Haussmann",
+        "Jules Ferry"
+      ],
+      "explanation": "Ferdinand de Lesseps founded the Suez Canal Company; the canal opened in 1869."
+    }
+  },
+  {
+    "id": "q-industrialisierung-imperialismus-74",
+    "epochId": "industrialisierung-imperialismus",
+    "difficulty": 3,
+    "answer": 0,
+    "de": {
+      "question": "In welcher Seeschlacht vernichtete die japanische Flotte 1905 die russische Ostseeflotte?",
+      "choices": [
+        "Bei Tsushima",
+        "Bei Trafalgar",
+        "Bei Port Arthur",
+        "Bei Midway"
+      ],
+      "explanation": "Die Niederlage bei Tsushima im Mai 1905 entschied den Russisch-Japanischen Krieg zugunsten Japans."
+    },
+    "en": {
+      "question": "In which naval battle did the Japanese fleet destroy the Russian Baltic Fleet in 1905?",
+      "choices": [
+        "Tsushima",
+        "Trafalgar",
+        "Port Arthur",
+        "Midway"
+      ],
+      "explanation": "The defeat at Tsushima in May 1905 decided the Russo-Japanese War in Japan's favor."
+    }
+  },
+  {
+    "id": "q-industrialisierung-imperialismus-75",
+    "epochId": "industrialisierung-imperialismus",
+    "difficulty": 3,
+    "answer": 3,
+    "de": {
+      "question": "Wer wurde 1861 der erste König des vereinigten Italien?",
+      "choices": [
+        "Umberto I.",
+        "Karl Albert",
+        "Giuseppe Garibaldi",
+        "Viktor Emanuel II."
+      ],
+      "explanation": "Der König von Sardinien-Piemont, Viktor Emanuel II., wurde 1861 zum König von Italien ausgerufen."
+    },
+    "en": {
+      "question": "Who became the first king of united Italy in 1861?",
+      "choices": [
+        "Umberto I",
+        "Charles Albert",
+        "Giuseppe Garibaldi",
+        "Victor Emmanuel II"
+      ],
+      "explanation": "The King of Sardinia-Piedmont, Victor Emmanuel II, was proclaimed King of Italy in 1861."
+    }
+  },
+  {
+    "id": "q-industrialisierung-imperialismus-76",
+    "epochId": "industrialisierung-imperialismus",
+    "difficulty": 3,
+    "answer": 2,
+    "de": {
+      "question": "Wohin führte Giuseppe Garibaldi 1860 seinen „Zug der Tausend“?",
+      "choices": [
+        "Nach Venedig",
+        "Nach Rom",
+        "Nach Sizilien",
+        "Nach Korsika"
+      ],
+      "explanation": "Garibaldi landete 1860 mit rund tausend Freiwilligen auf Sizilien und eroberte das Königreich beider Sizilien."
+    },
+    "en": {
+      "question": "Where did Giuseppe Garibaldi lead his \"Expedition of the Thousand\" in 1860?",
+      "choices": [
+        "To Venice",
+        "To Rome",
+        "To Sicily",
+        "To Corsica"
+      ],
+      "explanation": "In 1860 Garibaldi landed in Sicily with about a thousand volunteers and conquered the Kingdom of the Two Sicilies."
+    }
+  },
+  {
+    "id": "q-industrialisierung-imperialismus-77",
+    "epochId": "industrialisierung-imperialismus",
+    "difficulty": 3,
+    "answer": 1,
+    "de": {
+      "question": "Welches von Bismarck gekürzte Telegramm trug 1870 zum Ausbruch des Deutsch-Französischen Krieges bei?",
+      "choices": [
+        "Die Krüger-Depesche",
+        "Die Emser Depesche",
+        "Das Zimmermann-Telegramm",
+        "Die Olmützer Punktation"
+      ],
+      "explanation": "Bismarck veröffentlichte eine verschärfte Fassung eines Berichts aus Bad Ems; Frankreich erklärte daraufhin den Krieg."
+    },
+    "en": {
+      "question": "Which telegram, shortened by Bismarck, helped trigger the Franco-Prussian War in 1870?",
+      "choices": [
+        "The Kruger Telegram",
+        "The Ems Dispatch",
+        "The Zimmermann Telegram",
+        "The Punctation of Olmütz"
+      ],
+      "explanation": "Bismarck published a sharpened version of a report from Bad Ems; France then declared war."
+    }
+  },
+  {
+    "id": "q-industrialisierung-imperialismus-78",
+    "epochId": "industrialisierung-imperialismus",
+    "difficulty": 3,
+    "answer": 0,
+    "de": {
+      "question": "In welcher Schlacht geriet Kaiser Napoleon III. 1870 in deutsche Gefangenschaft?",
+      "choices": [
+        "Bei Sedan",
+        "Bei Königgrätz",
+        "Bei Solferino",
+        "Bei Waterloo"
+      ],
+      "explanation": "Nach der Niederlage bei Sedan am 2. September 1870 ergab sich Napoleon III.; in Paris wurde die Republik ausgerufen."
+    },
+    "en": {
+      "question": "In which battle was Emperor Napoleon III taken prisoner by the Germans in 1870?",
+      "choices": [
+        "Sedan",
+        "Königgrätz",
+        "Solferino",
+        "Waterloo"
+      ],
+      "explanation": "After the defeat at Sedan on September 2, 1870, Napoleon III surrendered; a republic was proclaimed in Paris."
+    }
+  },
+  {
+    "id": "q-industrialisierung-imperialismus-79",
+    "epochId": "industrialisierung-imperialismus",
+    "difficulty": 3,
+    "answer": 3,
+    "de": {
+      "question": "Wie nennt man den Konflikt Bismarcks mit der katholischen Kirche in den 1870er Jahren?",
+      "choices": [
+        "Investiturstreit",
+        "Gründerkrach",
+        "Verfassungskonflikt",
+        "Kulturkampf"
+      ],
+      "explanation": "Im Kulturkampf wollte Bismarck den Einfluss der katholischen Kirche zurückdrängen; aus dieser Zeit stammt die Zivilehe."
+    },
+    "en": {
+      "question": "What is Bismarck's conflict with the Catholic Church in the 1870s called?",
+      "choices": [
+        "The Investiture Controversy",
+        "The Panic of 1873",
+        "The Prussian constitutional conflict",
+        "The Kulturkampf"
+      ],
+      "explanation": "In the Kulturkampf Bismarck tried to curb the influence of the Catholic Church; civil marriage dates from this time."
+    }
+  },
+  {
+    "id": "q-industrialisierung-imperialismus-80",
+    "epochId": "industrialisierung-imperialismus",
+    "difficulty": 3,
+    "answer": 2,
+    "de": {
+      "question": "Was verbot das Sozialistengesetz, das im Deutschen Reich von 1878 bis 1890 galt?",
+      "choices": [
+        "Die Gründung von Gewerkschaften im Ausland",
+        "Die Wahl von Arbeitern in den Reichstag",
+        "Sozialdemokratische Vereine, Versammlungen und Schriften",
+        "Die Einwanderung aus Russland"
+      ],
+      "explanation": "Das Gesetz unterdrückte die Organisationen der Sozialdemokratie; ihre Abgeordneten durften aber weiter in den Reichstag gewählt werden."
+    },
+    "en": {
+      "question": "What did the Anti-Socialist Law, in force in the German Empire from 1878 to 1890, ban?",
+      "choices": [
+        "Founding trade unions abroad",
+        "Electing workers to the Reichstag",
+        "Social Democratic associations, meetings and publications",
+        "Immigration from Russia"
+      ],
+      "explanation": "The law suppressed Social Democratic organizations, but their deputies could still be elected to the Reichstag."
+    }
+  }
+]

@@ -1,0 +1,730 @@
+[
+  {
+    "id": "q-antike-griechenland-53",
+    "epochId": "antike-griechenland",
+    "difficulty": 1,
+    "answer": 1,
+    "de": {
+      "question": "Zu Ehren welches Gottes wurden die Olympischen Spiele der Antike abgehalten?",
+      "choices": [
+        "Poseidon",
+        "Zeus",
+        "Ares",
+        "Hermes"
+      ],
+      "explanation": "Olympia war ein Heiligtum des Zeus; die Spiele fanden zu seinen Ehren statt."
+    },
+    "en": {
+      "question": "In honor of which god were the ancient Olympic Games held?",
+      "choices": [
+        "Poseidon",
+        "Zeus",
+        "Ares",
+        "Hermes"
+      ],
+      "explanation": "Olympia was a sanctuary of Zeus; the games were held in his honor."
+    }
+  },
+  {
+    "id": "q-antike-griechenland-54",
+    "epochId": "antike-griechenland",
+    "difficulty": 1,
+    "answer": 3,
+    "de": {
+      "question": "Auf welchem Berg wohnten nach griechischem Glauben die wichtigsten Götter?",
+      "choices": [
+        "Ätna",
+        "Vesuv",
+        "Parnass",
+        "Olymp"
+      ],
+      "explanation": "Die zwölf olympischen Götter wohnten nach der Sage auf dem Olymp, dem höchsten Berg Griechenlands."
+    },
+    "en": {
+      "question": "On which mountain did the most important gods live according to Greek belief?",
+      "choices": [
+        "Etna",
+        "Vesuvius",
+        "Parnassus",
+        "Olympus"
+      ],
+      "explanation": "According to legend, the twelve Olympian gods lived on Mount Olympus, the highest mountain in Greece."
+    }
+  },
+  {
+    "id": "q-antike-griechenland-55",
+    "epochId": "antike-griechenland",
+    "difficulty": 1,
+    "answer": 0,
+    "de": {
+      "question": "Welche Stadt gründete Alexander der Große 331 v. Chr. im Nildelta?",
+      "choices": [
+        "Alexandria",
+        "Memphis",
+        "Theben",
+        "Antiochia"
+      ],
+      "explanation": "Alexandria wurde nach seinem Gründer benannt und zur Hauptstadt des hellenistischen Ägypten."
+    },
+    "en": {
+      "question": "Which city did Alexander the Great found in the Nile Delta in 331 BC?",
+      "choices": [
+        "Alexandria",
+        "Memphis",
+        "Thebes",
+        "Antioch"
+      ],
+      "explanation": "Alexandria was named after its founder and became the capital of Hellenistic Egypt."
+    }
+  },
+  {
+    "id": "q-antike-griechenland-56",
+    "epochId": "antike-griechenland",
+    "difficulty": 1,
+    "answer": 2,
+    "de": {
+      "question": "Wer war der Lehrer des Philosophen Platon?",
+      "choices": [
+        "Aristoteles",
+        "Pythagoras",
+        "Sokrates",
+        "Herodot"
+      ],
+      "explanation": "Platon war Schüler des Sokrates und machte ihn zur Hauptfigur seiner Dialoge."
+    },
+    "en": {
+      "question": "Who was the teacher of the philosopher Plato?",
+      "choices": [
+        "Aristotle",
+        "Pythagoras",
+        "Socrates",
+        "Herodotus"
+      ],
+      "explanation": "Plato was a student of Socrates and made him the main character of his dialogues."
+    }
+  },
+  {
+    "id": "q-antike-griechenland-57",
+    "epochId": "antike-griechenland",
+    "difficulty": 1,
+    "answer": 1,
+    "de": {
+      "question": "Mit welcher List eroberten die Griechen der Sage nach die Stadt Troja?",
+      "choices": [
+        "Mit einem unterirdischen Tunnel",
+        "Mit einem hölzernen Pferd",
+        "Mit vergiftetem Wasser",
+        "Mit einer gefälschten Friedensbotschaft"
+      ],
+      "explanation": "Im Inneren des hölzernen Pferdes versteckten sich Krieger, die nachts die Stadttore öffneten."
+    },
+    "en": {
+      "question": "According to legend, what trick did the Greeks use to capture the city of Troy?",
+      "choices": [
+        "An underground tunnel",
+        "A wooden horse",
+        "Poisoned water",
+        "A forged peace message"
+      ],
+      "explanation": "Warriors hid inside the wooden horse and opened the city gates at night."
+    }
+  },
+  {
+    "id": "q-antike-griechenland-58",
+    "epochId": "antike-griechenland",
+    "difficulty": 1,
+    "answer": 0,
+    "de": {
+      "question": "Wessen Irrfahrten auf dem Heimweg von Troja erzählt die Odyssee?",
+      "choices": [
+        "Des Odysseus",
+        "Des Achilleus",
+        "Des Herakles",
+        "Des Perseus"
+      ],
+      "explanation": "Die Odyssee schildert die zehnjährige Heimreise des Odysseus nach Ithaka."
+    },
+    "en": {
+      "question": "Whose wanderings on the way home from Troy does the Odyssey tell?",
+      "choices": [
+        "Odysseus",
+        "Achilles",
+        "Heracles",
+        "Perseus"
+      ],
+      "explanation": "The Odyssey describes the ten-year journey home of Odysseus to Ithaca."
+    }
+  },
+  {
+    "id": "q-antike-griechenland-59",
+    "epochId": "antike-griechenland",
+    "difficulty": 1,
+    "answer": 3,
+    "de": {
+      "question": "Nach welchem griechischen Gelehrten ist der Lehrsatz über rechtwinklige Dreiecke benannt?",
+      "choices": [
+        "Euklid",
+        "Archimedes",
+        "Thales",
+        "Pythagoras"
+      ],
+      "explanation": "Der Satz des Pythagoras beschreibt das Verhältnis der Seiten im rechtwinkligen Dreieck."
+    },
+    "en": {
+      "question": "Which Greek scholar is the theorem about right triangles named after?",
+      "choices": [
+        "Euclid",
+        "Archimedes",
+        "Thales",
+        "Pythagoras"
+      ],
+      "explanation": "The Pythagorean theorem describes the relationship between the sides of a right triangle."
+    }
+  },
+  {
+    "id": "q-antike-griechenland-60",
+    "epochId": "antike-griechenland",
+    "difficulty": 1,
+    "answer": 2,
+    "de": {
+      "question": "Was trugen die Schauspieler im griechischen Theater?",
+      "choices": [
+        "Rüstungen aus Bronze",
+        "Lange Perücken",
+        "Masken",
+        "Kronen aus Gold"
+      ],
+      "explanation": "Masken zeigten Figur und Gefühl auch für weit entfernte Zuschauer; Männer spielten so auch Frauenrollen."
+    },
+    "en": {
+      "question": "What did actors wear in Greek theater?",
+      "choices": [
+        "Bronze armor",
+        "Long wigs",
+        "Masks",
+        "Golden crowns"
+      ],
+      "explanation": "Masks showed character and emotion even to distant spectators; this way men also played women's roles."
+    }
+  },
+  {
+    "id": "q-antike-griechenland-61",
+    "epochId": "antike-griechenland",
+    "difficulty": 1,
+    "answer": 1,
+    "de": {
+      "question": "Welcher Philosoph soll der Legende nach in einem großen Tonfass gelebt haben?",
+      "choices": [
+        "Platon",
+        "Diogenes",
+        "Aristoteles",
+        "Sokrates"
+      ],
+      "explanation": "Diogenes verachtete Besitz und Bequemlichkeit; die Legende lässt ihn in einem Tonfass wohnen."
+    },
+    "en": {
+      "question": "Which philosopher is said, according to legend, to have lived in a large clay jar?",
+      "choices": [
+        "Plato",
+        "Diogenes",
+        "Aristotle",
+        "Socrates"
+      ],
+      "explanation": "Diogenes despised property and comfort; legend has him living in a clay jar."
+    }
+  },
+  {
+    "id": "q-antike-griechenland-62",
+    "epochId": "antike-griechenland",
+    "difficulty": 2,
+    "answer": 0,
+    "de": {
+      "question": "Welche griechische Säulenordnung ist die schlichteste?",
+      "choices": [
+        "Die dorische",
+        "Die ionische",
+        "Die korinthische",
+        "Die toskanische"
+      ],
+      "explanation": "Dorische Säulen haben keinen Fuß und ein einfaches Kapitell; der Parthenon ist ein dorischer Tempel."
+    },
+    "en": {
+      "question": "Which Greek order of columns is the simplest?",
+      "choices": [
+        "The Doric",
+        "The Ionic",
+        "The Corinthian",
+        "The Tuscan"
+      ],
+      "explanation": "Doric columns have no base and a plain capital; the Parthenon is a Doric temple."
+    }
+  },
+  {
+    "id": "q-antike-griechenland-63",
+    "epochId": "antike-griechenland",
+    "difficulty": 2,
+    "answer": 2,
+    "de": {
+      "question": "Wie hieß das berühmte Pferd Alexanders des Großen?",
+      "choices": [
+        "Pegasus",
+        "Incitatus",
+        "Bukephalos",
+        "Marengo"
+      ],
+      "explanation": "Alexander ritt Bukephalos auf seinen Feldzügen und benannte nach dessen Tod eine Stadt nach ihm."
+    },
+    "en": {
+      "question": "What was the name of Alexander the Great's famous horse?",
+      "choices": [
+        "Pegasus",
+        "Incitatus",
+        "Bucephalus",
+        "Marengo"
+      ],
+      "explanation": "Alexander rode Bucephalus on his campaigns and named a city after him when the horse died."
+    }
+  },
+  {
+    "id": "q-antike-griechenland-64",
+    "epochId": "antike-griechenland",
+    "difficulty": 2,
+    "answer": 3,
+    "de": {
+      "question": "In welcher Stadt starb Alexander der Große 323 v. Chr.?",
+      "choices": [
+        "Alexandria",
+        "Athen",
+        "Pella",
+        "Babylon"
+      ],
+      "explanation": "Alexander starb 323 v. Chr. mit 32 Jahren in Babylon."
+    },
+    "en": {
+      "question": "In which city did Alexander the Great die in 323 BC?",
+      "choices": [
+        "Alexandria",
+        "Athens",
+        "Pella",
+        "Babylon"
+      ],
+      "explanation": "Alexander died in Babylon in 323 BC at the age of 32."
+    }
+  },
+  {
+    "id": "q-antike-griechenland-65",
+    "epochId": "antike-griechenland",
+    "difficulty": 2,
+    "answer": 1,
+    "de": {
+      "question": "Welcher persische Großkönig führte 480 v. Chr. den Feldzug gegen Griechenland?",
+      "choices": [
+        "Kyros II.",
+        "Xerxes I.",
+        "Dareios III.",
+        "Kambyses II."
+      ],
+      "explanation": "Xerxes I., Sohn des Dareios, zog 480 v. Chr. mit Heer und Flotte nach Griechenland."
+    },
+    "en": {
+      "question": "Which Persian Great King led the campaign against Greece in 480 BC?",
+      "choices": [
+        "Cyrus II",
+        "Xerxes I",
+        "Darius III",
+        "Cambyses II"
+      ],
+      "explanation": "Xerxes I, son of Darius, marched on Greece with an army and a fleet in 480 BC."
+    }
+  },
+  {
+    "id": "q-antike-griechenland-66",
+    "epochId": "antike-griechenland",
+    "difficulty": 2,
+    "answer": 0,
+    "de": {
+      "question": "Wie hieß die Schule, die Platon um 387 v. Chr. in Athen gründete?",
+      "choices": [
+        "Akademie",
+        "Stoa",
+        "Lykeion",
+        "Museion"
+      ],
+      "explanation": "Platon lehrte in einem Hain des Heros Akademos; danach heißt seine Schule Akademie."
+    },
+    "en": {
+      "question": "What was the school called that Plato founded in Athens around 387 BC?",
+      "choices": [
+        "Academy",
+        "Stoa",
+        "Lyceum",
+        "Mouseion"
+      ],
+      "explanation": "Plato taught in a grove of the hero Akademos, which gave his school its name, the Academy."
+    }
+  },
+  {
+    "id": "q-antike-griechenland-67",
+    "epochId": "antike-griechenland",
+    "difficulty": 2,
+    "answer": 2,
+    "de": {
+      "question": "Welches der Sieben Weltwunder stand im Hafen von Alexandria?",
+      "choices": [
+        "Der Koloss",
+        "Das Mausoleum",
+        "Der Leuchtturm",
+        "Die Hängenden Gärten"
+      ],
+      "explanation": "Der Leuchtturm auf der Insel Pharos war über 100 Meter hoch und leitete Schiffe in den Hafen."
+    },
+    "en": {
+      "question": "Which of the Seven Wonders stood in the harbor of Alexandria?",
+      "choices": [
+        "The Colossus",
+        "The Mausoleum",
+        "The Lighthouse",
+        "The Hanging Gardens"
+      ],
+      "explanation": "The Lighthouse on the island of Pharos was over 100 meters tall and guided ships into the harbor."
+    }
+  },
+  {
+    "id": "q-antike-griechenland-68",
+    "epochId": "antike-griechenland",
+    "difficulty": 2,
+    "answer": 3,
+    "de": {
+      "question": "Wie hieß die geschlossene Schlachtreihe der schwer bewaffneten griechischen Fußsoldaten?",
+      "choices": [
+        "Legion",
+        "Kohorte",
+        "Schildwall",
+        "Phalanx"
+      ],
+      "explanation": "Die Hopliten standen in der Phalanx dicht nebeneinander, Schild an Schild."
+    },
+    "en": {
+      "question": "What was the close battle formation of heavily armed Greek foot soldiers called?",
+      "choices": [
+        "Legion",
+        "Cohort",
+        "Shield wall",
+        "Phalanx"
+      ],
+      "explanation": "The hoplites stood close together in the phalanx, shield to shield."
+    }
+  },
+  {
+    "id": "q-antike-griechenland-69",
+    "epochId": "antike-griechenland",
+    "difficulty": 2,
+    "answer": 1,
+    "de": {
+      "question": "Wie hieß das griechische Kriegsschiff mit drei übereinanderliegenden Ruderreihen?",
+      "choices": [
+        "Galeone",
+        "Triere",
+        "Kogge",
+        "Karavelle"
+      ],
+      "explanation": "Die Triere war schnell und wendig und entschied etwa die Seeschlacht von Salamis."
+    },
+    "en": {
+      "question": "What was the Greek warship with three rows of oars stacked above each other called?",
+      "choices": [
+        "Galleon",
+        "Trireme",
+        "Cog",
+        "Caravel"
+      ],
+      "explanation": "The trireme was fast and agile and decided, for example, the naval battle of Salamis."
+    }
+  },
+  {
+    "id": "q-antike-griechenland-70",
+    "epochId": "antike-griechenland",
+    "difficulty": 2,
+    "answer": 0,
+    "de": {
+      "question": "Wie hieß das Seebündnis, das Athen nach den Perserkriegen anführte?",
+      "choices": [
+        "Attischer Seebund",
+        "Peloponnesischer Bund",
+        "Achaiischer Bund",
+        "Hanse"
+      ],
+      "explanation": "Der Attische oder Delische Seebund entstand 478/477 v. Chr. und wurde zur Machtgrundlage Athens."
+    },
+    "en": {
+      "question": "What was the naval alliance that Athens led after the Persian Wars called?",
+      "choices": [
+        "Delian League",
+        "Peloponnesian League",
+        "Achaean League",
+        "Hanseatic League"
+      ],
+      "explanation": "The Delian League was founded in 478/477 BC and became the basis of Athenian power."
+    }
+  },
+  {
+    "id": "q-antike-griechenland-71",
+    "epochId": "antike-griechenland",
+    "difficulty": 2,
+    "answer": 2,
+    "de": {
+      "question": "Welcher Dichter war der berühmteste Komödienschreiber Athens?",
+      "choices": [
+        "Sophokles",
+        "Aischylos",
+        "Aristophanes",
+        "Pindar"
+      ],
+      "explanation": "Aristophanes verspottete in Komödien wie „Die Wolken“ Politiker und Philosophen seiner Zeit."
+    },
+    "en": {
+      "question": "Which poet was the most famous comic playwright of Athens?",
+      "choices": [
+        "Sophocles",
+        "Aeschylus",
+        "Aristophanes",
+        "Pindar"
+      ],
+      "explanation": "In comedies such as “The Clouds,” Aristophanes mocked the politicians and philosophers of his time."
+    }
+  },
+  {
+    "id": "q-antike-griechenland-72",
+    "epochId": "antike-griechenland",
+    "difficulty": 3,
+    "answer": 3,
+    "de": {
+      "question": "Gegen welchen indischen König siegte Alexander 326 v. Chr. am Fluss Hydaspes?",
+      "choices": [
+        "Ashoka",
+        "Chandragupta",
+        "Bindusara",
+        "Poros"
+      ],
+      "explanation": "Am Hydaspes besiegte Alexander König Poros und ließ ihn danach weiter regieren."
+    },
+    "en": {
+      "question": "Which Indian king did Alexander defeat at the Hydaspes River in 326 BC?",
+      "choices": [
+        "Ashoka",
+        "Chandragupta",
+        "Bindusara",
+        "Porus"
+      ],
+      "explanation": "At the Hydaspes, Alexander defeated King Porus and afterward let him continue to rule."
+    }
+  },
+  {
+    "id": "q-antike-griechenland-73",
+    "epochId": "antike-griechenland",
+    "difficulty": 3,
+    "answer": 1,
+    "de": {
+      "question": "In welcher Schlacht besiegte Alexander 331 v. Chr. den Perserkönig Dareios III. entscheidend?",
+      "choices": [
+        "Marathon",
+        "Gaugamela",
+        "Plataiai",
+        "Granikos"
+      ],
+      "explanation": "Nach dem Sieg bei Gaugamela fielen Babylon und die persischen Hauptstädte an Alexander."
+    },
+    "en": {
+      "question": "In which battle did Alexander decisively defeat the Persian king Darius III in 331 BC?",
+      "choices": [
+        "Marathon",
+        "Gaugamela",
+        "Plataea",
+        "Granicus"
+      ],
+      "explanation": "After the victory at Gaugamela, Babylon and the Persian capitals fell to Alexander."
+    }
+  },
+  {
+    "id": "q-antike-griechenland-74",
+    "epochId": "antike-griechenland",
+    "difficulty": 3,
+    "answer": 2,
+    "de": {
+      "question": "Welchen Gott stellte der Koloss von Rhodos dar?",
+      "choices": [
+        "Zeus",
+        "Poseidon",
+        "Helios",
+        "Apollon"
+      ],
+      "explanation": "Die riesige Bronzestatue zeigte den Sonnengott Helios, den Schutzgott der Insel Rhodos."
+    },
+    "en": {
+      "question": "Which god did the Colossus of Rhodes depict?",
+      "choices": [
+        "Zeus",
+        "Poseidon",
+        "Helios",
+        "Apollo"
+      ],
+      "explanation": "The giant bronze statue showed the sun god Helios, the patron god of the island of Rhodes."
+    }
+  },
+  {
+    "id": "q-antike-griechenland-75",
+    "epochId": "antike-griechenland",
+    "difficulty": 3,
+    "answer": 0,
+    "de": {
+      "question": "Wie hieß die strenge staatliche Erziehung der Jungen in Sparta?",
+      "choices": [
+        "Agoge",
+        "Paideia",
+        "Ephebie",
+        "Gymnasion"
+      ],
+      "explanation": "In der Agoge wurden spartanische Jungen ab etwa sieben Jahren gemeinsam zu Kriegern erzogen."
+    },
+    "en": {
+      "question": "What was the strict state education of boys in Sparta called?",
+      "choices": [
+        "Agoge",
+        "Paideia",
+        "Ephebeia",
+        "Gymnasium"
+      ],
+      "explanation": "In the agoge, Spartan boys were raised together as warriors from about the age of seven."
+    }
+  },
+  {
+    "id": "q-antike-griechenland-76",
+    "epochId": "antike-griechenland",
+    "difficulty": 3,
+    "answer": 3,
+    "de": {
+      "question": "Welcher Gelehrte aus Milet gilt als der erste griechische Philosoph?",
+      "choices": [
+        "Heraklit",
+        "Demokrit",
+        "Empedokles",
+        "Thales"
+      ],
+      "explanation": "Thales von Milet suchte um 600 v. Chr. nach einem natürlichen Urstoff aller Dinge und hielt ihn für Wasser."
+    },
+    "en": {
+      "question": "Which scholar from Miletus is regarded as the first Greek philosopher?",
+      "choices": [
+        "Heraclitus",
+        "Democritus",
+        "Empedocles",
+        "Thales"
+      ],
+      "explanation": "Around 600 BC, Thales of Miletus looked for a natural basic substance of all things and believed it was water."
+    }
+  },
+  {
+    "id": "q-antike-griechenland-77",
+    "epochId": "antike-griechenland",
+    "difficulty": 3,
+    "answer": 1,
+    "de": {
+      "question": "Welcher Tragödiendichter schrieb das Drama „Medea“?",
+      "choices": [
+        "Aischylos",
+        "Euripides",
+        "Sophokles",
+        "Aristophanes"
+      ],
+      "explanation": "Euripides brachte „Medea“ 431 v. Chr. in Athen auf die Bühne."
+    },
+    "en": {
+      "question": "Which tragic poet wrote the drama “Medea”?",
+      "choices": [
+        "Aeschylus",
+        "Euripides",
+        "Sophocles",
+        "Aristophanes"
+      ],
+      "explanation": "Euripides staged “Medea” in Athens in 431 BC."
+    }
+  },
+  {
+    "id": "q-antike-griechenland-78",
+    "epochId": "antike-griechenland",
+    "difficulty": 3,
+    "answer": 2,
+    "de": {
+      "question": "Wie heißen die Reden, in denen Demosthenes die Athener vor Philipp II. von Makedonien warnte?",
+      "choices": [
+        "Katilinarien",
+        "Verrinen",
+        "Philippika",
+        "Olympika"
+      ],
+      "explanation": "Die Philippika des Demosthenes gaben später allen scharfen Kampfreden ihren Namen."
+    },
+    "en": {
+      "question": "What are the speeches called in which Demosthenes warned the Athenians against Philip II of Macedon?",
+      "choices": [
+        "Catilinarians",
+        "Verrines",
+        "Philippics",
+        "Olympics"
+      ],
+      "explanation": "Demosthenes' Philippics later gave their name to all sharp attacking speeches."
+    }
+  },
+  {
+    "id": "q-antike-griechenland-79",
+    "epochId": "antike-griechenland",
+    "difficulty": 3,
+    "answer": 0,
+    "de": {
+      "question": "Auf wessen Grabmal geht das Wort „Mausoleum“ zurück?",
+      "choices": [
+        "Auf das des Maussollos",
+        "Auf das des Agamemnon",
+        "Auf das des Perikles",
+        "Auf das des Kyros"
+      ],
+      "explanation": "Das Grabmal des Maussollos in Halikarnassos zählte zu den Sieben Weltwundern und gab allen Prunkgräbern den Namen."
+    },
+    "en": {
+      "question": "Whose tomb gave rise to the word “mausoleum”?",
+      "choices": [
+        "Mausolus",
+        "Agamemnon",
+        "Pericles",
+        "Cyrus"
+      ],
+      "explanation": "The tomb of Mausolus at Halicarnassus was one of the Seven Wonders and gave its name to all grand tombs."
+    }
+  },
+  {
+    "id": "q-antike-griechenland-80",
+    "epochId": "antike-griechenland",
+    "difficulty": 3,
+    "answer": 3,
+    "de": {
+      "question": "Wie heißt die gemeinsame griechische Umgangssprache der hellenistischen Welt?",
+      "choices": [
+        "Latein",
+        "Aramäisch",
+        "Dorisch",
+        "Koine"
+      ],
+      "explanation": "Die Koine verbreitete sich nach Alexanders Eroberungen vom Mittelmeer bis nach Zentralasien."
+    },
+    "en": {
+      "question": "What is the common Greek everyday language of the Hellenistic world called?",
+      "choices": [
+        "Latin",
+        "Aramaic",
+        "Doric",
+        "Koine"
+      ],
+      "explanation": "After Alexander's conquests, Koine spread from the Mediterranean to Central Asia."
+    }
+  }
+]

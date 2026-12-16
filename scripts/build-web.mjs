@@ -29,7 +29,7 @@ const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const WELLAPPS = process.argv.includes('--wellapps');
 const OUT = path.join(ROOT, WELLAPPS ? 'wg' : 'web');
 
-const ORDNER = ['css', 'js', 'data', 'icons', 'brand'];
+const ORDNER = ['css', 'js', 'data', 'icons', 'brand', 'images'];
 const DATEIEN = [
   'index.html',
   'manifest.webmanifest',

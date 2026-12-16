@@ -1,0 +1,730 @@
+[
+  {
+    "id": "q-zweiter-weltkrieg-53",
+    "epochId": "zweiter-weltkrieg",
+    "difficulty": 1,
+    "answer": 1,
+    "de": {
+      "question": "Welchen US-Stützpunkt auf Hawaii griff Japan am 7. Dezember 1941 überraschend an?",
+      "choices": [
+        "Midway",
+        "Pearl Harbor",
+        "Guam",
+        "Okinawa"
+      ],
+      "explanation": "Der Angriff auf die amerikanische Pazifikflotte in Pearl Harbor führte zum Kriegseintritt der USA."
+    },
+    "en": {
+      "question": "Which US base in Hawaii did Japan attack by surprise on December 7, 1941?",
+      "choices": [
+        "Midway",
+        "Pearl Harbor",
+        "Guam",
+        "Okinawa"
+      ],
+      "explanation": "The attack on the American Pacific Fleet at Pearl Harbor brought the United States into the war."
+    }
+  },
+  {
+    "id": "q-zweiter-weltkrieg-54",
+    "epochId": "zweiter-weltkrieg",
+    "difficulty": 1,
+    "answer": 0,
+    "de": {
+      "question": "An welchem Tag landeten die Westalliierten in der Normandie (D-Day)?",
+      "choices": [
+        "6. Juni 1944",
+        "1. September 1939",
+        "22. Juni 1941",
+        "8. Mai 1945"
+      ],
+      "explanation": "Am 6. Juni 1944 begann mit der größten Landungsoperation der Geschichte die Befreiung Westeuropas."
+    },
+    "en": {
+      "question": "On which day did the Western Allies land in Normandy (D-Day)?",
+      "choices": [
+        "June 6, 1944",
+        "September 1, 1939",
+        "June 22, 1941",
+        "May 8, 1945"
+      ],
+      "explanation": "On June 6, 1944, the largest amphibious landing in history began the liberation of Western Europe."
+    }
+  },
+  {
+    "id": "q-zweiter-weltkrieg-55",
+    "epochId": "zweiter-weltkrieg",
+    "difficulty": 1,
+    "answer": 3,
+    "de": {
+      "question": "In welcher Stadt versteckte sich Anne Frank mit ihrer Familie vor den Nationalsozialisten?",
+      "choices": [
+        "Berlin",
+        "Frankfurt am Main",
+        "Brüssel",
+        "Amsterdam"
+      ],
+      "explanation": "Die Familie lebte ab 1942 im Hinterhaus eines Amsterdamer Firmengebäudes, bis sie 1944 verraten wurde."
+    },
+    "en": {
+      "question": "In which city did Anne Frank and her family hide from the Nazis?",
+      "choices": [
+        "Berlin",
+        "Frankfurt am Main",
+        "Brussels",
+        "Amsterdam"
+      ],
+      "explanation": "From 1942 the family lived in the secret annex of an Amsterdam company building until they were betrayed in 1944."
+    }
+  },
+  {
+    "id": "q-zweiter-weltkrieg-56",
+    "epochId": "zweiter-weltkrieg",
+    "difficulty": 1,
+    "answer": 2,
+    "de": {
+      "question": "Auf welche Stadt warfen die USA am 6. August 1945 die erste Atombombe?",
+      "choices": [
+        "Nagasaki",
+        "Tokio",
+        "Hiroshima",
+        "Osaka"
+      ],
+      "explanation": "Die Bombe auf Hiroshima war der erste Einsatz einer Atomwaffe; drei Tage später folgte Nagasaki."
+    },
+    "en": {
+      "question": "On which city did the United States drop the first atomic bomb on August 6, 1945?",
+      "choices": [
+        "Nagasaki",
+        "Tokyo",
+        "Hiroshima",
+        "Osaka"
+      ],
+      "explanation": "The bomb on Hiroshima was the first use of a nuclear weapon; Nagasaki followed three days later."
+    }
+  },
+  {
+    "id": "q-zweiter-weltkrieg-57",
+    "epochId": "zweiter-weltkrieg",
+    "difficulty": 1,
+    "answer": 1,
+    "de": {
+      "question": "Welche Luftwaffe verhinderte 1940 in der Luftschlacht um England eine deutsche Invasion?",
+      "choices": [
+        "Die US Air Force",
+        "Die Royal Air Force",
+        "Die französische Luftwaffe",
+        "Die sowjetische Luftwaffe"
+      ],
+      "explanation": "Die britische Royal Air Force hielt der deutschen Luftwaffe stand, sodass die geplante Landung abgesagt wurde."
+    },
+    "en": {
+      "question": "Which air force prevented a German invasion in the Battle of Britain in 1940?",
+      "choices": [
+        "The US Air Force",
+        "The Royal Air Force",
+        "The French Air Force",
+        "The Soviet Air Force"
+      ],
+      "explanation": "Britain's Royal Air Force withstood the German Luftwaffe, so the planned landing was called off."
+    }
+  },
+  {
+    "id": "q-zweiter-weltkrieg-58",
+    "epochId": "zweiter-weltkrieg",
+    "difficulty": 1,
+    "answer": 0,
+    "de": {
+      "question": "Welcher Unternehmer rettete in seinen Fabriken rund 1.200 jüdische Zwangsarbeiter vor der Ermordung?",
+      "choices": [
+        "Oskar Schindler",
+        "Georg Elser",
+        "Claus von Stauffenberg",
+        "Dietrich Bonhoeffer"
+      ],
+      "explanation": "Oskar Schindler beschäftigte jüdische Häftlinge in Krakau und Brünnlitz und bewahrte sie so vor dem Tod."
+    },
+    "en": {
+      "question": "Which businessman saved about 1,200 Jewish forced laborers from murder in his factories?",
+      "choices": [
+        "Oskar Schindler",
+        "Georg Elser",
+        "Claus von Stauffenberg",
+        "Dietrich Bonhoeffer"
+      ],
+      "explanation": "Oskar Schindler employed Jewish prisoners in Kraków and Brünnlitz and thus saved them from death."
+    }
+  },
+  {
+    "id": "q-zweiter-weltkrieg-59",
+    "epochId": "zweiter-weltkrieg",
+    "difficulty": 1,
+    "answer": 3,
+    "de": {
+      "question": "Was geschah am 10. Mai 1933 in Berlin und vielen anderen Universitätsstädten?",
+      "choices": [
+        "Die Olympischen Spiele wurden eröffnet",
+        "Der Reichstag wurde aufgelöst",
+        "Die Autobahn wurde eingeweiht",
+        "Bücher unerwünschter Autoren wurden öffentlich verbrannt"
+      ],
+      "explanation": "Studenten verbrannten Werke jüdischer, linker und pazifistischer Schriftsteller, um sie aus dem Land zu verbannen."
+    },
+    "en": {
+      "question": "What happened on May 10, 1933, in Berlin and many other university towns?",
+      "choices": [
+        "The Olympic Games opened",
+        "The Reichstag was dissolved",
+        "The autobahn was inaugurated",
+        "Books by unwanted authors were publicly burned"
+      ],
+      "explanation": "Students burned works by Jewish, left-wing and pacifist writers in order to banish them from the country."
+    }
+  },
+  {
+    "id": "q-zweiter-weltkrieg-60",
+    "epochId": "zweiter-weltkrieg",
+    "difficulty": 1,
+    "answer": 2,
+    "de": {
+      "question": "Welche drei Staaten bildeten den Kern der Achsenmächte?",
+      "choices": [
+        "Deutschland, Österreich und Ungarn",
+        "Deutschland, Spanien und Italien",
+        "Deutschland, Italien und Japan",
+        "Deutschland, Japan und die Sowjetunion"
+      ],
+      "explanation": "Deutschland, Italien und Japan schlossen 1940 den Dreimächtepakt und kämpften gegen die Alliierten."
+    },
+    "en": {
+      "question": "Which three states formed the core of the Axis powers?",
+      "choices": [
+        "Germany, Austria and Hungary",
+        "Germany, Spain and Italy",
+        "Germany, Italy and Japan",
+        "Germany, Japan and the Soviet Union"
+      ],
+      "explanation": "Germany, Italy and Japan concluded the Tripartite Pact in 1940 and fought against the Allies."
+    }
+  },
+  {
+    "id": "q-zweiter-weltkrieg-61",
+    "epochId": "zweiter-weltkrieg",
+    "difficulty": 1,
+    "answer": 1,
+    "de": {
+      "question": "Wie hieß die politische Geheimpolizei des nationalsozialistischen Staates?",
+      "choices": [
+        "Tscheka",
+        "Gestapo",
+        "Stasi",
+        "KGB"
+      ],
+      "explanation": "Die Geheime Staatspolizei verfolgte politische Gegner und konnte Menschen ohne Gerichtsurteil in Lager einweisen."
+    },
+    "en": {
+      "question": "What was the name of the secret political police of the Nazi state?",
+      "choices": [
+        "Cheka",
+        "Gestapo",
+        "Stasi",
+        "KGB"
+      ],
+      "explanation": "The Secret State Police persecuted political opponents and could send people to camps without a court verdict."
+    }
+  },
+  {
+    "id": "q-zweiter-weltkrieg-62",
+    "epochId": "zweiter-weltkrieg",
+    "difficulty": 2,
+    "answer": 0,
+    "de": {
+      "question": "Welche Seeschlacht stoppte 1942 die japanische Ausdehnung im Pazifik?",
+      "choices": [
+        "Die Schlacht um Midway",
+        "Die Schlacht von El Alamein",
+        "Die Skagerrakschlacht",
+        "Die Schlacht bei Tsushima"
+      ],
+      "explanation": "Bei Midway versenkte die US-Marine im Juni 1942 vier japanische Flugzeugträger."
+    },
+    "en": {
+      "question": "Which naval battle halted Japanese expansion in the Pacific in 1942?",
+      "choices": [
+        "The Battle of Midway",
+        "The Battle of El Alamein",
+        "The Battle of Jutland",
+        "The Battle of Tsushima"
+      ],
+      "explanation": "At Midway in June 1942 the US Navy sank four Japanese aircraft carriers."
+    }
+  },
+  {
+    "id": "q-zweiter-weltkrieg-63",
+    "epochId": "zweiter-weltkrieg",
+    "difficulty": 2,
+    "answer": 3,
+    "de": {
+      "question": "Welches Ereignis im Februar 1933 nutzten die Nationalsozialisten als Vorwand, um die Grundrechte außer Kraft zu setzen?",
+      "choices": [
+        "Die Bücherverbrennung",
+        "Den Tod Hindenburgs",
+        "Den Austritt aus dem Völkerbund",
+        "Den Reichstagsbrand"
+      ],
+      "explanation": "Nach dem Brand des Reichstagsgebäudes setzte eine Notverordnung die wichtigsten Grundrechte außer Kraft."
+    },
+    "en": {
+      "question": "Which event in February 1933 did the Nazis use as a pretext to suspend basic rights?",
+      "choices": [
+        "The book burnings",
+        "Hindenburg's death",
+        "Leaving the League of Nations",
+        "The Reichstag fire"
+      ],
+      "explanation": "After the Reichstag building burned, an emergency decree suspended the most important basic rights."
+    }
+  },
+  {
+    "id": "q-zweiter-weltkrieg-64",
+    "epochId": "zweiter-weltkrieg",
+    "difficulty": 2,
+    "answer": 2,
+    "de": {
+      "question": "Soldaten welcher Armee befreiten im Januar 1945 das Lager Auschwitz?",
+      "choices": [
+        "Der US-Armee",
+        "Der britischen Armee",
+        "Der sowjetischen Roten Armee",
+        "Der polnischen Heimatarmee"
+      ],
+      "explanation": "Sowjetische Soldaten erreichten am 27. Januar 1945 Auschwitz und fanden noch rund 7.000 Überlebende vor."
+    },
+    "en": {
+      "question": "Soldiers of which army liberated the Auschwitz camp in January 1945?",
+      "choices": [
+        "The US Army",
+        "The British Army",
+        "The Soviet Red Army",
+        "The Polish Home Army"
+      ],
+      "explanation": "Soviet soldiers reached Auschwitz on January 27, 1945, and found about 7,000 survivors there."
+    }
+  },
+  {
+    "id": "q-zweiter-weltkrieg-65",
+    "epochId": "zweiter-weltkrieg",
+    "difficulty": 2,
+    "answer": 1,
+    "de": {
+      "question": "Unter welchem Beinamen wurde Generalfeldmarschall Erwin Rommel von der Propaganda gefeiert?",
+      "choices": [
+        "Eiserner Kanzler",
+        "Wüstenfuchs",
+        "Roter Baron",
+        "Marschall Vorwärts"
+      ],
+      "explanation": "Als Befehlshaber des Afrikakorps in Nordafrika wurde Rommel von der NS-Propaganda als „Wüstenfuchs“ dargestellt."
+    },
+    "en": {
+      "question": "By which nickname was Field Marshal Erwin Rommel celebrated by propaganda?",
+      "choices": [
+        "The Iron Chancellor",
+        "The Desert Fox",
+        "The Red Baron",
+        "Marshal Forward"
+      ],
+      "explanation": "As commander of the Afrika Korps in North Africa, Rommel was portrayed by Nazi propaganda as the \"Desert Fox.\""
+    }
+  },
+  {
+    "id": "q-zweiter-weltkrieg-66",
+    "epochId": "zweiter-weltkrieg",
+    "difficulty": 2,
+    "answer": 0,
+    "de": {
+      "question": "Wie endete Hitlers Leben im April 1945?",
+      "choices": [
+        "Er nahm sich im Berliner Bunker das Leben",
+        "Er wurde von Stauffenberg getötet",
+        "Er wurde in Nürnberg verurteilt",
+        "Er starb bei einem Flugzeugabsturz"
+      ],
+      "explanation": "Als sowjetische Truppen Berlin einnahmen, beging Hitler am 30. April 1945 im Bunker unter der Reichskanzlei Selbstmord."
+    },
+    "en": {
+      "question": "How did Hitler's life end in April 1945?",
+      "choices": [
+        "He took his own life in the Berlin bunker",
+        "He was killed by Stauffenberg",
+        "He was sentenced at Nuremberg",
+        "He died in a plane crash"
+      ],
+      "explanation": "As Soviet troops took Berlin, Hitler died by suicide on April 30, 1945, in the bunker beneath the Reich Chancellery."
+    }
+  },
+  {
+    "id": "q-zweiter-weltkrieg-67",
+    "epochId": "zweiter-weltkrieg",
+    "difficulty": 2,
+    "answer": 3,
+    "de": {
+      "question": "In welcher Stadt berieten die Siegermächte im Sommer 1945 über die Zukunft Deutschlands?",
+      "choices": [
+        "Jalta",
+        "Teheran",
+        "Nürnberg",
+        "Potsdam"
+      ],
+      "explanation": "Auf der Potsdamer Konferenz legten die USA, die Sowjetunion und Großbritannien die Grundzüge der Besatzung fest."
+    },
+    "en": {
+      "question": "In which city did the victorious powers discuss Germany's future in the summer of 1945?",
+      "choices": [
+        "Yalta",
+        "Tehran",
+        "Nuremberg",
+        "Potsdam"
+      ],
+      "explanation": "At the Potsdam Conference the US, the Soviet Union and Britain set out the basic terms of the occupation."
+    }
+  },
+  {
+    "id": "q-zweiter-weltkrieg-68",
+    "epochId": "zweiter-weltkrieg",
+    "difficulty": 2,
+    "answer": 2,
+    "de": {
+      "question": "Wie nennt man die Ermordung der SA-Führung um Ernst Röhm und anderer Gegner Ende Juni 1934?",
+      "choices": [
+        "Reichskristallnacht",
+        "Kapp-Putsch",
+        "Nacht der langen Messer",
+        "Bartholomäusnacht"
+      ],
+      "explanation": "Hitler ließ die SA-Spitze und weitere Gegner ohne Gerichtsverfahren töten und sicherte so seine Macht."
+    },
+    "en": {
+      "question": "What is the killing of the SA leadership around Ernst Röhm and other opponents in late June 1934 called?",
+      "choices": [
+        "Kristallnacht",
+        "The Kapp Putsch",
+        "The Night of the Long Knives",
+        "St. Bartholomew's Day Massacre"
+      ],
+      "explanation": "Hitler had the SA leadership and other opponents killed without trial and thereby secured his power."
+    }
+  },
+  {
+    "id": "q-zweiter-weltkrieg-69",
+    "epochId": "zweiter-weltkrieg",
+    "difficulty": 2,
+    "answer": 1,
+    "de": {
+      "question": "Aus welcher französischen Hafenstadt wurden im Frühjahr 1940 über 300.000 alliierte Soldaten nach England gerettet?",
+      "choices": [
+        "Calais",
+        "Dünkirchen",
+        "Le Havre",
+        "Brest"
+      ],
+      "explanation": "Mit Kriegs-, Fischer- und Privatbooten holten die Briten eingeschlossene Soldaten aus Dünkirchen über den Ärmelkanal."
+    },
+    "en": {
+      "question": "From which French port were more than 300,000 Allied soldiers evacuated to England in spring 1940?",
+      "choices": [
+        "Calais",
+        "Dunkirk",
+        "Le Havre",
+        "Brest"
+      ],
+      "explanation": "Using warships, fishing boats and private vessels, the British brought trapped soldiers from Dunkirk across the Channel."
+    }
+  },
+  {
+    "id": "q-zweiter-weltkrieg-70",
+    "epochId": "zweiter-weltkrieg",
+    "difficulty": 2,
+    "answer": 0,
+    "de": {
+      "question": "Welche beiden Staaten erklärten Deutschland am 3. September 1939 den Krieg?",
+      "choices": [
+        "Großbritannien und Frankreich",
+        "Die USA und Großbritannien",
+        "Frankreich und die Sowjetunion",
+        "Polen und Italien"
+      ],
+      "explanation": "Großbritannien und Frankreich hatten Polen Beistand zugesagt und erklärten nach dem deutschen Überfall den Krieg."
+    },
+    "en": {
+      "question": "Which two countries declared war on Germany on September 3, 1939?",
+      "choices": [
+        "Great Britain and France",
+        "The United States and Great Britain",
+        "France and the Soviet Union",
+        "Poland and Italy"
+      ],
+      "explanation": "Great Britain and France had promised to support Poland and declared war after the German invasion."
+    }
+  },
+  {
+    "id": "q-zweiter-weltkrieg-71",
+    "epochId": "zweiter-weltkrieg",
+    "difficulty": 2,
+    "answer": 3,
+    "de": {
+      "question": "Welcher US-Präsident ordnete 1945 den Einsatz der Atombomben gegen Japan an?",
+      "choices": [
+        "Franklin D. Roosevelt",
+        "Dwight D. Eisenhower",
+        "Herbert Hoover",
+        "Harry S. Truman"
+      ],
+      "explanation": "Truman war nach Roosevelts Tod im April 1945 Präsident geworden und gab im August den Befehl."
+    },
+    "en": {
+      "question": "Which US president ordered the use of atomic bombs against Japan in 1945?",
+      "choices": [
+        "Franklin D. Roosevelt",
+        "Dwight D. Eisenhower",
+        "Herbert Hoover",
+        "Harry S. Truman"
+      ],
+      "explanation": "Truman had become president after Roosevelt's death in April 1945 and gave the order in August."
+    }
+  },
+  {
+    "id": "q-zweiter-weltkrieg-72",
+    "epochId": "zweiter-weltkrieg",
+    "difficulty": 3,
+    "answer": 2,
+    "de": {
+      "question": "Auf welchem Schiff unterzeichnete Japan am 2. September 1945 die Kapitulation?",
+      "choices": [
+        "Auf dem Flugzeugträger Enterprise",
+        "Auf der Yamato",
+        "Auf dem US-Schlachtschiff Missouri",
+        "Auf der HMS Prince of Wales"
+      ],
+      "explanation": "In der Bucht von Tokio unterschrieben japanische Vertreter an Bord der USS Missouri; damit endete der Krieg."
+    },
+    "en": {
+      "question": "On which ship did Japan sign its surrender on September 2, 1945?",
+      "choices": [
+        "The aircraft carrier Enterprise",
+        "The Yamato",
+        "The US battleship Missouri",
+        "HMS Prince of Wales"
+      ],
+      "explanation": "Japanese representatives signed aboard USS Missouri in Tokyo Bay, which ended the war."
+    }
+  },
+  {
+    "id": "q-zweiter-weltkrieg-73",
+    "epochId": "zweiter-weltkrieg",
+    "difficulty": 3,
+    "answer": 1,
+    "de": {
+      "question": "Welche Ämter vereinigte Hitler nach dem Tod Hindenburgs im August 1934 in seiner Person?",
+      "choices": [
+        "Reichskanzler und Außenminister",
+        "Reichskanzler und Reichspräsident",
+        "Reichspräsident und bayerischer Ministerpräsident",
+        "Reichstagspräsident und Reichskanzler"
+      ],
+      "explanation": "Hitler nannte sich fortan „Führer und Reichskanzler“; die Soldaten mussten einen Eid auf ihn persönlich leisten."
+    },
+    "en": {
+      "question": "Which offices did Hitler combine in his person after Hindenburg's death in August 1934?",
+      "choices": [
+        "Chancellor and Foreign Minister",
+        "Chancellor and President",
+        "President and Bavarian prime minister",
+        "President of the Reichstag and Chancellor"
+      ],
+      "explanation": "Hitler now called himself \"Führer and Reich Chancellor\"; soldiers had to swear an oath to him personally."
+    }
+  },
+  {
+    "id": "q-zweiter-weltkrieg-74",
+    "epochId": "zweiter-weltkrieg",
+    "difficulty": 3,
+    "answer": 0,
+    "de": {
+      "question": "Wie hieß das US-Gesetz von 1941, mit dem die USA Großbritannien und später die Sowjetunion mit Kriegsmaterial versorgten?",
+      "choices": [
+        "Leih- und Pachtgesetz (Lend-Lease)",
+        "Marshallplan",
+        "Neutralitätsgesetz",
+        "New Deal"
+      ],
+      "explanation": "Das Leih- und Pachtgesetz erlaubte Lieferungen ohne sofortige Bezahlung, noch bevor die USA selbst im Krieg waren."
+    },
+    "en": {
+      "question": "What was the name of the 1941 US law under which the United States supplied war materials to Britain and later the Soviet Union?",
+      "choices": [
+        "Lend-Lease Act",
+        "Marshall Plan",
+        "Neutrality Act",
+        "New Deal"
+      ],
+      "explanation": "Lend-Lease allowed deliveries without immediate payment, even before the US itself was at war."
+    }
+  },
+  {
+    "id": "q-zweiter-weltkrieg-75",
+    "epochId": "zweiter-weltkrieg",
+    "difficulty": 3,
+    "answer": 3,
+    "de": {
+      "question": "Welche gemeinsame Erklärung verkündeten Roosevelt und Churchill im August 1941 über die Ziele einer Nachkriegsordnung?",
+      "choices": [
+        "Die Potsdamer Erklärung",
+        "Die Balfour-Erklärung",
+        "Die Truman-Doktrin",
+        "Die Atlantik-Charta"
+      ],
+      "explanation": "In der Atlantik-Charta bekannten sich beide zu Selbstbestimmung und Verzicht auf Gebietsgewinne; sie wurde ein Grundstein der UN."
+    },
+    "en": {
+      "question": "Which joint declaration on the goals of a postwar order did Roosevelt and Churchill issue in August 1941?",
+      "choices": [
+        "The Potsdam Declaration",
+        "The Balfour Declaration",
+        "The Truman Doctrine",
+        "The Atlantic Charter"
+      ],
+      "explanation": "In the Atlantic Charter both committed to self-determination and no territorial gains; it became a foundation of the UN."
+    }
+  },
+  {
+    "id": "q-zweiter-weltkrieg-76",
+    "epochId": "zweiter-weltkrieg",
+    "difficulty": 3,
+    "answer": 2,
+    "de": {
+      "question": "Welcher schwedische Diplomat rettete 1944 in Budapest Zehntausende Jüdinnen und Juden mit Schutzpässen?",
+      "choices": [
+        "Folke Bernadotte",
+        "Dag Hammarskjöld",
+        "Raoul Wallenberg",
+        "Carl Lutz"
+      ],
+      "explanation": "Wallenberg stellte schwedische Schutzpässe aus und richtete geschützte Häuser ein; 1945 verschwand er in sowjetischer Haft."
+    },
+    "en": {
+      "question": "Which Swedish diplomat saved tens of thousands of Jews in Budapest in 1944 with protective passports?",
+      "choices": [
+        "Folke Bernadotte",
+        "Dag Hammarskjöld",
+        "Raoul Wallenberg",
+        "Carl Lutz"
+      ],
+      "explanation": "Wallenberg issued Swedish protective passports and set up safe houses; in 1945 he disappeared in Soviet custody."
+    }
+  },
+  {
+    "id": "q-zweiter-weltkrieg-77",
+    "epochId": "zweiter-weltkrieg",
+    "difficulty": 3,
+    "answer": 1,
+    "de": {
+      "question": "Bei welcher Stadt fand im Juli 1943 eine der größten Panzerschlachten der Geschichte statt?",
+      "choices": [
+        "Smolensk",
+        "Kursk",
+        "Charkiw",
+        "Minsk"
+      ],
+      "explanation": "Der deutsche Angriff bei Kursk scheiterte; danach lag die Initiative an der Ostfront endgültig bei der Roten Armee."
+    },
+    "en": {
+      "question": "Near which city did one of the largest tank battles in history take place in July 1943?",
+      "choices": [
+        "Smolensk",
+        "Kursk",
+        "Kharkiv",
+        "Minsk"
+      ],
+      "explanation": "The German offensive at Kursk failed; afterward the initiative on the Eastern Front lay with the Red Army for good."
+    }
+  },
+  {
+    "id": "q-zweiter-weltkrieg-78",
+    "epochId": "zweiter-weltkrieg",
+    "difficulty": 3,
+    "answer": 0,
+    "de": {
+      "question": "Welche polnische Untergrundarmee erhob sich im August 1944 in Warschau gegen die deutsche Besatzung?",
+      "choices": [
+        "Die Heimatarmee (Armia Krajowa)",
+        "Die Jüdische Kampforganisation",
+        "Die Rote Armee",
+        "Die Legion Condor"
+      ],
+      "explanation": "Der Warschauer Aufstand der Heimatarmee dauerte gut zwei Monate und wurde von den deutschen Truppen niedergeschlagen."
+    },
+    "en": {
+      "question": "Which Polish underground army rose up against the German occupation in Warsaw in August 1944?",
+      "choices": [
+        "The Home Army (Armia Krajowa)",
+        "The Jewish Combat Organization",
+        "The Red Army",
+        "The Condor Legion"
+      ],
+      "explanation": "The Home Army's Warsaw Uprising lasted just over two months and was crushed by German troops."
+    }
+  },
+  {
+    "id": "q-zweiter-weltkrieg-79",
+    "epochId": "zweiter-weltkrieg",
+    "difficulty": 3,
+    "answer": 3,
+    "de": {
+      "question": "Was geschah im Juli 1943 mit dem italienischen Diktator Benito Mussolini?",
+      "choices": [
+        "Er erklärte den USA den Krieg",
+        "Er wurde zum König gekrönt",
+        "Er floh nach Spanien",
+        "Er wurde abgesetzt und verhaftet"
+      ],
+      "explanation": "Nach der Landung der Alliierten auf Sizilien setzten der Faschistische Großrat und der König Mussolini ab."
+    },
+    "en": {
+      "question": "What happened to the Italian dictator Benito Mussolini in July 1943?",
+      "choices": [
+        "He declared war on the United States",
+        "He was crowned king",
+        "He fled to Spain",
+        "He was deposed and arrested"
+      ],
+      "explanation": "After the Allied landing in Sicily, the Fascist Grand Council and the king removed Mussolini from power."
+    }
+  },
+  {
+    "id": "q-zweiter-weltkrieg-80",
+    "epochId": "zweiter-weltkrieg",
+    "difficulty": 3,
+    "answer": 2,
+    "de": {
+      "question": "In welcher Stadt trafen sich Roosevelt, Churchill und Stalin Ende 1943 zum ersten Mal gemeinsam?",
+      "choices": [
+        "Jalta",
+        "Potsdam",
+        "Teheran",
+        "Kairo"
+      ],
+      "explanation": "Auf der Konferenz von Teheran sagten die Westalliierten die Landung in Frankreich für 1944 zu."
+    },
+    "en": {
+      "question": "In which city did Roosevelt, Churchill and Stalin meet together for the first time at the end of 1943?",
+      "choices": [
+        "Yalta",
+        "Potsdam",
+        "Tehran",
+        "Cairo"
+      ],
+      "explanation": "At the Tehran Conference the Western Allies committed to a landing in France in 1944."
+    }
+  }
+]

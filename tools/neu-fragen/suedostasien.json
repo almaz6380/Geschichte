@@ -1,0 +1,730 @@
+[
+  {
+    "id": "q-suedostasien-53",
+    "epochId": "suedostasien",
+    "difficulty": 1,
+    "answer": 0,
+    "de": {
+      "question": "Welchem Hindugott war Angkor Wat ursprünglich geweiht?",
+      "choices": [
+        "Vishnu",
+        "Shiva",
+        "Brahma",
+        "Indra"
+      ],
+      "explanation": "Suryavarman II. ließ Angkor Wat im 12. Jahrhundert als Tempel für Vishnu errichten; später wurde es ein buddhistisches Heiligtum."
+    },
+    "en": {
+      "question": "To which Hindu god was Angkor Wat originally dedicated?",
+      "choices": [
+        "Vishnu",
+        "Shiva",
+        "Brahma",
+        "Indra"
+      ],
+      "explanation": "Suryavarman II built Angkor Wat in the 12th century as a temple to Vishnu; it later became a Buddhist sanctuary."
+    }
+  },
+  {
+    "id": "q-suedostasien-54",
+    "epochId": "suedostasien",
+    "difficulty": 1,
+    "answer": 3,
+    "de": {
+      "question": "Welcher Seefahrer fiel 1521 auf der philippinischen Insel Mactan?",
+      "choices": [
+        "Vasco da Gama",
+        "Christoph Kolumbus",
+        "Francis Drake",
+        "Ferdinand Magellan"
+      ],
+      "explanation": "Magellan erreichte 1521 die Philippinen und fiel auf Mactan im Kampf gegen die Krieger Lapulapus."
+    },
+    "en": {
+      "question": "Which navigator was killed in 1521 on the Philippine island of Mactan?",
+      "choices": [
+        "Vasco da Gama",
+        "Christopher Columbus",
+        "Francis Drake",
+        "Ferdinand Magellan"
+      ],
+      "explanation": "Magellan reached the Philippines in 1521 and died on Mactan fighting the warriors of Lapulapu."
+    }
+  },
+  {
+    "id": "q-suedostasien-55",
+    "epochId": "suedostasien",
+    "difficulty": 1,
+    "answer": 2,
+    "de": {
+      "question": "Welche heutige Stadt hieß früher Thăng Long und war ab 1010 Hauptstadt Vietnams?",
+      "choices": [
+        "Huế",
+        "Saigon",
+        "Hanoi",
+        "Đà Nẵng"
+      ],
+      "explanation": "1010 wurde Thăng Long Hauptstadt; die Stadt heißt heute Hanoi und ist wieder die Hauptstadt Vietnams."
+    },
+    "en": {
+      "question": "Which present-day city was once called Thăng Long and became Vietnam's capital in 1010?",
+      "choices": [
+        "Huế",
+        "Saigon",
+        "Hanoi",
+        "Da Nang"
+      ],
+      "explanation": "Thăng Long became the capital in 1010; today the city is called Hanoi and is again Vietnam's capital."
+    }
+  },
+  {
+    "id": "q-suedostasien-56",
+    "epochId": "suedostasien",
+    "difficulty": 1,
+    "answer": 1,
+    "de": {
+      "question": "An welchem Fluss liegt Pagan, das Zentrum des ersten Reiches im heutigen Myanmar?",
+      "choices": [
+        "Mekong",
+        "Irrawaddy",
+        "Chao Phraya",
+        "Roter Fluss"
+      ],
+      "explanation": "Pagan liegt in der Ebene am Irrawaddy, wo Tausende Tempel, Stupas und Klöster entstanden."
+    },
+    "en": {
+      "question": "On which river does Pagan, center of the first kingdom in present-day Myanmar, lie?",
+      "choices": [
+        "Mekong",
+        "Irrawaddy",
+        "Chao Phraya",
+        "Red River"
+      ],
+      "explanation": "Pagan lies on the plain beside the Irrawaddy, where thousands of temples, stupas and monasteries were built."
+    }
+  },
+  {
+    "id": "q-suedostasien-57",
+    "epochId": "suedostasien",
+    "difficulty": 1,
+    "answer": 0,
+    "de": {
+      "question": "Welches Land hat heute die meisten Muslime der Welt?",
+      "choices": [
+        "Indonesien",
+        "Malaysia",
+        "Philippinen",
+        "Thailand"
+      ],
+      "explanation": "Der Islam verbreitete sich über die Häfen im ganzen Archipel; heute leben in Indonesien mehr Muslime als in jedem anderen Land."
+    },
+    "en": {
+      "question": "Which country has the largest Muslim population in the world today?",
+      "choices": [
+        "Indonesia",
+        "Malaysia",
+        "The Philippines",
+        "Thailand"
+      ],
+      "explanation": "Islam spread through the ports of the archipelago; today Indonesia has more Muslims than any other country."
+    }
+  },
+  {
+    "id": "q-suedostasien-58",
+    "epochId": "suedostasien",
+    "difficulty": 1,
+    "answer": 3,
+    "de": {
+      "question": "Welchen Beruf hatte der philippinische Schriftsteller José Rizal?",
+      "choices": [
+        "Seefahrer",
+        "Offizier",
+        "Kaufmann",
+        "Arzt"
+      ],
+      "explanation": "Rizal studierte Medizin in Manila, Madrid und Heidelberg und arbeitete als Arzt."
+    },
+    "en": {
+      "question": "What was the profession of the Filipino writer José Rizal?",
+      "choices": [
+        "Sailor",
+        "Army officer",
+        "Merchant",
+        "Physician"
+      ],
+      "explanation": "Rizal studied medicine in Manila, Madrid and Heidelberg and worked as a physician."
+    }
+  },
+  {
+    "id": "q-suedostasien-59",
+    "epochId": "suedostasien",
+    "difficulty": 1,
+    "answer": 2,
+    "de": {
+      "question": "Welche Religion wurde unter spanischer Herrschaft zur Mehrheitsreligion der Philippinen?",
+      "choices": [
+        "Der Islam",
+        "Der Buddhismus",
+        "Der Katholizismus",
+        "Der Hinduismus"
+      ],
+      "explanation": "Ordensleute verbreiteten den katholischen Glauben, der auf den Philippinen bis heute die meisten Anhänger hat."
+    },
+    "en": {
+      "question": "Which religion became the majority faith of the Philippines under Spanish rule?",
+      "choices": [
+        "Islam",
+        "Buddhism",
+        "Catholicism",
+        "Hinduism"
+      ],
+      "explanation": "Members of religious orders spread the Catholic faith, which still has the most followers in the Philippines."
+    }
+  },
+  {
+    "id": "q-suedostasien-60",
+    "epochId": "suedostasien",
+    "difficulty": 1,
+    "answer": 1,
+    "de": {
+      "question": "Welches Bauwerk ist heute das Nationalsymbol Kambodschas und steht auf seiner Flagge?",
+      "choices": [
+        "Borobudur",
+        "Angkor Wat",
+        "Die Shwezigon-Pagode",
+        "Prambanan"
+      ],
+      "explanation": "Angkor Wat ist die größte Tempelanlage der Welt und als Nationalsymbol auf der Flagge Kambodschas abgebildet."
+    },
+    "en": {
+      "question": "Which building is Cambodia's national symbol and appears on its flag?",
+      "choices": [
+        "Borobudur",
+        "Angkor Wat",
+        "The Shwezigon Pagoda",
+        "Prambanan"
+      ],
+      "explanation": "Angkor Wat is the largest temple complex in the world and appears on Cambodia's flag as the national symbol."
+    }
+  },
+  {
+    "id": "q-suedostasien-61",
+    "epochId": "suedostasien",
+    "difficulty": 1,
+    "answer": 0,
+    "de": {
+      "question": "In welchem heutigen Land lag Ayutthaya, über 400 Jahre lang Hauptstadt Siams?",
+      "choices": [
+        "Thailand",
+        "Kambodscha",
+        "Myanmar",
+        "Laos"
+      ],
+      "explanation": "Ayutthaya lag auf einer Insel im Chao Phraya im heutigen Thailand und war von 1351 bis 1767 Hauptstadt."
+    },
+    "en": {
+      "question": "In which present-day country was Ayutthaya, the capital of Siam for over 400 years?",
+      "choices": [
+        "Thailand",
+        "Cambodia",
+        "Myanmar",
+        "Laos"
+      ],
+      "explanation": "Ayutthaya lay on an island in the Chao Phraya in present-day Thailand and was the capital from 1351 to 1767."
+    }
+  },
+  {
+    "id": "q-suedostasien-62",
+    "epochId": "suedostasien",
+    "difficulty": 2,
+    "answer": 3,
+    "de": {
+      "question": "Welcher Khmer-König ließ Angkor Wat errichten?",
+      "choices": [
+        "Jayavarman VII.",
+        "Jayavarman II.",
+        "Indravarman I.",
+        "Suryavarman II."
+      ],
+      "explanation": "Suryavarman II. ließ Angkor Wat in der ersten Hälfte des 12. Jahrhunderts als Tempel und eigenes Grabmal bauen."
+    },
+    "en": {
+      "question": "Which Khmer king had Angkor Wat built?",
+      "choices": [
+        "Jayavarman VII",
+        "Jayavarman II",
+        "Indravarman I",
+        "Suryavarman II"
+      ],
+      "explanation": "Suryavarman II built Angkor Wat in the first half of the 12th century as a temple and his own tomb."
+    }
+  },
+  {
+    "id": "q-suedostasien-63",
+    "epochId": "suedostasien",
+    "difficulty": 2,
+    "answer": 2,
+    "de": {
+      "question": "Zu welchem Hafen in Mexiko fuhr die Manila-Galeone?",
+      "choices": [
+        "Veracruz",
+        "Havanna",
+        "Acapulco",
+        "Cartagena"
+      ],
+      "explanation": "Bis 1815 fuhr die Galeone von Manila nach Acapulco und tauschte chinesische Seide und Porzellan gegen amerikanisches Silber."
+    },
+    "en": {
+      "question": "To which port in Mexico did the Manila galleon sail?",
+      "choices": [
+        "Veracruz",
+        "Havana",
+        "Acapulco",
+        "Cartagena"
+      ],
+      "explanation": "Until 1815 the galleon sailed from Manila to Acapulco, trading Chinese silk and porcelain for American silver."
+    }
+  },
+  {
+    "id": "q-suedostasien-64",
+    "epochId": "suedostasien",
+    "difficulty": 2,
+    "answer": 1,
+    "de": {
+      "question": "Welchen Roman veröffentlichte José Rizal 1887 in Berlin?",
+      "choices": [
+        "Max Havelaar",
+        "Noli me tangere",
+        "Don Quijote",
+        "Hundert Jahre Einsamkeit"
+      ],
+      "explanation": "„Noli me tangere“ schildert die Willkür der spanischen Kolonialbeamten; 1891 folgte „El Filibusterismo“."
+    },
+    "en": {
+      "question": "Which novel did José Rizal publish in Berlin in 1887?",
+      "choices": [
+        "Max Havelaar",
+        "Noli Me Tángere",
+        "Don Quixote",
+        "One Hundred Years of Solitude"
+      ],
+      "explanation": "Noli Me Tángere depicts the arbitrary rule of Spanish colonial officials; El Filibusterismo followed in 1891."
+    }
+  },
+  {
+    "id": "q-suedostasien-65",
+    "epochId": "suedostasien",
+    "difficulty": 2,
+    "answer": 0,
+    "de": {
+      "question": "Wie hieß die Insel Singapur, bevor die Briten sie erwarben?",
+      "choices": [
+        "Temasek",
+        "Malakka",
+        "Johor",
+        "Penang"
+      ],
+      "explanation": "Parameswara floh nach Temasek, dem heutigen Singapur, bevor er um 1400 Malakka gründete."
+    },
+    "en": {
+      "question": "What was the island of Singapore called before the British acquired it?",
+      "choices": [
+        "Temasek",
+        "Malacca",
+        "Johor",
+        "Penang"
+      ],
+      "explanation": "Parameswara fled to Temasek, present-day Singapore, before founding Malacca around 1400."
+    }
+  },
+  {
+    "id": "q-suedostasien-66",
+    "epochId": "suedostasien",
+    "difficulty": 2,
+    "answer": 3,
+    "de": {
+      "question": "Gegen welche chinesische Dynastie führte Lê Lợi ab 1418 seinen Aufstand?",
+      "choices": [
+        "Yuan",
+        "Qing",
+        "Song",
+        "Ming"
+      ],
+      "explanation": "Die Ming hatten Đại Việt 1407 erobert; Lê Lợi vertrieb sie und bestieg 1428 als Kaiser den Thron."
+    },
+    "en": {
+      "question": "Against which Chinese dynasty did Lê Lợi lead his uprising from 1418?",
+      "choices": [
+        "Yuan",
+        "Qing",
+        "Song",
+        "Ming"
+      ],
+      "explanation": "The Ming had conquered Đại Việt in 1407; Lê Lợi drove them out and took the throne as emperor in 1428."
+    }
+  },
+  {
+    "id": "q-suedostasien-67",
+    "epochId": "suedostasien",
+    "difficulty": 2,
+    "answer": 2,
+    "de": {
+      "question": "Wer plünderte 1177 die Khmer-Hauptstadt Angkor?",
+      "choices": [
+        "Die Mongolen",
+        "Truppen aus Ayutthaya",
+        "Truppen aus Champa",
+        "Die Birmanen"
+      ],
+      "explanation": "1177 plünderten die Cham Angkor; Jayavarman VII. vertrieb sie und wurde 1181 gekrönt."
+    },
+    "en": {
+      "question": "Who sacked the Khmer capital of Angkor in 1177?",
+      "choices": [
+        "The Mongols",
+        "Troops from Ayutthaya",
+        "Troops from Champa",
+        "The Burmese"
+      ],
+      "explanation": "In 1177 the Cham sacked Angkor; Jayavarman VII drove them out and was crowned in 1181."
+    }
+  },
+  {
+    "id": "q-suedostasien-68",
+    "epochId": "suedostasien",
+    "difficulty": 2,
+    "answer": 1,
+    "de": {
+      "question": "Welche Dynastie begründete Rama I. 1782 in Siam?",
+      "choices": [
+        "Die Konbaung-Dynastie",
+        "Die Chakri-Dynastie",
+        "Die Nguyễn-Dynastie",
+        "Die Lê-Dynastie"
+      ],
+      "explanation": "Rama I. begründete 1782 die Chakri-Dynastie, die bis heute das Königshaus Thailands stellt."
+    },
+    "en": {
+      "question": "Which dynasty did Rama I found in Siam in 1782?",
+      "choices": [
+        "The Konbaung dynasty",
+        "The Chakri dynasty",
+        "The Nguyễn dynasty",
+        "The Lê dynasty"
+      ],
+      "explanation": "Rama I founded the Chakri dynasty in 1782; it is still Thailand's royal house today."
+    }
+  },
+  {
+    "id": "q-suedostasien-69",
+    "epochId": "suedostasien",
+    "difficulty": 2,
+    "answer": 0,
+    "de": {
+      "question": "Welcher javanische Prinz führte 1825 bis 1830 den Java-Krieg gegen die Niederländer?",
+      "choices": [
+        "Diponegoro",
+        "Raden Wijaya",
+        "Hayam Wuruk",
+        "Gajah Mada"
+      ],
+      "explanation": "Prinz Diponegoro aus Yogyakarta erhob sich 1825; 1830 wurde er bei Verhandlungen gefangen genommen und verbannt."
+    },
+    "en": {
+      "question": "Which Javanese prince led the Java War against the Dutch from 1825 to 1830?",
+      "choices": [
+        "Diponegoro",
+        "Raden Wijaya",
+        "Hayam Wuruk",
+        "Gajah Mada"
+      ],
+      "explanation": "Prince Diponegoro of Yogyakarta rose up in 1825; in 1830 he was seized during negotiations and exiled."
+    }
+  },
+  {
+    "id": "q-suedostasien-70",
+    "epochId": "suedostasien",
+    "difficulty": 2,
+    "answer": 3,
+    "de": {
+      "question": "Wer gründete 1892 in Manila den Geheimbund Katipunan?",
+      "choices": [
+        "José Rizal",
+        "Emilio Aguinaldo",
+        "Lapulapu",
+        "Andrés Bonifacio"
+      ],
+      "explanation": "Andrés Bonifacio gründete die Katipunan, die die Unabhängigkeit mit Waffen erkämpfen wollte."
+    },
+    "en": {
+      "question": "Who founded the secret society Katipunan in Manila in 1892?",
+      "choices": [
+        "José Rizal",
+        "Emilio Aguinaldo",
+        "Lapulapu",
+        "Andrés Bonifacio"
+      ],
+      "explanation": "Andrés Bonifacio founded the Katipunan, which aimed to win independence by armed struggle."
+    }
+  },
+  {
+    "id": "q-suedostasien-71",
+    "epochId": "suedostasien",
+    "difficulty": 2,
+    "answer": 2,
+    "de": {
+      "question": "Welche Schwestern führten in Vietnam einen berühmten Aufstand gegen die chinesische Herrschaft?",
+      "choices": [
+        "Die Tây-Sơn-Schwestern",
+        "Die Lê-Schwestern",
+        "Die Trưng-Schwestern",
+        "Die Trần-Schwestern"
+      ],
+      "explanation": "Die Schwestern Trưng erhoben sich im 1. Jahrhundert n. Chr. gegen die Han und werden in Vietnam als Heldinnen verehrt."
+    },
+    "en": {
+      "question": "Which sisters led a famous uprising in Vietnam against Chinese rule?",
+      "choices": [
+        "The Tây Sơn sisters",
+        "The Lê sisters",
+        "The Trưng sisters",
+        "The Trần sisters"
+      ],
+      "explanation": "The Trưng sisters rose against the Han in the 1st century AD and are honored as heroines in Vietnam."
+    }
+  },
+  {
+    "id": "q-suedostasien-72",
+    "epochId": "suedostasien",
+    "difficulty": 3,
+    "answer": 1,
+    "de": {
+      "question": "Welche Festung ließen die Portugiesen nach 1511 in Malakka bauen?",
+      "choices": [
+        "Fort Zeelandia",
+        "A Famosa",
+        "Fort St. George",
+        "Intramuros"
+      ],
+      "explanation": "Albuquerque ließ in Malakka die Festung A Famosa errichten, um den eroberten Hafen zu sichern."
+    },
+    "en": {
+      "question": "Which fortress did the Portuguese build in Malacca after 1511?",
+      "choices": [
+        "Fort Zeelandia",
+        "A Famosa",
+        "Fort St. George",
+        "Intramuros"
+      ],
+      "explanation": "Albuquerque had the fortress A Famosa built in Malacca to secure the captured port."
+    }
+  },
+  {
+    "id": "q-suedostasien-73",
+    "epochId": "suedostasien",
+    "difficulty": 3,
+    "answer": 0,
+    "de": {
+      "question": "Welches südindische Reich griff 1025 Srivijaya an?",
+      "choices": [
+        "Das Chola-Reich",
+        "Das Gupta-Reich",
+        "Das Maurya-Reich",
+        "Das Mogulreich"
+      ],
+      "explanation": "Nach dem Angriff der Chola 1025 verlor Srivijaya an Bedeutung und zerfiel im 13. Jahrhundert."
+    },
+    "en": {
+      "question": "Which South Indian empire attacked Srivijaya in 1025?",
+      "choices": [
+        "The Chola Empire",
+        "The Gupta Empire",
+        "The Maurya Empire",
+        "The Mughal Empire"
+      ],
+      "explanation": "After the Chola attack in 1025, Srivijaya declined and broke apart in the 13th century."
+    }
+  },
+  {
+    "id": "q-suedostasien-74",
+    "epochId": "suedostasien",
+    "difficulty": 3,
+    "answer": 3,
+    "de": {
+      "question": "Welche Mon-Stadt eroberte Anawrahta nach der Überlieferung 1057, um Schriften des Theravada nach Pagan zu holen?",
+      "choices": [
+        "Mandalay",
+        "Rangun",
+        "Ava",
+        "Thaton"
+      ],
+      "explanation": "Aus Thaton brachte Anawrahta Mönche, Handwerker und heilige Schriften des Theravada-Buddhismus nach Pagan."
+    },
+    "en": {
+      "question": "According to tradition, which Mon city did Anawrahta conquer in 1057 to bring Theravada scriptures to Pagan?",
+      "choices": [
+        "Mandalay",
+        "Rangoon",
+        "Ava",
+        "Thaton"
+      ],
+      "explanation": "From Thaton, Anawrahta brought monks, craftsmen and Theravada Buddhist scriptures to Pagan."
+    }
+  },
+  {
+    "id": "q-suedostasien-75",
+    "epochId": "suedostasien",
+    "difficulty": 3,
+    "answer": 2,
+    "de": {
+      "question": "Welcher General vertrieb nach dem Fall Ayutthayas 1767 die Birmanen und regierte von Thonburi aus?",
+      "choices": [
+        "Mongkut",
+        "Alaungpaya",
+        "Taksin",
+        "Rama I."
+      ],
+      "explanation": "Taksin sammelte Truppen, vertrieb die Birmanen und machte Thonburi zu seiner Hauptstadt."
+    },
+    "en": {
+      "question": "Which general drove out the Burmese after the fall of Ayutthaya in 1767 and ruled from Thonburi?",
+      "choices": [
+        "Mongkut",
+        "Alaungpaya",
+        "Taksin",
+        "Rama I"
+      ],
+      "explanation": "Taksin gathered troops, drove out the Burmese and made Thonburi his capital."
+    }
+  },
+  {
+    "id": "q-suedostasien-76",
+    "epochId": "suedostasien",
+    "difficulty": 3,
+    "answer": 1,
+    "de": {
+      "question": "Unter welchem König öffnete Siam 1855 mit dem Bowring-Vertrag seinen Handel für Großbritannien?",
+      "choices": [
+        "Chulalongkorn",
+        "Mongkut",
+        "Taksin",
+        "Ramkhamhaeng"
+      ],
+      "explanation": "König Mongkut, Vater Chulalongkorns, schloss 1855 den Bowring-Vertrag und öffnete Siam dem Handel."
+    },
+    "en": {
+      "question": "Under which king did Siam open its trade to Britain with the Bowring Treaty of 1855?",
+      "choices": [
+        "Chulalongkorn",
+        "Mongkut",
+        "Taksin",
+        "Ramkhamhaeng"
+      ],
+      "explanation": "King Mongkut, Chulalongkorn's father, signed the Bowring Treaty in 1855 and opened Siam to trade."
+    }
+  },
+  {
+    "id": "q-suedostasien-77",
+    "epochId": "suedostasien",
+    "difficulty": 3,
+    "answer": 0,
+    "de": {
+      "question": "Welcher birmanische König gründete 1857 Mandalay als neue Hauptstadt?",
+      "choices": [
+        "Mindon",
+        "Thibaw",
+        "Alaungpaya",
+        "Anawrahta"
+      ],
+      "explanation": "König Mindon gründete 1857 Mandalay und versuchte, sein Reich behutsam zu modernisieren."
+    },
+    "en": {
+      "question": "Which Burmese king founded Mandalay as a new capital in 1857?",
+      "choices": [
+        "Mindon",
+        "Thibaw",
+        "Alaungpaya",
+        "Anawrahta"
+      ],
+      "explanation": "King Mindon founded Mandalay in 1857 and tried to modernize his kingdom cautiously."
+    }
+  },
+  {
+    "id": "q-suedostasien-78",
+    "epochId": "suedostasien",
+    "difficulty": 3,
+    "answer": 3,
+    "de": {
+      "question": "Mit welchem Vertrag endete 1826 der Erste Anglo-Birmanische Krieg?",
+      "choices": [
+        "Mit dem Vertrag von Nanking",
+        "Mit dem Vertrag von Paris",
+        "Mit dem Vertrag von Tordesillas",
+        "Mit dem Vertrag von Yandabo"
+      ],
+      "explanation": "Im Vertrag von Yandabo musste Birma Assam, Manipur, Arakan und Tenasserim abtreten und eine Entschädigung zahlen."
+    },
+    "en": {
+      "question": "Which treaty ended the First Anglo-Burmese War in 1826?",
+      "choices": [
+        "The Treaty of Nanking",
+        "The Treaty of Paris",
+        "The Treaty of Tordesillas",
+        "The Treaty of Yandabo"
+      ],
+      "explanation": "In the Treaty of Yandabo Burma had to cede Assam, Manipur, Arakan and Tenasserim and pay an indemnity."
+    }
+  },
+  {
+    "id": "q-suedostasien-79",
+    "epochId": "suedostasien",
+    "difficulty": 3,
+    "answer": 2,
+    "de": {
+      "question": "Welcher niederländische Roman kritisierte die Ausbeutung Javas unter dem Kultursystem?",
+      "choices": [
+        "Noli me tangere",
+        "Onkel Toms Hütte",
+        "Max Havelaar",
+        "Robinson Crusoe"
+      ],
+      "explanation": "Der 1860 erschienene Roman „Max Havelaar“ von Multatuli prangerte die Missstände an; ab 1870 wurde das System abgebaut."
+    },
+    "en": {
+      "question": "Which Dutch novel criticized the exploitation of Java under the Cultivation System?",
+      "choices": [
+        "Noli Me Tángere",
+        "Uncle Tom's Cabin",
+        "Max Havelaar",
+        "Robinson Crusoe"
+      ],
+      "explanation": "Multatuli's novel Max Havelaar, published in 1860, exposed the abuses; the system was dismantled from 1870."
+    }
+  },
+  {
+    "id": "q-suedostasien-80",
+    "epochId": "suedostasien",
+    "difficulty": 3,
+    "answer": 1,
+    "de": {
+      "question": "Unter welcher Dynastie wurde der Borobudur auf Java errichtet?",
+      "choices": [
+        "Den Chola",
+        "Den Shailendra",
+        "Den Khmer",
+        "Den Konbaung"
+      ],
+      "explanation": "Der Borobudur entstand etwa zwischen 780 und 830 unter der buddhistischen Dynastie der Shailendra."
+    },
+    "en": {
+      "question": "Under which dynasty was Borobudur on Java built?",
+      "choices": [
+        "The Chola",
+        "The Shailendra",
+        "The Khmer",
+        "The Konbaung"
+      ],
+      "explanation": "Borobudur was built roughly between 780 and 830 under the Buddhist Shailendra dynasty."
+    }
+  }
+]

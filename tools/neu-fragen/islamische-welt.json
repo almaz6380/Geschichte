@@ -1,0 +1,730 @@
+[
+  {
+    "id": "q-islamische-welt-53",
+    "epochId": "islamische-welt",
+    "difficulty": 1,
+    "answer": 3,
+    "de": {
+      "question": "Wie heißt das heilige Buch des Islam?",
+      "choices": [
+        "Die Tora",
+        "Der Talmud",
+        "Die Veden",
+        "Der Koran"
+      ],
+      "explanation": "Die Offenbarungen, die Mohammed nach muslimischem Glauben empfing, wurden im Koran gesammelt."
+    },
+    "en": {
+      "question": "What is the holy book of Islam called?",
+      "choices": [
+        "The Torah",
+        "The Talmud",
+        "The Vedas",
+        "The Quran"
+      ],
+      "explanation": "The revelations that Muslims believe Muhammad received were collected in the Quran."
+    }
+  },
+  {
+    "id": "q-islamische-welt-54",
+    "epochId": "islamische-welt",
+    "difficulty": 1,
+    "answer": 2,
+    "de": {
+      "question": "In welcher Stadt wurde Mohammed geboren?",
+      "choices": [
+        "Medina",
+        "Damaskus",
+        "Mekka",
+        "Jerusalem"
+      ],
+      "explanation": "Mohammed wuchs als Waise in Mekka auf, wo er aus dem Stamm der Quraisch stammte."
+    },
+    "en": {
+      "question": "In which city was Muhammad born?",
+      "choices": [
+        "Medina",
+        "Damascus",
+        "Mecca",
+        "Jerusalem"
+      ],
+      "explanation": "Muhammad grew up as an orphan in Mecca, where he belonged to the Quraysh tribe."
+    }
+  },
+  {
+    "id": "q-islamische-welt-55",
+    "epochId": "islamische-welt",
+    "difficulty": 1,
+    "answer": 1,
+    "de": {
+      "question": "An welchem Fluss ließen die Abbasiden die Stadt Bagdad errichten?",
+      "choices": [
+        "Am Nil",
+        "Am Tigris",
+        "Am Euphrat",
+        "Am Jordan"
+      ],
+      "explanation": "Kalif al-Mansur ließ Bagdad 762 als kreisrunde Residenzstadt am Tigris anlegen."
+    },
+    "en": {
+      "question": "On which river did the Abbasids build the city of Baghdad?",
+      "choices": [
+        "The Nile",
+        "The Tigris",
+        "The Euphrates",
+        "The Jordan"
+      ],
+      "explanation": "Caliph al-Mansur built Baghdad in 762 as a round residential city on the Tigris."
+    }
+  },
+  {
+    "id": "q-islamische-welt-56",
+    "epochId": "islamische-welt",
+    "difficulty": 1,
+    "answer": 0,
+    "de": {
+      "question": "Welche Stadt war die Hauptstadt des Kalifats von al-Andalus?",
+      "choices": [
+        "Córdoba",
+        "Granada",
+        "Sevilla",
+        "Toledo"
+      ],
+      "explanation": "Abd ar-Rahman III. nahm 929 in Córdoba den Kalifentitel an; die Stadt war damals eine der größten Europas."
+    },
+    "en": {
+      "question": "Which city was the capital of the Caliphate of al-Andalus?",
+      "choices": [
+        "Córdoba",
+        "Granada",
+        "Seville",
+        "Toledo"
+      ],
+      "explanation": "Abd al-Rahman III took the title of caliph in Córdoba in 929; it was then one of Europe's largest cities."
+    }
+  },
+  {
+    "id": "q-islamische-welt-57",
+    "epochId": "islamische-welt",
+    "difficulty": 1,
+    "answer": 3,
+    "de": {
+      "question": "Welches Heiligtum in Mekka ist der Mittelpunkt der Pilgerfahrt?",
+      "choices": [
+        "Der Felsendom",
+        "Die Al-Azhar",
+        "Die Umayyaden-Moschee",
+        "Die Kaaba"
+      ],
+      "explanation": "Die Kaaba in Mekka ist das zentrale Heiligtum des Islam; Muslime wenden sich beim Gebet in ihre Richtung."
+    },
+    "en": {
+      "question": "Which sanctuary in Mecca is the center of the pilgrimage?",
+      "choices": [
+        "The Dome of the Rock",
+        "Al-Azhar",
+        "The Umayyad Mosque",
+        "The Kaaba"
+      ],
+      "explanation": "The Kaaba in Mecca is the central sanctuary of Islam; Muslims face its direction when they pray."
+    }
+  },
+  {
+    "id": "q-islamische-welt-58",
+    "epochId": "islamische-welt",
+    "difficulty": 1,
+    "answer": 2,
+    "de": {
+      "question": "Wie heißt die große Pilgerfahrt nach Mekka?",
+      "choices": [
+        "Hidschra",
+        "Dschihad",
+        "Hadsch",
+        "Sunna"
+      ],
+      "explanation": "Der Hadsch ist die Pilgerfahrt nach Mekka, die Muslime nach Möglichkeit einmal im Leben unternehmen sollen."
+    },
+    "en": {
+      "question": "What is the great pilgrimage to Mecca called?",
+      "choices": [
+        "Hijra",
+        "Jihad",
+        "Hajj",
+        "Sunna"
+      ],
+      "explanation": "The Hajj is the pilgrimage to Mecca that Muslims who are able should make once in their lives."
+    }
+  },
+  {
+    "id": "q-islamische-welt-59",
+    "epochId": "islamische-welt",
+    "difficulty": 1,
+    "answer": 1,
+    "de": {
+      "question": "In welchem Monat fasten Muslime tagsüber?",
+      "choices": [
+        "Im Muharram",
+        "Im Ramadan",
+        "Im Schawwal",
+        "Im Safar"
+      ],
+      "explanation": "Im Fastenmonat Ramadan verzichten Muslime von der Morgendämmerung bis zum Sonnenuntergang auf Essen und Trinken."
+    },
+    "en": {
+      "question": "During which month do Muslims fast during the daytime?",
+      "choices": [
+        "Muharram",
+        "Ramadan",
+        "Shawwal",
+        "Safar"
+      ],
+      "explanation": "During the fasting month of Ramadan, Muslims abstain from food and drink from dawn to sunset."
+    }
+  },
+  {
+    "id": "q-islamische-welt-60",
+    "epochId": "islamische-welt",
+    "difficulty": 1,
+    "answer": 0,
+    "de": {
+      "question": "Wer wurde nach Mohammeds Tod 632 der erste Kalif?",
+      "choices": [
+        "Abu Bakr",
+        "Ali",
+        "Umar",
+        "Uthman"
+      ],
+      "explanation": "Abu Bakr, der engste Gefährte Mohammeds und Vater Aischas, wurde 632 zum ersten Kalifen gewählt."
+    },
+    "en": {
+      "question": "Who became the first caliph after Muhammad's death in 632?",
+      "choices": [
+        "Abu Bakr",
+        "Ali",
+        "Umar",
+        "Uthman"
+      ],
+      "explanation": "Abu Bakr, Muhammad's closest companion and Aisha's father, was chosen as the first caliph in 632."
+    }
+  },
+  {
+    "id": "q-islamische-welt-61",
+    "epochId": "islamische-welt",
+    "difficulty": 1,
+    "answer": 3,
+    "de": {
+      "question": "Unter welchem Namen war der Gelehrte Ibn Ruschd im mittelalterlichen Europa bekannt?",
+      "choices": [
+        "Avicenna",
+        "Alhazen",
+        "Algorismus",
+        "Averroes"
+      ],
+      "explanation": "Ibn Ruschd aus Córdoba hieß im lateinischen Europa Averroes; seine Aristoteles-Kommentare wurden dort viel gelesen."
+    },
+    "en": {
+      "question": "By what name was the scholar Ibn Rushd known in medieval Europe?",
+      "choices": [
+        "Avicenna",
+        "Alhazen",
+        "Algorismus",
+        "Averroes"
+      ],
+      "explanation": "Ibn Rushd of Córdoba was called Averroes in Latin Europe, where his commentaries on Aristotle were widely read."
+    }
+  },
+  {
+    "id": "q-islamische-welt-62",
+    "epochId": "islamische-welt",
+    "difficulty": 2,
+    "answer": 2,
+    "de": {
+      "question": "Wie hieß die Oase Medina, bevor Mohammed 622 dorthin zog?",
+      "choices": [
+        "Taif",
+        "Badr",
+        "Yathrib",
+        "Kufa"
+      ],
+      "explanation": "Die Oase Yathrib wurde nach der Hidschra Medina genannt, die Stadt des Propheten."
+    },
+    "en": {
+      "question": "What was the oasis of Medina called before Muhammad moved there in 622?",
+      "choices": [
+        "Taif",
+        "Badr",
+        "Yathrib",
+        "Kufa"
+      ],
+      "explanation": "After the Hijra the oasis of Yathrib was called Medina, the City of the Prophet."
+    }
+  },
+  {
+    "id": "q-islamische-welt-63",
+    "epochId": "islamische-welt",
+    "difficulty": 2,
+    "answer": 1,
+    "de": {
+      "question": "Wo fand 624 die erste große Schlacht zwischen Mohammeds Anhängern und den Mekkanern statt?",
+      "choices": [
+        "Bei Kerbela",
+        "Bei Badr",
+        "Am Jarmuk",
+        "Bei Hattin"
+      ],
+      "explanation": "Bei der Oase Badr siegten 624 rund 300 Muslime über etwa 1.000 Mekkaner."
+    },
+    "en": {
+      "question": "Where did the first great battle between Muhammad's followers and the Meccans take place in 624?",
+      "choices": [
+        "At Karbala",
+        "At Badr",
+        "At the Yarmuk",
+        "At Hattin"
+      ],
+      "explanation": "At the oasis of Badr, about 300 Muslims defeated some 1,000 Meccans in 624."
+    }
+  },
+  {
+    "id": "q-islamische-welt-64",
+    "epochId": "islamische-welt",
+    "difficulty": 2,
+    "answer": 0,
+    "de": {
+      "question": "Welcher Kalif ließ 762 Bagdad gründen?",
+      "choices": [
+        "Al-Mansur",
+        "Harun ar-Raschid",
+        "Al-Mamun",
+        "Muawiya"
+      ],
+      "explanation": "Der Abbasidenkalif al-Mansur ließ am Tigris eine kreisrunde Residenzstadt errichten, das spätere Bagdad."
+    },
+    "en": {
+      "question": "Which caliph founded Baghdad in 762?",
+      "choices": [
+        "Al-Mansur",
+        "Harun al-Rashid",
+        "Al-Ma'mun",
+        "Mu'awiya"
+      ],
+      "explanation": "The Abbasid caliph al-Mansur had a round residential city built on the Tigris, the later Baghdad."
+    }
+  },
+  {
+    "id": "q-islamische-welt-65",
+    "epochId": "islamische-welt",
+    "difficulty": 2,
+    "answer": 3,
+    "de": {
+      "question": "Welcher Herrscher nahm 929 in Córdoba den Kalifentitel an?",
+      "choices": [
+        "Saladin",
+        "Harun ar-Raschid",
+        "Al-Mansur",
+        "Abd ar-Rahman III."
+      ],
+      "explanation": "Abd ar-Rahman III. stellte sich mit dem Kalifentitel den Abbasiden und den Fatimiden gleich."
+    },
+    "en": {
+      "question": "Which ruler took the title of caliph in Córdoba in 929?",
+      "choices": [
+        "Saladin",
+        "Harun al-Rashid",
+        "Al-Mansur",
+        "Abd al-Rahman III"
+      ],
+      "explanation": "With the title of caliph, Abd al-Rahman III placed himself on a level with the Abbasids and Fatimids."
+    }
+  },
+  {
+    "id": "q-islamische-welt-66",
+    "epochId": "islamische-welt",
+    "difficulty": 2,
+    "answer": 2,
+    "de": {
+      "question": "In der Nähe welcher Stadt im heutigen Usbekistan wurde Ibn Sina geboren?",
+      "choices": [
+        "Bagdad",
+        "Isfahan",
+        "Buchara",
+        "Kairo"
+      ],
+      "explanation": "Ibn Sina wurde bei Buchara geboren und behandelte schon mit achtzehn Jahren den Emir als Arzt."
+    },
+    "en": {
+      "question": "Near which city in present-day Uzbekistan was Ibn Sina born?",
+      "choices": [
+        "Baghdad",
+        "Isfahan",
+        "Bukhara",
+        "Cairo"
+      ],
+      "explanation": "Ibn Sina was born near Bukhara and treated the emir as a physician by the age of eighteen."
+    }
+  },
+  {
+    "id": "q-islamische-welt-67",
+    "epochId": "islamische-welt",
+    "difficulty": 2,
+    "answer": 1,
+    "de": {
+      "question": "In welcher Stadt brach Ibn Battuta 1325 zu seinen Reisen auf?",
+      "choices": [
+        "In Fes",
+        "In Tanger",
+        "In Kairo",
+        "In Tunis"
+      ],
+      "explanation": "Ibn Battuta stammte aus Tanger und brach von dort 1325 zur Pilgerfahrt nach Mekka auf."
+    },
+    "en": {
+      "question": "From which city did Ibn Battuta set out on his travels in 1325?",
+      "choices": [
+        "Fez",
+        "Tangier",
+        "Cairo",
+        "Tunis"
+      ],
+      "explanation": "Ibn Battuta came from Tangier and set out from there on his pilgrimage to Mecca in 1325."
+    }
+  },
+  {
+    "id": "q-islamische-welt-68",
+    "epochId": "islamische-welt",
+    "difficulty": 2,
+    "answer": 0,
+    "de": {
+      "question": "Wer machte nach Alis Ermordung das Kalifat zum erblichen Amt der Umayyaden?",
+      "choices": [
+        "Muawiya",
+        "Yazid",
+        "Abd al-Malik",
+        "Umar"
+      ],
+      "explanation": "Muawiya, der Statthalter Syriens, setzte sich 661 durch und machte Damaskus zur Hauptstadt."
+    },
+    "en": {
+      "question": "Who made the caliphate a hereditary office of the Umayyads after Ali's assassination?",
+      "choices": [
+        "Mu'awiya",
+        "Yazid",
+        "Abd al-Malik",
+        "Umar"
+      ],
+      "explanation": "Mu'awiya, the governor of Syria, prevailed in 661 and made Damascus the capital."
+    }
+  },
+  {
+    "id": "q-islamische-welt-69",
+    "epochId": "islamische-welt",
+    "difficulty": 2,
+    "answer": 3,
+    "de": {
+      "question": "Auf wen führten die Fatimiden ihre Herkunft und ihren Namen zurück?",
+      "choices": [
+        "Auf Fatima al-Fihri, die Stifterin in Fes",
+        "Auf einen Kalifen namens Fatim",
+        "Auf Fatima, die Mutter Mohammeds",
+        "Auf Fatima, die Tochter des Propheten"
+      ],
+      "explanation": "Die schiitischen Fatimiden sahen sich als Nachkommen von Fatima, der Tochter Mohammeds, und ihrem Mann Ali."
+    },
+    "en": {
+      "question": "To whom did the Fatimids trace their origin and name?",
+      "choices": [
+        "Fatima al-Fihri, the benefactor of Fez",
+        "A caliph named Fatim",
+        "Fatima, the mother of Muhammad",
+        "Fatima, the Prophet's daughter"
+      ],
+      "explanation": "The Shiite Fatimids saw themselves as descendants of Fatima, Muhammad's daughter, and her husband Ali."
+    }
+  },
+  {
+    "id": "q-islamische-welt-70",
+    "epochId": "islamische-welt",
+    "difficulty": 2,
+    "answer": 2,
+    "de": {
+      "question": "Was bedeutet der Name Alhambra?",
+      "choices": [
+        "Die Siegreiche",
+        "Stadt des Friedens",
+        "Die Rote Burg",
+        "Haus der Weisheit"
+      ],
+      "explanation": "Die Nasriden bauten über Granada die Alhambra, die Rote Burg, zu einer befestigten Palaststadt aus."
+    },
+    "en": {
+      "question": "What does the name Alhambra mean?",
+      "choices": [
+        "The Victorious",
+        "City of Peace",
+        "The Red Castle",
+        "House of Wisdom"
+      ],
+      "explanation": "The Nasrids built the Alhambra, the Red Castle, above Granada into a fortified palace city."
+    }
+  },
+  {
+    "id": "q-islamische-welt-71",
+    "epochId": "islamische-welt",
+    "difficulty": 2,
+    "answer": 1,
+    "de": {
+      "question": "Welches Bauwerk entstand nach der arabischen Eroberung Jerusalems auf dem Tempelberg?",
+      "choices": [
+        "Die Hagia Sophia",
+        "Der Felsendom",
+        "Die Kaaba",
+        "Die Al-Azhar"
+      ],
+      "explanation": "Ende des 7. Jahrhunderts ließen die Umayyaden auf dem Tempelberg den Felsendom errichten."
+    },
+    "en": {
+      "question": "Which building was erected on the Temple Mount after the Arab conquest of Jerusalem?",
+      "choices": [
+        "The Hagia Sophia",
+        "The Dome of the Rock",
+        "The Kaaba",
+        "Al-Azhar"
+      ],
+      "explanation": "At the end of the 7th century the Umayyads built the Dome of the Rock on the Temple Mount."
+    }
+  },
+  {
+    "id": "q-islamische-welt-72",
+    "epochId": "islamische-welt",
+    "difficulty": 3,
+    "answer": 0,
+    "de": {
+      "question": "Welchen Namen gab Kalif al-Mansur seiner neuen Stadt Bagdad?",
+      "choices": [
+        "Madinat as-Salam, Stadt des Friedens",
+        "Al-Qahira, die Siegreiche",
+        "Dar al-Islam, Haus des Islam",
+        "Al-Madina, die Stadt"
+      ],
+      "explanation": "Al-Mansur nannte seine kreisrunde Residenz Madinat as-Salam, die Stadt des Friedens."
+    },
+    "en": {
+      "question": "What name did Caliph al-Mansur give his new city of Baghdad?",
+      "choices": [
+        "Madinat al-Salam, City of Peace",
+        "Al-Qahira, the Victorious",
+        "Dar al-Islam, House of Islam",
+        "Al-Madina, the City"
+      ],
+      "explanation": "Al-Mansur called his round residence Madinat al-Salam, the City of Peace."
+    }
+  },
+  {
+    "id": "q-islamische-welt-73",
+    "epochId": "islamische-welt",
+    "difficulty": 3,
+    "answer": 3,
+    "de": {
+      "question": "Was bedeutet der arabische Name Kairos, al-Qahira?",
+      "choices": [
+        "Die Rote",
+        "Die Heilige",
+        "Die Runde",
+        "Die Siegreiche"
+      ],
+      "explanation": "Die Fatimiden nannten ihre 969 gegründete Palaststadt al-Qahira, die Siegreiche."
+    },
+    "en": {
+      "question": "What does Cairo's Arabic name, al-Qahira, mean?",
+      "choices": [
+        "The Red",
+        "The Holy",
+        "The Round",
+        "The Victorious"
+      ],
+      "explanation": "The Fatimids named their palace city, founded in 969, al-Qahira, the Victorious."
+    }
+  },
+  {
+    "id": "q-islamische-welt-74",
+    "epochId": "islamische-welt",
+    "difficulty": 3,
+    "answer": 2,
+    "de": {
+      "question": "Welcher Seldschukensultan besiegte 1071 bei Manzikert den byzantinischen Kaiser?",
+      "choices": [
+        "Kılıç Arslan II.",
+        "Tughrul Beg",
+        "Alp Arslan",
+        "Malik Schah"
+      ],
+      "explanation": "Sultan Alp Arslan schlug bei Manzikert das Heer Kaiser Romanos’ IV. Diogenes und nahm den Kaiser gefangen."
+    },
+    "en": {
+      "question": "Which Seljuk sultan defeated the Byzantine emperor at Manzikert in 1071?",
+      "choices": [
+        "Kilij Arslan II",
+        "Tughril Beg",
+        "Alp Arslan",
+        "Malik Shah"
+      ],
+      "explanation": "Sultan Alp Arslan defeated the army of Emperor Romanos IV Diogenes at Manzikert and captured the emperor."
+    }
+  },
+  {
+    "id": "q-islamische-welt-75",
+    "epochId": "islamische-welt",
+    "difficulty": 3,
+    "answer": 1,
+    "de": {
+      "question": "Welches Kalifat beendete Saladin 1171 in Ägypten?",
+      "choices": [
+        "Das Kalifat der Abbasiden",
+        "Das Kalifat der Fatimiden",
+        "Das Kalifat der Umayyaden",
+        "Das Kalifat von Córdoba"
+      ],
+      "explanation": "Als Wesir Ägyptens beendete Saladin 1171 das schiitische Kalifat der Fatimiden."
+    },
+    "en": {
+      "question": "Which caliphate did Saladin bring to an end in Egypt in 1171?",
+      "choices": [
+        "The Abbasid Caliphate",
+        "The Fatimid Caliphate",
+        "The Umayyad Caliphate",
+        "The Caliphate of Córdoba"
+      ],
+      "explanation": "As vizier of Egypt, Saladin ended the Shiite Fatimid Caliphate in 1171."
+    }
+  },
+  {
+    "id": "q-islamische-welt-76",
+    "epochId": "islamische-welt",
+    "difficulty": 3,
+    "answer": 0,
+    "de": {
+      "question": "In welcher Stadt im heutigen Afghanistan wurde der Dichter Rumi geboren?",
+      "choices": [
+        "Balch",
+        "Herat",
+        "Kabul",
+        "Ghazni"
+      ],
+      "explanation": "Rumi wurde 1207 in Balch geboren; seine Familie floh vor den Mongolen und ließ sich in Konya nieder."
+    },
+    "en": {
+      "question": "In which city in present-day Afghanistan was the poet Rumi born?",
+      "choices": [
+        "Balkh",
+        "Herat",
+        "Kabul",
+        "Ghazni"
+      ],
+      "explanation": "Rumi was born in Balkh in 1207; his family fled from the Mongols and settled in Konya."
+    }
+  },
+  {
+    "id": "q-islamische-welt-77",
+    "epochId": "islamische-welt",
+    "difficulty": 3,
+    "answer": 3,
+    "de": {
+      "question": "Welcher arabische Anführer fiel 732 in der Schlacht zwischen Tours und Poitiers?",
+      "choices": [
+        "Tariq ibn Ziyad",
+        "Musa ibn Nusair",
+        "Maslama",
+        "Abd ar-Rahman al-Ghafiqi"
+      ],
+      "explanation": "Der Statthalter Abd ar-Rahman al-Ghafiqi fiel im Kampf gegen Karl Martell, und sein Heer zog sich zurück."
+    },
+    "en": {
+      "question": "Which Arab commander fell in the battle between Tours and Poitiers in 732?",
+      "choices": [
+        "Tariq ibn Ziyad",
+        "Musa ibn Nusayr",
+        "Maslama",
+        "Abd al-Rahman al-Ghafiqi"
+      ],
+      "explanation": "The governor Abd al-Rahman al-Ghafiqi fell fighting Charles Martel, and his army withdrew."
+    }
+  },
+  {
+    "id": "q-islamische-welt-78",
+    "epochId": "islamische-welt",
+    "difficulty": 3,
+    "answer": 2,
+    "de": {
+      "question": "Wie nannten die Spanier Muhammad XII., den letzten Emir von Granada?",
+      "choices": [
+        "Almanzor",
+        "El Cid",
+        "Boabdil",
+        "Abderramán"
+      ],
+      "explanation": "Emir Muhammad XII., von den Spaniern Boabdil genannt, übergab am 2. Januar 1492 die Alhambra."
+    },
+    "en": {
+      "question": "What did the Spanish call Muhammad XII, the last emir of Granada?",
+      "choices": [
+        "Almanzor",
+        "El Cid",
+        "Boabdil",
+        "Abderramán"
+      ],
+      "explanation": "Emir Muhammad XII, called Boabdil by the Spanish, handed over the Alhambra on January 2, 1492."
+    }
+  },
+  {
+    "id": "q-islamische-welt-79",
+    "epochId": "islamische-welt",
+    "difficulty": 3,
+    "answer": 1,
+    "de": {
+      "question": "Wer übergab 638 Jerusalem dem Kalifen Umar persönlich?",
+      "choices": [
+        "Kaiser Herakleios",
+        "Patriarch Sophronius",
+        "Patriarch Photios",
+        "Bischof Remigius"
+      ],
+      "explanation": "Nach der Belagerung übergab Patriarch Sophronius die Stadt dem Kalifen Umar, der den Christen ihre Kirchen garantierte."
+    },
+    "en": {
+      "question": "Who personally handed over Jerusalem to Caliph Umar in 638?",
+      "choices": [
+        "Emperor Heraclius",
+        "Patriarch Sophronius",
+        "Patriarch Photios",
+        "Bishop Remigius"
+      ],
+      "explanation": "After the siege, Patriarch Sophronius surrendered the city to Caliph Umar, who guaranteed the Christians their churches."
+    }
+  },
+  {
+    "id": "q-islamische-welt-80",
+    "epochId": "islamische-welt",
+    "difficulty": 3,
+    "answer": 0,
+    "de": {
+      "question": "Auf welche persische Familie von Wesiren stützte sich Harun ar-Raschid?",
+      "choices": [
+        "Die Barmakiden",
+        "Die Sassaniden",
+        "Die Samaniden",
+        "Die Safawiden"
+      ],
+      "explanation": "Harun ar-Raschid regierte mit den Barmakiden als Wesiren, bis er die Familie 803 stürzen ließ."
+    },
+    "en": {
+      "question": "On which Persian family of viziers did Harun al-Rashid rely?",
+      "choices": [
+        "The Barmakids",
+        "The Sasanians",
+        "The Samanids",
+        "The Safavids"
+      ],
+      "explanation": "Harun al-Rashid ruled with the Barmakids as viziers until he brought the family down in 803."
+    }
+  }
+]

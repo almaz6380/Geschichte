@@ -1,5 +1,5 @@
 /* Service Worker: Precache aller App-Dateien, cache-first mit Netz-Fallback. */
-const VERSION = 'wg-v22';
+const VERSION = 'wg-v23';
 const PRECACHE = [
   './',
   './index.html',
@@ -30,6 +30,8 @@ const PRECACHE = [
   './js/ads.js',
   './js/review.js',
   './js/wellapps.js',
+  './js/progress.js',
+  './js/images.js',
   './js/views/home.js',
   './js/views/epochs.js',
   './js/views/epoch.js',
@@ -50,6 +52,7 @@ const PRECACHE = [
   './js/views/games.js',
   './js/views/daily.js',
   './js/views/cards.js',
+  './js/views/achievements.js',
   './js/version.js',
   './js/i18n.js',
   './js/strings.js',

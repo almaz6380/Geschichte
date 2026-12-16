@@ -1,0 +1,730 @@
+[
+  {
+    "id": "q-fruehe-hochkulturen-53",
+    "epochId": "fruehe-hochkulturen",
+    "difficulty": 1,
+    "answer": 2,
+    "de": {
+      "question": "Bei welchem Ort stehen die großen Pyramiden der Pharaonen Cheops, Chephren und Mykerinos?",
+      "choices": [
+        "Luxor",
+        "Assuan",
+        "Gizeh",
+        "Alexandria"
+      ],
+      "explanation": "Die drei großen Pyramiden stehen auf dem Plateau von Gizeh am Rand des heutigen Kairo."
+    },
+    "en": {
+      "question": "Near which place do the great pyramids of the pharaohs Khufu, Khafre and Menkaure stand?",
+      "choices": [
+        "Luxor",
+        "Aswan",
+        "Giza",
+        "Alexandria"
+      ],
+      "explanation": "The three great pyramids stand on the Giza plateau on the edge of present-day Cairo."
+    }
+  },
+  {
+    "id": "q-fruehe-hochkulturen-54",
+    "epochId": "fruehe-hochkulturen",
+    "difficulty": 1,
+    "answer": 0,
+    "de": {
+      "question": "Wie heißt die riesige Steinfigur mit Löwenkörper und Menschenkopf bei den Pyramiden von Gizeh?",
+      "choices": [
+        "Sphinx",
+        "Greif",
+        "Minotaurus",
+        "Zentaur"
+      ],
+      "explanation": "Die Große Sphinx von Gizeh hat den Körper eines Löwen und den Kopf eines Königs."
+    },
+    "en": {
+      "question": "What is the huge stone figure with a lion's body and a human head near the pyramids of Giza called?",
+      "choices": [
+        "Sphinx",
+        "Griffin",
+        "Minotaur",
+        "Centaur"
+      ],
+      "explanation": "The Great Sphinx of Giza has the body of a lion and the head of a king."
+    }
+  },
+  {
+    "id": "q-fruehe-hochkulturen-55",
+    "epochId": "fruehe-hochkulturen",
+    "difficulty": 1,
+    "answer": 3,
+    "de": {
+      "question": "Zwischen welchen beiden Flüssen lag Mesopotamien, das Zweistromland?",
+      "choices": [
+        "Nil und Jordan",
+        "Indus und Ganges",
+        "Donau und Rhein",
+        "Euphrat und Tigris"
+      ],
+      "explanation": "Mesopotamien bedeutet „Land zwischen den Flüssen“ und liegt zwischen Euphrat und Tigris."
+    },
+    "en": {
+      "question": "Between which two rivers did Mesopotamia, the land between the rivers, lie?",
+      "choices": [
+        "Nile and Jordan",
+        "Indus and Ganges",
+        "Danube and Rhine",
+        "Euphrates and Tigris"
+      ],
+      "explanation": "Mesopotamia means “land between the rivers” and lies between the Euphrates and the Tigris."
+    }
+  },
+  {
+    "id": "q-fruehe-hochkulturen-56",
+    "epochId": "fruehe-hochkulturen",
+    "difficulty": 1,
+    "answer": 1,
+    "de": {
+      "question": "Warum mumifizierten die alten Ägypter ihre Toten?",
+      "choices": [
+        "Um Krankheiten zu verhindern",
+        "Damit der Körper für das Leben nach dem Tod erhalten blieb",
+        "Um Platz in den Gräbern zu sparen",
+        "Weil das Gesetz es nur für Verbrecher verlangte"
+      ],
+      "explanation": "Nach ägyptischem Glauben brauchte die Seele den unversehrten Körper für das Weiterleben im Jenseits."
+    },
+    "en": {
+      "question": "Why did the ancient Egyptians mummify their dead?",
+      "choices": [
+        "To prevent diseases",
+        "So that the body was preserved for the afterlife",
+        "To save space in the tombs",
+        "Because the law required it only for criminals"
+      ],
+      "explanation": "According to Egyptian belief, the soul needed an intact body to live on in the afterlife."
+    }
+  },
+  {
+    "id": "q-fruehe-hochkulturen-57",
+    "epochId": "fruehe-hochkulturen",
+    "difficulty": 1,
+    "answer": 0,
+    "de": {
+      "question": "Woraus stellten die Ägypter ihr Schreibmaterial Papyrus her?",
+      "choices": [
+        "Aus einer Sumpfpflanze am Nil",
+        "Aus gegerbter Tierhaut",
+        "Aus gebranntem Ton",
+        "Aus der Rinde von Birken"
+      ],
+      "explanation": "Papyrus wurde aus dem Mark der Papyrusstaude gemacht, die in den Sümpfen am Nil wuchs."
+    },
+    "en": {
+      "question": "What did the Egyptians make their writing material papyrus from?",
+      "choices": [
+        "A marsh plant along the Nile",
+        "Tanned animal hide",
+        "Fired clay",
+        "Birch bark"
+      ],
+      "explanation": "Papyrus was made from the pith of the papyrus plant, which grew in the marshes along the Nile."
+    }
+  },
+  {
+    "id": "q-fruehe-hochkulturen-58",
+    "epochId": "fruehe-hochkulturen",
+    "difficulty": 1,
+    "answer": 2,
+    "de": {
+      "question": "Was brachte die jährliche Nilüberschwemmung den ägyptischen Bauern?",
+      "choices": [
+        "Salz für die Viehzucht",
+        "Fische für den Handel",
+        "Fruchtbaren Schlamm für die Felder",
+        "Gold aus den Bergen"
+      ],
+      "explanation": "Das Hochwasser lagerte jedes Jahr fruchtbaren schwarzen Schlamm auf den Feldern ab."
+    },
+    "en": {
+      "question": "What did the annual Nile flood bring to Egyptian farmers?",
+      "choices": [
+        "Salt for raising livestock",
+        "Fish for trade",
+        "Fertile silt for the fields",
+        "Gold from the mountains"
+      ],
+      "explanation": "Every year the flood left fertile black silt on the fields."
+    }
+  },
+  {
+    "id": "q-fruehe-hochkulturen-59",
+    "epochId": "fruehe-hochkulturen",
+    "difficulty": 1,
+    "answer": 3,
+    "de": {
+      "question": "Mit welchem Pharao war Nofretete verheiratet?",
+      "choices": [
+        "Ramses II.",
+        "Cheops",
+        "Tutanchamun",
+        "Echnaton"
+      ],
+      "explanation": "Nofretete war die Große königliche Gemahlin des Pharaos Echnaton."
+    },
+    "en": {
+      "question": "Which pharaoh was Nefertiti married to?",
+      "choices": [
+        "Ramesses II",
+        "Khufu",
+        "Tutankhamun",
+        "Akhenaten"
+      ],
+      "explanation": "Nefertiti was the Great Royal Wife of Pharaoh Akhenaten."
+    }
+  },
+  {
+    "id": "q-fruehe-hochkulturen-60",
+    "epochId": "fruehe-hochkulturen",
+    "difficulty": 1,
+    "answer": 1,
+    "de": {
+      "question": "Wozu wurden die großen Pyramiden in Ägypten gebaut?",
+      "choices": [
+        "Als Speicher für Getreide",
+        "Als Grabmäler für Pharaonen",
+        "Als Sternwarten für Priester",
+        "Als Festungen gegen Feinde"
+      ],
+      "explanation": "Die Pyramiden waren monumentale Gräber, in denen die Pharaonen bestattet wurden."
+    },
+    "en": {
+      "question": "What were the great pyramids in Egypt built for?",
+      "choices": [
+        "As granaries",
+        "As tombs for pharaohs",
+        "As observatories for priests",
+        "As fortresses against enemies"
+      ],
+      "explanation": "The pyramids were monumental tombs in which the pharaohs were buried."
+    }
+  },
+  {
+    "id": "q-fruehe-hochkulturen-61",
+    "epochId": "fruehe-hochkulturen",
+    "difficulty": 1,
+    "answer": 2,
+    "de": {
+      "question": "Wie hieß der ägyptische Sonnengott?",
+      "choices": [
+        "Zeus",
+        "Marduk",
+        "Re",
+        "Baal"
+      ],
+      "explanation": "Re, auch Ra genannt, war der Sonnengott der Ägypter und einer ihrer wichtigsten Götter."
+    },
+    "en": {
+      "question": "What was the name of the Egyptian sun god?",
+      "choices": [
+        "Zeus",
+        "Marduk",
+        "Ra",
+        "Baal"
+      ],
+      "explanation": "Ra, also called Re, was the Egyptian sun god and one of their most important deities."
+    }
+  },
+  {
+    "id": "q-fruehe-hochkulturen-62",
+    "epochId": "fruehe-hochkulturen",
+    "difficulty": 2,
+    "answer": 0,
+    "de": {
+      "question": "Wie lange regierte Pharao Ramses II.?",
+      "choices": [
+        "Etwa 66 Jahre",
+        "Etwa 6 Jahre",
+        "Etwa 16 Jahre",
+        "Etwa 106 Jahre"
+      ],
+      "explanation": "Ramses II. herrschte rund 66 Jahre lang und gehört zu den am längsten regierenden Pharaonen."
+    },
+    "en": {
+      "question": "How long did Pharaoh Ramesses II reign?",
+      "choices": [
+        "About 66 years",
+        "About 6 years",
+        "About 16 years",
+        "About 106 years"
+      ],
+      "explanation": "Ramesses II ruled for about 66 years, one of the longest reigns of any pharaoh."
+    }
+  },
+  {
+    "id": "q-fruehe-hochkulturen-63",
+    "epochId": "fruehe-hochkulturen",
+    "difficulty": 2,
+    "answer": 3,
+    "de": {
+      "question": "Wie hieß die Hauptstadt der Hethiter?",
+      "choices": [
+        "Ninive",
+        "Babylon",
+        "Memphis",
+        "Hattusa"
+      ],
+      "explanation": "Von Hattusa in Zentralanatolien aus beherrschten die Hethiter ihr Reich."
+    },
+    "en": {
+      "question": "What was the capital of the Hittites?",
+      "choices": [
+        "Nineveh",
+        "Babylon",
+        "Memphis",
+        "Hattusa"
+      ],
+      "explanation": "The Hittites ruled their empire from Hattusa in central Anatolia."
+    }
+  },
+  {
+    "id": "q-fruehe-hochkulturen-64",
+    "epochId": "fruehe-hochkulturen",
+    "difficulty": 2,
+    "answer": 1,
+    "de": {
+      "question": "In welchem heutigen Land liegen die Ruinen der Indus-Städte Mohenjo-Daro und Harappa?",
+      "choices": [
+        "Indien",
+        "Pakistan",
+        "Iran",
+        "Afghanistan"
+      ],
+      "explanation": "Beide Städte liegen im Industal im heutigen Pakistan."
+    },
+    "en": {
+      "question": "In which present-day country are the ruins of the Indus cities Mohenjo-daro and Harappa?",
+      "choices": [
+        "India",
+        "Pakistan",
+        "Iran",
+        "Afghanistan"
+      ],
+      "explanation": "Both cities lie in the Indus Valley in present-day Pakistan."
+    }
+  },
+  {
+    "id": "q-fruehe-hochkulturen-65",
+    "epochId": "fruehe-hochkulturen",
+    "difficulty": 2,
+    "answer": 2,
+    "de": {
+      "question": "Über welche Stadt herrschte der sagenhafte König Gilgamesch?",
+      "choices": [
+        "Babylon",
+        "Ninive",
+        "Uruk",
+        "Assur"
+      ],
+      "explanation": "Gilgamesch soll König von Uruk gewesen sein und dort die Stadtmauer gebaut haben."
+    },
+    "en": {
+      "question": "Which city did the legendary king Gilgamesh rule?",
+      "choices": [
+        "Babylon",
+        "Nineveh",
+        "Uruk",
+        "Ashur"
+      ],
+      "explanation": "Gilgamesh is said to have been king of Uruk and to have built its city wall."
+    }
+  },
+  {
+    "id": "q-fruehe-hochkulturen-66",
+    "epochId": "fruehe-hochkulturen",
+    "difficulty": 2,
+    "answer": 0,
+    "de": {
+      "question": "Wer schuf um 2334 v. Chr. das erste Großreich Mesopotamiens?",
+      "choices": [
+        "Sargon von Akkad",
+        "Hammurapi",
+        "Nebukadnezar II.",
+        "Gilgamesch"
+      ],
+      "explanation": "Sargon von Akkad unterwarf die sumerischen Stadtstaaten und vereinte Mesopotamien zu einem Reich."
+    },
+    "en": {
+      "question": "Who created the first great empire of Mesopotamia around 2334 BC?",
+      "choices": [
+        "Sargon of Akkad",
+        "Hammurabi",
+        "Nebuchadnezzar II",
+        "Gilgamesh"
+      ],
+      "explanation": "Sargon of Akkad subdued the Sumerian city-states and united Mesopotamia into one empire."
+    }
+  },
+  {
+    "id": "q-fruehe-hochkulturen-67",
+    "epochId": "fruehe-hochkulturen",
+    "difficulty": 2,
+    "answer": 3,
+    "de": {
+      "question": "In welchem heutigen Land lagen die phönizischen Handelsstädte Tyros, Sidon und Byblos?",
+      "choices": [
+        "Ägypten",
+        "Zypern",
+        "Türkei",
+        "Libanon"
+      ],
+      "explanation": "Tyros, Sidon und Byblos lagen an der Küste des heutigen Libanon."
+    },
+    "en": {
+      "question": "In which present-day country were the Phoenician trading cities of Tyre, Sidon and Byblos located?",
+      "choices": [
+        "Egypt",
+        "Cyprus",
+        "Turkey",
+        "Lebanon"
+      ],
+      "explanation": "Tyre, Sidon and Byblos lay on the coast of present-day Lebanon."
+    }
+  },
+  {
+    "id": "q-fruehe-hochkulturen-68",
+    "epochId": "fruehe-hochkulturen",
+    "difficulty": 2,
+    "answer": 1,
+    "de": {
+      "question": "Wofür ist die chinesische Shang-Dynastie neben ihren Orakelknochen besonders bekannt?",
+      "choices": [
+        "Für den Bau der Großen Mauer",
+        "Für kunstvoll gegossene Bronzegefäße",
+        "Für die Erfindung des Papiers",
+        "Für die ersten Münzen aus Gold"
+      ],
+      "explanation": "Die Shang beherrschten den Bronzeguss und schufen prächtige Gefäße für Opferrituale."
+    },
+    "en": {
+      "question": "Besides its oracle bones, what is China's Shang dynasty especially known for?",
+      "choices": [
+        "Building the Great Wall",
+        "Elaborately cast bronze vessels",
+        "Inventing paper",
+        "The first gold coins"
+      ],
+      "explanation": "The Shang mastered bronze casting and created splendid vessels for ritual offerings."
+    }
+  },
+  {
+    "id": "q-fruehe-hochkulturen-69",
+    "epochId": "fruehe-hochkulturen",
+    "difficulty": 2,
+    "answer": 2,
+    "de": {
+      "question": "Nach welchem sagenhaften König sind die Minoer auf Kreta benannt?",
+      "choices": [
+        "Agamemnon",
+        "Priamos",
+        "Minos",
+        "Ödipus"
+      ],
+      "explanation": "Der Archäologe Arthur Evans benannte die Kultur nach König Minos aus der griechischen Sage."
+    },
+    "en": {
+      "question": "Which legendary king are the Minoans of Crete named after?",
+      "choices": [
+        "Agamemnon",
+        "Priam",
+        "Minos",
+        "Oedipus"
+      ],
+      "explanation": "The archaeologist Arthur Evans named the culture after King Minos of Greek legend."
+    }
+  },
+  {
+    "id": "q-fruehe-hochkulturen-70",
+    "epochId": "fruehe-hochkulturen",
+    "difficulty": 2,
+    "answer": 0,
+    "de": {
+      "question": "Mit welchem Fundstück gelang Jean-François Champollion 1822 die Entzifferung der Hieroglyphen?",
+      "choices": [
+        "Mit dem Stein von Rosette",
+        "Mit dem Codex Hammurapi",
+        "Mit der Standarte von Ur",
+        "Mit der Narmer-Palette"
+      ],
+      "explanation": "Der Stein von Rosette trägt denselben Text in Hieroglyphen, Demotisch und Griechisch."
+    },
+    "en": {
+      "question": "With which find did Jean-François Champollion decipher the hieroglyphs in 1822?",
+      "choices": [
+        "The Rosetta Stone",
+        "The Code of Hammurabi",
+        "The Standard of Ur",
+        "The Narmer Palette"
+      ],
+      "explanation": "The Rosetta Stone carries the same text in hieroglyphs, Demotic and Greek."
+    }
+  },
+  {
+    "id": "q-fruehe-hochkulturen-71",
+    "epochId": "fruehe-hochkulturen",
+    "difficulty": 2,
+    "answer": 3,
+    "de": {
+      "question": "Wo wurden die Pharaonen des Neuen Reiches meist bestattet?",
+      "choices": [
+        "In den Pyramiden von Gizeh",
+        "Auf der Insel Elephantine",
+        "Im Nildelta bei Alexandria",
+        "Im Tal der Könige bei Theben"
+      ],
+      "explanation": "Im Neuen Reich ließen sich die Pharaonen in Felsgräbern im Tal der Könige bestatten."
+    },
+    "en": {
+      "question": "Where were the pharaohs of the New Kingdom usually buried?",
+      "choices": [
+        "In the pyramids of Giza",
+        "On the island of Elephantine",
+        "In the Nile Delta near Alexandria",
+        "In the Valley of the Kings near Thebes"
+      ],
+      "explanation": "In the New Kingdom the pharaohs were buried in rock-cut tombs in the Valley of the Kings."
+    }
+  },
+  {
+    "id": "q-fruehe-hochkulturen-72",
+    "epochId": "fruehe-hochkulturen",
+    "difficulty": 3,
+    "answer": 1,
+    "de": {
+      "question": "Welcher Pharao vertrieb die Hyksos aus Ägypten und begründete das Neue Reich?",
+      "choices": [
+        "Mentuhotep II.",
+        "Ahmose I.",
+        "Thutmosis III.",
+        "Menes"
+      ],
+      "explanation": "Ahmose I. besiegte die Hyksos und begründete die 18. Dynastie und damit das Neue Reich."
+    },
+    "en": {
+      "question": "Which pharaoh drove the Hyksos out of Egypt and founded the New Kingdom?",
+      "choices": [
+        "Mentuhotep II",
+        "Ahmose I",
+        "Thutmose III",
+        "Menes"
+      ],
+      "explanation": "Ahmose I defeated the Hyksos and founded the 18th Dynasty and thus the New Kingdom."
+    }
+  },
+  {
+    "id": "q-fruehe-hochkulturen-73",
+    "epochId": "fruehe-hochkulturen",
+    "difficulty": 3,
+    "answer": 2,
+    "de": {
+      "question": "Wie hieß die Hauptstadt des Königreichs Kusch, als dessen Könige um 730 v. Chr. Ägypten eroberten?",
+      "choices": [
+        "Theben",
+        "Meroe",
+        "Napata",
+        "Aksum"
+      ],
+      "explanation": "Napata lag am Nil unterhalb des heiligen Berges Dschebel Barkal; Meroe wurde erst später Hauptstadt."
+    },
+    "en": {
+      "question": "What was the capital of the Kingdom of Kush when its kings conquered Egypt around 730 BC?",
+      "choices": [
+        "Thebes",
+        "Meroë",
+        "Napata",
+        "Aksum"
+      ],
+      "explanation": "Napata lay on the Nile below the sacred mountain of Jebel Barkal; Meroë became the capital only later."
+    }
+  },
+  {
+    "id": "q-fruehe-hochkulturen-74",
+    "epochId": "fruehe-hochkulturen",
+    "difficulty": 3,
+    "answer": 0,
+    "de": {
+      "question": "Welcher Archäologe grub ab 1900 den Palast von Knossos auf Kreta aus?",
+      "choices": [
+        "Arthur Evans",
+        "Heinrich Schliemann",
+        "Howard Carter",
+        "Leonard Woolley"
+      ],
+      "explanation": "Der Brite Arthur Evans legte ab 1900 den Palast von Knossos frei."
+    },
+    "en": {
+      "question": "Which archaeologist excavated the palace of Knossos on Crete from 1900 onward?",
+      "choices": [
+        "Arthur Evans",
+        "Heinrich Schliemann",
+        "Howard Carter",
+        "Leonard Woolley"
+      ],
+      "explanation": "The Briton Arthur Evans uncovered the palace of Knossos from 1900 onward."
+    }
+  },
+  {
+    "id": "q-fruehe-hochkulturen-75",
+    "epochId": "fruehe-hochkulturen",
+    "difficulty": 3,
+    "answer": 3,
+    "de": {
+      "question": "Welche Schrift der Minoer ist bis heute nicht entziffert?",
+      "choices": [
+        "Linear B",
+        "Keilschrift",
+        "Hieroglyphen",
+        "Linear A"
+      ],
+      "explanation": "Linear A wurde von den Minoern benutzt; ihre Sprache ist unbekannt, die Schrift daher nicht entziffert."
+    },
+    "en": {
+      "question": "Which script of the Minoans has still not been deciphered?",
+      "choices": [
+        "Linear B",
+        "Cuneiform",
+        "Hieroglyphs",
+        "Linear A"
+      ],
+      "explanation": "Linear A was used by the Minoans; their language is unknown, so the script remains undeciphered."
+    }
+  },
+  {
+    "id": "q-fruehe-hochkulturen-76",
+    "epochId": "fruehe-hochkulturen",
+    "difficulty": 3,
+    "answer": 1,
+    "de": {
+      "question": "Wer entzifferte 1952 die Schrift Linear B?",
+      "choices": [
+        "Jean-François Champollion",
+        "Michael Ventris",
+        "Arthur Evans",
+        "Henry Rawlinson"
+      ],
+      "explanation": "Der Architekt Michael Ventris entzifferte Linear B 1952, unterstützt von John Chadwick."
+    },
+    "en": {
+      "question": "Who deciphered the Linear B script in 1952?",
+      "choices": [
+        "Jean-François Champollion",
+        "Michael Ventris",
+        "Arthur Evans",
+        "Henry Rawlinson"
+      ],
+      "explanation": "The architect Michael Ventris deciphered Linear B in 1952, supported by John Chadwick."
+    }
+  },
+  {
+    "id": "q-fruehe-hochkulturen-77",
+    "epochId": "fruehe-hochkulturen",
+    "difficulty": 3,
+    "answer": 2,
+    "de": {
+      "question": "Wie heißt der Kasten aus den Königsgräbern von Ur, der mit Muscheln und Lapislazuli Szenen aus Krieg und Frieden zeigt?",
+      "choices": [
+        "Stein von Rosette",
+        "Narmer-Palette",
+        "Standarte von Ur",
+        "Ischtar-Tor"
+      ],
+      "explanation": "Die Standarte von Ur zeigt auf einer Seite einen Krieg, auf der anderen ein Festmahl."
+    },
+    "en": {
+      "question": "What is the name of the box from the royal tombs of Ur that shows scenes of war and peace in shell and lapis lazuli?",
+      "choices": [
+        "Rosetta Stone",
+        "Narmer Palette",
+        "Standard of Ur",
+        "Ishtar Gate"
+      ],
+      "explanation": "The Standard of Ur shows a war on one side and a banquet on the other."
+    }
+  },
+  {
+    "id": "q-fruehe-hochkulturen-78",
+    "epochId": "fruehe-hochkulturen",
+    "difficulty": 3,
+    "answer": 0,
+    "de": {
+      "question": "Welcher Gott war der Stadtgott von Babylon?",
+      "choices": [
+        "Marduk",
+        "Amun",
+        "Osiris",
+        "Aton"
+      ],
+      "explanation": "Marduk war der Schutzgott Babylons und stieg mit der Stadt zum wichtigsten Gott Mesopotamiens auf."
+    },
+    "en": {
+      "question": "Which god was the patron god of Babylon?",
+      "choices": [
+        "Marduk",
+        "Amun",
+        "Osiris",
+        "Aten"
+      ],
+      "explanation": "Marduk was Babylon's protector god and rose with the city to become Mesopotamia's chief god."
+    }
+  },
+  {
+    "id": "q-fruehe-hochkulturen-79",
+    "epochId": "fruehe-hochkulturen",
+    "difficulty": 3,
+    "answer": 3,
+    "de": {
+      "question": "Welcher Pharao ließ die zweitgrößte Pyramide von Gizeh errichten?",
+      "choices": [
+        "Mykerinos",
+        "Djoser",
+        "Snofru",
+        "Chephren"
+      ],
+      "explanation": "Die Chephren-Pyramide ist nur wenig kleiner als die Pyramide seines Vaters Cheops."
+    },
+    "en": {
+      "question": "Which pharaoh had the second-largest pyramid of Giza built?",
+      "choices": [
+        "Menkaure",
+        "Djoser",
+        "Sneferu",
+        "Khafre"
+      ],
+      "explanation": "Khafre's pyramid is only slightly smaller than that of his father Khufu."
+    }
+  },
+  {
+    "id": "q-fruehe-hochkulturen-80",
+    "epochId": "fruehe-hochkulturen",
+    "difficulty": 3,
+    "answer": 1,
+    "de": {
+      "question": "In welchem Zeitabschnitt der ägyptischen Geschichte entstanden die großen Pyramiden von Gizeh?",
+      "choices": [
+        "Im Neuen Reich",
+        "Im Alten Reich",
+        "Im Mittleren Reich",
+        "In der Spätzeit"
+      ],
+      "explanation": "Die Pyramiden von Gizeh entstanden im Alten Reich, in der 4. Dynastie."
+    },
+    "en": {
+      "question": "In which period of Egyptian history were the great pyramids of Giza built?",
+      "choices": [
+        "The New Kingdom",
+        "The Old Kingdom",
+        "The Middle Kingdom",
+        "The Late Period"
+      ],
+      "explanation": "The pyramids of Giza were built in the Old Kingdom, during the 4th Dynasty."
+    }
+  }
+]

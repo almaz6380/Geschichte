@@ -1,0 +1,730 @@
+[
+  {
+    "id": "q-urgeschichte-53",
+    "epochId": "urgeschichte",
+    "difficulty": 1,
+    "answer": 1,
+    "de": {
+      "question": "Wie lautet der Fachbegriff für die Altsteinzeit?",
+      "choices": [
+        "Neolithikum",
+        "Paläolithikum",
+        "Mesozoikum",
+        "Chalkolithikum"
+      ],
+      "explanation": "Paläolithikum kommt aus dem Griechischen und bedeutet „alte Steinzeit“."
+    },
+    "en": {
+      "question": "What is the technical term for the Old Stone Age?",
+      "choices": [
+        "Neolithic",
+        "Paleolithic",
+        "Mesozoic",
+        "Chalcolithic"
+      ],
+      "explanation": "Paleolithic comes from Greek and means “old stone age”."
+    }
+  },
+  {
+    "id": "q-urgeschichte-54",
+    "epochId": "urgeschichte",
+    "difficulty": 1,
+    "answer": 3,
+    "de": {
+      "question": "Wonach ist die Steinzeit benannt?",
+      "choices": [
+        "Nach den Steinhäusern der ersten Dörfer",
+        "Nach den Steinkreisen wie Stonehenge",
+        "Nach den steinigen Böden der Eiszeit",
+        "Nach dem wichtigsten Werkstoff für Werkzeuge"
+      ],
+      "explanation": "Die Menschen stellten ihre wichtigsten Werkzeuge damals aus Stein her."
+    },
+    "en": {
+      "question": "What is the Stone Age named after?",
+      "choices": [
+        "The stone houses of the first villages",
+        "Stone circles such as Stonehenge",
+        "The stony soils of the Ice Age",
+        "The most important material for tools"
+      ],
+      "explanation": "At that time people made their most important tools out of stone."
+    }
+  },
+  {
+    "id": "q-urgeschichte-55",
+    "epochId": "urgeschichte",
+    "difficulty": 1,
+    "answer": 0,
+    "de": {
+      "question": "In welchem heutigen Land wurde 1974 das Skelett von Lucy gefunden?",
+      "choices": [
+        "Äthiopien",
+        "Ägypten",
+        "Südafrika",
+        "Marokko"
+      ],
+      "explanation": "Lucy wurde 1974 im Afar-Gebiet in Äthiopien entdeckt."
+    },
+    "en": {
+      "question": "In which present-day country was Lucy's skeleton found in 1974?",
+      "choices": [
+        "Ethiopia",
+        "Egypt",
+        "South Africa",
+        "Morocco"
+      ],
+      "explanation": "Lucy was discovered in 1974 in the Afar region of Ethiopia."
+    }
+  },
+  {
+    "id": "q-urgeschichte-56",
+    "epochId": "urgeschichte",
+    "difficulty": 1,
+    "answer": 2,
+    "de": {
+      "question": "In welchem Jahr wurde Ötzi, der Mann aus dem Eis, gefunden?",
+      "choices": [
+        "1951",
+        "1971",
+        "1991",
+        "2011"
+      ],
+      "explanation": "Wanderer entdeckten Ötzi 1991 in den Ötztaler Alpen."
+    },
+    "en": {
+      "question": "In which year was Ötzi, the Iceman, found?",
+      "choices": [
+        "1951",
+        "1971",
+        "1991",
+        "2011"
+      ],
+      "explanation": "Hikers discovered Ötzi in 1991 in the Ötztal Alps."
+    }
+  },
+  {
+    "id": "q-urgeschichte-57",
+    "epochId": "urgeschichte",
+    "difficulty": 1,
+    "answer": 1,
+    "de": {
+      "question": "Welches große, zottige Tier der Eiszeit, ein Verwandter des Elefanten, jagten die Menschen der Altsteinzeit?",
+      "choices": [
+        "Das Nashorn",
+        "Das Mammut",
+        "Den Bison",
+        "Den Elch"
+      ],
+      "explanation": "Das Mammut war ein Rüsseltier mit dichtem Fell und lebte in den kalten Steppen der Eiszeit."
+    },
+    "en": {
+      "question": "Which large, shaggy Ice Age animal, a relative of the elephant, did Paleolithic people hunt?",
+      "choices": [
+        "The rhinoceros",
+        "The mammoth",
+        "The bison",
+        "The moose"
+      ],
+      "explanation": "The mammoth was a trunked animal with thick fur that lived on the cold steppes of the Ice Age."
+    }
+  },
+  {
+    "id": "q-urgeschichte-58",
+    "epochId": "urgeschichte",
+    "difficulty": 1,
+    "answer": 0,
+    "de": {
+      "question": "Welches Metall lernten die Menschen als eines der ersten aus Erz zu schmelzen und zu gießen?",
+      "choices": [
+        "Kupfer",
+        "Eisen",
+        "Zink",
+        "Aluminium"
+      ],
+      "explanation": "Mit dem Schmelzen von Kupfer begann um 5000 v. Chr. die Kupferzeit."
+    },
+    "en": {
+      "question": "Which metal was one of the first that people learned to smelt from ore and cast?",
+      "choices": [
+        "Copper",
+        "Iron",
+        "Zinc",
+        "Aluminum"
+      ],
+      "explanation": "The smelting of copper around 5000 BC marked the beginning of the Copper Age."
+    }
+  },
+  {
+    "id": "q-urgeschichte-59",
+    "epochId": "urgeschichte",
+    "difficulty": 1,
+    "answer": 3,
+    "de": {
+      "question": "In welchem heutigen Land steht der Steinkreis von Stonehenge?",
+      "choices": [
+        "Frankreich",
+        "Irland",
+        "Dänemark",
+        "England"
+      ],
+      "explanation": "Stonehenge liegt in Südengland in der Ebene von Salisbury."
+    },
+    "en": {
+      "question": "In which present-day country does the stone circle of Stonehenge stand?",
+      "choices": [
+        "France",
+        "Ireland",
+        "Denmark",
+        "England"
+      ],
+      "explanation": "Stonehenge lies in southern England on Salisbury Plain."
+    }
+  },
+  {
+    "id": "q-urgeschichte-60",
+    "epochId": "urgeschichte",
+    "difficulty": 1,
+    "answer": 2,
+    "de": {
+      "question": "Wie lebten die Menschen der Altsteinzeit?",
+      "choices": [
+        "Als Bauern in großen Dörfern",
+        "Als Händler in befestigten Städten",
+        "Als Jäger und Sammler in kleinen Gruppen",
+        "Als Hirten mit großen Pferdeherden"
+      ],
+      "explanation": "In der Altsteinzeit zogen kleine Gruppen umher und lebten von Jagd und gesammelter Nahrung."
+    },
+    "en": {
+      "question": "How did people live in the Paleolithic?",
+      "choices": [
+        "As farmers in large villages",
+        "As traders in fortified cities",
+        "As hunters and gatherers in small groups",
+        "As herders with large horse herds"
+      ],
+      "explanation": "In the Paleolithic, small groups moved around and lived from hunting and gathered food."
+    }
+  },
+  {
+    "id": "q-urgeschichte-61",
+    "epochId": "urgeschichte",
+    "difficulty": 1,
+    "answer": 1,
+    "de": {
+      "question": "Wie heißt der Zeitabschnitt, in dem weite Teile Europas und Nordamerikas von Gletschern bedeckt waren?",
+      "choices": [
+        "Bronzezeit",
+        "Eiszeit",
+        "Kupferzeit",
+        "Wüstenzeit"
+      ],
+      "explanation": "In der letzten Eiszeit reichten mächtige Gletscher weit nach Süden, der Meeresspiegel lag tiefer."
+    },
+    "en": {
+      "question": "What is the period called when large parts of Europe and North America were covered by glaciers?",
+      "choices": [
+        "Bronze Age",
+        "Ice Age",
+        "Copper Age",
+        "Desert Age"
+      ],
+      "explanation": "In the last Ice Age, huge glaciers reached far south and the sea level was lower."
+    }
+  },
+  {
+    "id": "q-urgeschichte-62",
+    "epochId": "urgeschichte",
+    "difficulty": 2,
+    "answer": 2,
+    "de": {
+      "question": "Wie heißt der Zeitabschnitt zwischen Altsteinzeit und Jungsteinzeit?",
+      "choices": [
+        "Kupferzeit",
+        "Bronzezeit",
+        "Mittelsteinzeit",
+        "Frühsteinzeit"
+      ],
+      "explanation": "Die Mittelsteinzeit, das Mesolithikum, folgt auf das Ende der letzten Eiszeit."
+    },
+    "en": {
+      "question": "What is the period between the Old Stone Age and the New Stone Age called?",
+      "choices": [
+        "Copper Age",
+        "Bronze Age",
+        "Middle Stone Age",
+        "Early Stone Age"
+      ],
+      "explanation": "The Middle Stone Age, the Mesolithic, follows the end of the last Ice Age."
+    }
+  },
+  {
+    "id": "q-urgeschichte-63",
+    "epochId": "urgeschichte",
+    "difficulty": 2,
+    "answer": 0,
+    "de": {
+      "question": "Was bedeutet der Name Homo habilis?",
+      "choices": [
+        "Der geschickte Mensch",
+        "Der aufrechte Mensch",
+        "Der weise Mensch",
+        "Der starke Mensch"
+      ],
+      "explanation": "Homo habilis heißt „geschickter Mensch“, weil er mit den ersten Steinwerkzeugen in Verbindung gebracht wird."
+    },
+    "en": {
+      "question": "What does the name Homo habilis mean?",
+      "choices": [
+        "The handy man",
+        "The upright man",
+        "The wise man",
+        "The strong man"
+      ],
+      "explanation": "Homo habilis means “handy man” because it is linked to the first stone tools."
+    }
+  },
+  {
+    "id": "q-urgeschichte-64",
+    "epochId": "urgeschichte",
+    "difficulty": 2,
+    "answer": 3,
+    "de": {
+      "question": "Auf welcher Insel lebte der nur etwa einen Meter große Homo floresiensis?",
+      "choices": [
+        "Java",
+        "Borneo",
+        "Sumatra",
+        "Flores"
+      ],
+      "explanation": "Der Homo floresiensis ist nach der indonesischen Insel Flores benannt, wo seine Knochen gefunden wurden."
+    },
+    "en": {
+      "question": "On which island did the Homo floresiensis, only about one meter tall, live?",
+      "choices": [
+        "Java",
+        "Borneo",
+        "Sumatra",
+        "Flores"
+      ],
+      "explanation": "Homo floresiensis is named after the Indonesian island of Flores, where its bones were found."
+    }
+  },
+  {
+    "id": "q-urgeschichte-65",
+    "epochId": "urgeschichte",
+    "difficulty": 2,
+    "answer": 1,
+    "de": {
+      "question": "In welchem heutigen Land liegt die jungsteinzeitliche Großsiedlung Çatalhöyük?",
+      "choices": [
+        "Irak",
+        "Türkei",
+        "Syrien",
+        "Iran"
+      ],
+      "explanation": "Çatalhöyük liegt in Zentralanatolien in der heutigen Türkei."
+    },
+    "en": {
+      "question": "In which present-day country is the large Neolithic settlement of Çatalhöyük located?",
+      "choices": [
+        "Iraq",
+        "Turkey",
+        "Syria",
+        "Iran"
+      ],
+      "explanation": "Çatalhöyük lies in central Anatolia in present-day Turkey."
+    }
+  },
+  {
+    "id": "q-urgeschichte-66",
+    "epochId": "urgeschichte",
+    "difficulty": 2,
+    "answer": 2,
+    "de": {
+      "question": "Wo lebten die Neandertaler?",
+      "choices": [
+        "In Australien und Neuguinea",
+        "In Nord- und Südamerika",
+        "In Europa und Westasien",
+        "Nur in Südafrika"
+      ],
+      "explanation": "Die an Kälte angepassten Neandertaler bewohnten Europa und Westasien."
+    },
+    "en": {
+      "question": "Where did the Neanderthals live?",
+      "choices": [
+        "In Australia and New Guinea",
+        "In North and South America",
+        "In Europe and western Asia",
+        "Only in southern Africa"
+      ],
+      "explanation": "The cold-adapted Neanderthals inhabited Europe and western Asia."
+    }
+  },
+  {
+    "id": "q-urgeschichte-67",
+    "epochId": "urgeschichte",
+    "difficulty": 2,
+    "answer": 0,
+    "de": {
+      "question": "Von welchem Wildtier stammt das Hausrind ab?",
+      "choices": [
+        "Vom Auerochsen",
+        "Vom Wisent",
+        "Vom Wasserbüffel",
+        "Vom Elch"
+      ],
+      "explanation": "Das Hausrind wurde in der Jungsteinzeit aus dem wilden Auerochsen gezüchtet."
+    },
+    "en": {
+      "question": "Which wild animal are domestic cattle descended from?",
+      "choices": [
+        "The aurochs",
+        "The European bison",
+        "The water buffalo",
+        "The moose"
+      ],
+      "explanation": "Domestic cattle were bred from the wild aurochs in the Neolithic."
+    }
+  },
+  {
+    "id": "q-urgeschichte-68",
+    "epochId": "urgeschichte",
+    "difficulty": 2,
+    "answer": 3,
+    "de": {
+      "question": "Welche Tiere hielten die ersten Bauern im Fruchtbaren Halbmond schon früh als Nutztiere?",
+      "choices": [
+        "Rentiere und Elche",
+        "Pferde und Kamele",
+        "Hühner und Truthähne",
+        "Schafe und Ziegen"
+      ],
+      "explanation": "Schafe und Ziegen gehören zu den frühesten Nutztieren der Jungsteinzeit im Nahen Osten."
+    },
+    "en": {
+      "question": "Which animals did the first farmers in the Fertile Crescent keep as livestock early on?",
+      "choices": [
+        "Reindeer and moose",
+        "Horses and camels",
+        "Chickens and turkeys",
+        "Sheep and goats"
+      ],
+      "explanation": "Sheep and goats are among the earliest livestock of the Neolithic in the Middle East."
+    }
+  },
+  {
+    "id": "q-urgeschichte-69",
+    "epochId": "urgeschichte",
+    "difficulty": 2,
+    "answer": 1,
+    "de": {
+      "question": "Welche Kulturpflanze wurde in der Jungsteinzeit am Jangtse in China domestiziert?",
+      "choices": [
+        "Weizen",
+        "Reis",
+        "Mais",
+        "Kartoffel"
+      ],
+      "explanation": "Am Jangtse begannen Menschen in der Jungsteinzeit, Reis anzubauen."
+    },
+    "en": {
+      "question": "Which crop was domesticated along the Yangtze River in China in the Neolithic?",
+      "choices": [
+        "Wheat",
+        "Rice",
+        "Corn",
+        "Potato"
+      ],
+      "explanation": "Along the Yangtze, people began to grow rice in the Neolithic."
+    }
+  },
+  {
+    "id": "q-urgeschichte-70",
+    "epochId": "urgeschichte",
+    "difficulty": 2,
+    "answer": 2,
+    "de": {
+      "question": "Wie heißt die Kultur der ersten Bauern in Mitteleuropa, benannt nach den Verzierungen ihrer Tongefäße?",
+      "choices": [
+        "Hallstattkultur",
+        "Glockenbecherkultur",
+        "Bandkeramik",
+        "Latènekultur"
+      ],
+      "explanation": "Die Bandkeramiker brachten um 5500 v. Chr. den Ackerbau nach Mitteleuropa; ihre Gefäße tragen bandförmige Linien."
+    },
+    "en": {
+      "question": "What is the culture of the first farmers in Central Europe called, named after the decoration of its pottery?",
+      "choices": [
+        "Hallstatt culture",
+        "Bell Beaker culture",
+        "Linear Pottery culture",
+        "La Tène culture"
+      ],
+      "explanation": "Around 5500 BC the Linear Pottery people brought farming to Central Europe; their vessels bear band-like lines."
+    }
+  },
+  {
+    "id": "q-urgeschichte-71",
+    "epochId": "urgeschichte",
+    "difficulty": 2,
+    "answer": 0,
+    "de": {
+      "question": "Wofür nutzten Steinzeitmenschen vor allem Feuerstein?",
+      "choices": [
+        "Für scharfe Klingen und Spitzen",
+        "Als Baumaterial für Häuser",
+        "Zum Bemalen von Höhlenwänden",
+        "Als Gewicht für Fischernetze"
+      ],
+      "explanation": "Feuerstein lässt sich so abschlagen, dass sehr scharfe Kanten für Klingen und Spitzen entstehen."
+    },
+    "en": {
+      "question": "What did Stone Age people mainly use flint for?",
+      "choices": [
+        "For sharp blades and points",
+        "As building material for houses",
+        "For painting cave walls",
+        "As weights for fishing nets"
+      ],
+      "explanation": "Flint can be chipped so that very sharp edges for blades and points are created."
+    }
+  },
+  {
+    "id": "q-urgeschichte-72",
+    "epochId": "urgeschichte",
+    "difficulty": 3,
+    "answer": 1,
+    "de": {
+      "question": "In welchem Gebirge liegt die Höhle, nach der der Denisova-Mensch benannt ist?",
+      "choices": [
+        "Ural",
+        "Altai",
+        "Kaukasus",
+        "Himalaja"
+      ],
+      "explanation": "Die Denisova-Höhle liegt im Altai-Gebirge in Sibirien."
+    },
+    "en": {
+      "question": "In which mountain range is the cave located after which the Denisovans are named?",
+      "choices": [
+        "Ural",
+        "Altai",
+        "Caucasus",
+        "Himalayas"
+      ],
+      "explanation": "Denisova Cave lies in the Altai Mountains in Siberia."
+    }
+  },
+  {
+    "id": "q-urgeschichte-73",
+    "epochId": "urgeschichte",
+    "difficulty": 3,
+    "answer": 3,
+    "de": {
+      "question": "In welchem heutigen Land wurde der rund 35.000 Jahre alte Frauenschädel von Peștera Muierii gefunden?",
+      "choices": [
+        "Spanien",
+        "Frankreich",
+        "Ungarn",
+        "Rumänien"
+      ],
+      "explanation": "Peștera Muierii heißt „Höhle der Frau“ und liegt in Rumänien."
+    },
+    "en": {
+      "question": "In which present-day country was the roughly 35,000-year-old woman's skull of Peștera Muierii found?",
+      "choices": [
+        "Spain",
+        "France",
+        "Hungary",
+        "Romania"
+      ],
+      "explanation": "Peștera Muierii means “Cave of the Woman” and lies in Romania."
+    }
+  },
+  {
+    "id": "q-urgeschichte-74",
+    "epochId": "urgeschichte",
+    "difficulty": 3,
+    "answer": 0,
+    "de": {
+      "question": "In welchem US-Bundesstaat wurde das Skelett des Mannes von Kennewick gefunden?",
+      "choices": [
+        "Washington",
+        "Alaska",
+        "Texas",
+        "Florida"
+      ],
+      "explanation": "Das rund 9.000 Jahre alte Skelett wurde 1996 am Columbia River im Bundesstaat Washington entdeckt."
+    },
+    "en": {
+      "question": "In which U.S. state was the skeleton of Kennewick Man found?",
+      "choices": [
+        "Washington",
+        "Alaska",
+        "Texas",
+        "Florida"
+      ],
+      "explanation": "The roughly 9,000-year-old skeleton was discovered in 1996 on the Columbia River in Washington State."
+    }
+  },
+  {
+    "id": "q-urgeschichte-75",
+    "epochId": "urgeschichte",
+    "difficulty": 3,
+    "answer": 2,
+    "de": {
+      "question": "Nach welcher Schlucht ist die älteste Steinwerkzeug-Kultur, das Oldowan, benannt?",
+      "choices": [
+        "Nach dem Großen Grabenbruch in Kenia",
+        "Nach dem Blauen Nil in Äthiopien",
+        "Nach der Olduvai-Schlucht in Tansania",
+        "Nach dem Fish River Canyon in Namibia"
+      ],
+      "explanation": "Das Oldowan ist nach der Olduvai-Schlucht in Tansania benannt, einem berühmten Fundort früher Menschen."
+    },
+    "en": {
+      "question": "Which gorge is the oldest stone tool culture, the Oldowan, named after?",
+      "choices": [
+        "The Great Rift Valley in Kenya",
+        "The Blue Nile in Ethiopia",
+        "Olduvai Gorge in Tanzania",
+        "Fish River Canyon in Namibia"
+      ],
+      "explanation": "The Oldowan is named after Olduvai Gorge in Tanzania, a famous site of early humans."
+    }
+  },
+  {
+    "id": "q-urgeschichte-76",
+    "epochId": "urgeschichte",
+    "difficulty": 3,
+    "answer": 1,
+    "de": {
+      "question": "An welchem Alpenübergang starb Ötzi?",
+      "choices": [
+        "Am Brenner",
+        "Am Tisenjoch",
+        "Am Reschenpass",
+        "Am Sankt Gotthard"
+      ],
+      "explanation": "Ötzi starb am Tisenjoch in den Ötztaler Alpen nahe der heutigen Grenze zwischen Österreich und Italien."
+    },
+    "en": {
+      "question": "At which Alpine pass did Ötzi die?",
+      "choices": [
+        "The Brenner Pass",
+        "The Tisenjoch",
+        "The Reschen Pass",
+        "The St. Gotthard Pass"
+      ],
+      "explanation": "Ötzi died at the Tisenjoch in the Ötztal Alps near today's border between Austria and Italy."
+    }
+  },
+  {
+    "id": "q-urgeschichte-77",
+    "epochId": "urgeschichte",
+    "difficulty": 3,
+    "answer": 3,
+    "de": {
+      "question": "Woher hat das Fossil Lucy seinen Namen?",
+      "choices": [
+        "Von der Tochter des Finders",
+        "Von einem Ort in Äthiopien",
+        "Von einer Göttin der Afar",
+        "Von einem Lied der Beatles"
+      ],
+      "explanation": "Bei der Feier nach dem Fund lief der Beatles-Song „Lucy in the Sky with Diamonds“."
+    },
+    "en": {
+      "question": "Where does the fossil Lucy get its name from?",
+      "choices": [
+        "The discoverer's daughter",
+        "A place in Ethiopia",
+        "A goddess of the Afar",
+        "A song by the Beatles"
+      ],
+      "explanation": "At the celebration after the find, the Beatles song “Lucy in the Sky with Diamonds” was playing."
+    }
+  },
+  {
+    "id": "q-urgeschichte-78",
+    "epochId": "urgeschichte",
+    "difficulty": 3,
+    "answer": 0,
+    "de": {
+      "question": "Aus welcher Wildpflanze wurde in Mexiko der Mais gezüchtet?",
+      "choices": [
+        "Aus Teosinte",
+        "Aus Wildgerste",
+        "Aus Hirse",
+        "Aus Quinoa"
+      ],
+      "explanation": "Die Bauern in Mexiko züchteten den Mais über Jahrtausende aus dem Wildgras Teosinte."
+    },
+    "en": {
+      "question": "From which wild plant was corn bred in Mexico?",
+      "choices": [
+        "Teosinte",
+        "Wild barley",
+        "Millet",
+        "Quinoa"
+      ],
+      "explanation": "Over thousands of years, farmers in Mexico bred corn from the wild grass teosinte."
+    }
+  },
+  {
+    "id": "q-urgeschichte-79",
+    "epochId": "urgeschichte",
+    "difficulty": 3,
+    "answer": 2,
+    "de": {
+      "question": "Wie nennt man ein Grab aus aufrecht stehenden Steinen, die eine große Deckplatte tragen?",
+      "choices": [
+        "Menhir",
+        "Obelisk",
+        "Dolmen",
+        "Zikkurat"
+      ],
+      "explanation": "Ein Dolmen ist ein Megalithgrab: Tragsteine stützen eine oder mehrere Deckplatten."
+    },
+    "en": {
+      "question": "What is a tomb made of upright stones supporting a large capstone called?",
+      "choices": [
+        "Menhir",
+        "Obelisk",
+        "Dolmen",
+        "Ziggurat"
+      ],
+      "explanation": "A dolmen is a megalithic tomb: upright stones support one or more capstones."
+    }
+  },
+  {
+    "id": "q-urgeschichte-80",
+    "epochId": "urgeschichte",
+    "difficulty": 3,
+    "answer": 1,
+    "de": {
+      "question": "Welche Getreideart gehörte neben Emmer und Gerste zu den ersten Kulturpflanzen im Fruchtbaren Halbmond?",
+      "choices": [
+        "Mais",
+        "Einkorn",
+        "Reis",
+        "Hirse"
+      ],
+      "explanation": "Einkorn, Emmer und Gerste wurden im Fruchtbaren Halbmond als erste Getreide angebaut."
+    },
+    "en": {
+      "question": "Which cereal was, alongside emmer and barley, among the first crops in the Fertile Crescent?",
+      "choices": [
+        "Corn",
+        "Einkorn",
+        "Rice",
+        "Millet"
+      ],
+      "explanation": "Einkorn, emmer and barley were the first cereals grown in the Fertile Crescent."
+    }
+  }
+]

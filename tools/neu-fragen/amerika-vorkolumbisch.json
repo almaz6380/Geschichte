@@ -1,0 +1,730 @@
+[
+  {
+    "id": "q-amerika-vorkolumbisch-53",
+    "epochId": "amerika-vorkolumbisch",
+    "difficulty": 1,
+    "answer": 1,
+    "de": {
+      "question": "Auf welcher Halbinsel im Süden Mexikos liegen viele Maya-Städte wie Chichén Itzá?",
+      "choices": [
+        "Baja California",
+        "Yucatán",
+        "Florida",
+        "Labrador"
+      ],
+      "explanation": "Chichén Itzá und zahlreiche weitere Maya-Städte liegen auf der Halbinsel Yucatán."
+    },
+    "en": {
+      "question": "On which peninsula in southern Mexico are many Maya cities such as Chichén Itzá located?",
+      "choices": [
+        "Baja California",
+        "Yucatán",
+        "Florida",
+        "Labrador"
+      ],
+      "explanation": "Chichén Itzá and many other Maya cities lie on the Yucatán Peninsula."
+    }
+  },
+  {
+    "id": "q-amerika-vorkolumbisch-54",
+    "epochId": "amerika-vorkolumbisch",
+    "difficulty": 1,
+    "answer": 0,
+    "de": {
+      "question": "In welchem Gebirge erstreckte sich das Reich der Inka?",
+      "choices": [
+        "In den Anden",
+        "In den Rocky Mountains",
+        "In der Sierra Madre",
+        "Im Himalaja"
+      ],
+      "explanation": "Das Inkareich zog sich entlang der Anden von Ecuador bis nach Chile."
+    },
+    "en": {
+      "question": "In which mountain range did the Inca Empire stretch?",
+      "choices": [
+        "The Andes",
+        "The Rocky Mountains",
+        "The Sierra Madre",
+        "The Himalayas"
+      ],
+      "explanation": "The Inca Empire stretched along the Andes from Ecuador to Chile."
+    }
+  },
+  {
+    "id": "q-amerika-vorkolumbisch-55",
+    "epochId": "amerika-vorkolumbisch",
+    "difficulty": 1,
+    "answer": 3,
+    "de": {
+      "question": "Welcher spanische Eroberer unterwarf 1521 das Aztekenreich?",
+      "choices": [
+        "Francisco Pizarro",
+        "Christoph Kolumbus",
+        "Vasco Núñez de Balboa",
+        "Hernán Cortés"
+      ],
+      "explanation": "Hernán Cortés eroberte mit Verbündeten aus Mexiko 1521 Tenochtitlan."
+    },
+    "en": {
+      "question": "Which Spanish conqueror subdued the Aztec Empire in 1521?",
+      "choices": [
+        "Francisco Pizarro",
+        "Christopher Columbus",
+        "Vasco Núñez de Balboa",
+        "Hernán Cortés"
+      ],
+      "explanation": "Hernán Cortés and his Mexican allies captured Tenochtitlan in 1521."
+    }
+  },
+  {
+    "id": "q-amerika-vorkolumbisch-56",
+    "epochId": "amerika-vorkolumbisch",
+    "difficulty": 1,
+    "answer": 2,
+    "de": {
+      "question": "Welche Bauwerke prägten das Zentrum vieler Maya-Städte?",
+      "choices": [
+        "Runde Leuchttürme",
+        "Hohe Burgmauern mit Zinnen",
+        "Stufenpyramiden mit Tempeln",
+        "Kuppelkirchen"
+      ],
+      "explanation": "Auf den hohen Stufenpyramiden der Maya standen Tempel für Götter und verstorbene Könige."
+    },
+    "en": {
+      "question": "Which buildings dominated the center of many Maya cities?",
+      "choices": [
+        "Round lighthouses",
+        "High castle walls with battlements",
+        "Stepped pyramids with temples",
+        "Domed churches"
+      ],
+      "explanation": "Temples for gods and dead kings stood on top of the tall stepped pyramids of the Maya."
+    }
+  },
+  {
+    "id": "q-amerika-vorkolumbisch-57",
+    "epochId": "amerika-vorkolumbisch",
+    "difficulty": 1,
+    "answer": 0,
+    "de": {
+      "question": "Aus welchen Bohnen bereiteten Maya und Azteken ein geschätztes Getränk zu?",
+      "choices": [
+        "Aus Kakaobohnen",
+        "Aus Kaffeebohnen",
+        "Aus Sojabohnen",
+        "Aus Vanilleschoten"
+      ],
+      "explanation": "Maya und Azteken tranken Kakao; die Bohnen dienten bei den Azteken sogar als Zahlungsmittel."
+    },
+    "en": {
+      "question": "From which beans did the Maya and Aztecs prepare a prized drink?",
+      "choices": [
+        "Cacao beans",
+        "Coffee beans",
+        "Soybeans",
+        "Vanilla pods"
+      ],
+      "explanation": "The Maya and Aztecs drank cacao; the Aztecs even used the beans as money."
+    }
+  },
+  {
+    "id": "q-amerika-vorkolumbisch-58",
+    "epochId": "amerika-vorkolumbisch",
+    "difficulty": 1,
+    "answer": 1,
+    "de": {
+      "question": "Welche Knollenpflanze wurde in den Anden gezüchtet und später weltweit zum Grundnahrungsmittel?",
+      "choices": [
+        "Die Zuckerrübe",
+        "Die Kartoffel",
+        "Der Ingwer",
+        "Die Zwiebel"
+      ],
+      "explanation": "Die Kartoffel stammt aus den Anden und kam erst nach 1500 nach Europa."
+    },
+    "en": {
+      "question": "Which tuber was bred in the Andes and later became a staple food worldwide?",
+      "choices": [
+        "The sugar beet",
+        "The potato",
+        "Ginger",
+        "The onion"
+      ],
+      "explanation": "The potato comes from the Andes and reached Europe only after 1500."
+    }
+  },
+  {
+    "id": "q-amerika-vorkolumbisch-59",
+    "epochId": "amerika-vorkolumbisch",
+    "difficulty": 1,
+    "answer": 3,
+    "de": {
+      "question": "Welche heutige Stadt steht an der Stelle der Aztekenhauptstadt Tenochtitlan?",
+      "choices": [
+        "Guadalajara",
+        "Lima",
+        "Havanna",
+        "Mexiko-Stadt"
+      ],
+      "explanation": "Die Spanier errichteten auf den Ruinen Tenochtitlans die heutige Mexiko-Stadt."
+    },
+    "en": {
+      "question": "Which present-day city stands on the site of the Aztec capital Tenochtitlan?",
+      "choices": [
+        "Guadalajara",
+        "Lima",
+        "Havana",
+        "Mexico City"
+      ],
+      "explanation": "The Spaniards built today's Mexico City on the ruins of Tenochtitlan."
+    }
+  },
+  {
+    "id": "q-amerika-vorkolumbisch-60",
+    "epochId": "amerika-vorkolumbisch",
+    "difficulty": 1,
+    "answer": 2,
+    "de": {
+      "question": "Welcher Aztekenherrscher regierte, als die Spanier 1519 nach Tenochtitlan kamen?",
+      "choices": [
+        "Itzcoatl",
+        "Ahuitzotl",
+        "Moctezuma II.",
+        "Nezahualcoyotl"
+      ],
+      "explanation": "Moctezuma II. empfing Cortés 1519 in Tenochtitlan und starb 1520 als Gefangener der Spanier."
+    },
+    "en": {
+      "question": "Which Aztec ruler reigned when the Spaniards arrived in Tenochtitlan in 1519?",
+      "choices": [
+        "Itzcoatl",
+        "Ahuitzotl",
+        "Moctezuma II",
+        "Nezahualcoyotl"
+      ],
+      "explanation": "Moctezuma II received Cortés in Tenochtitlan in 1519 and died in 1520 as a prisoner of the Spaniards."
+    }
+  },
+  {
+    "id": "q-amerika-vorkolumbisch-61",
+    "epochId": "amerika-vorkolumbisch",
+    "difficulty": 1,
+    "answer": 0,
+    "de": {
+      "question": "Was ist das Besondere an vielen Inka-Mauern in Cusco?",
+      "choices": [
+        "Die Steine passen ohne Mörtel genau aufeinander",
+        "Sie bestehen aus gebrannten Lehmziegeln",
+        "Sie sind mit Gold überzogen",
+        "Sie wurden aus Holzstämmen gebaut"
+      ],
+      "explanation": "Die Inka schliffen Steinblöcke so genau zu, dass sie ohne Mörtel fugenlos aneinanderpassen."
+    },
+    "en": {
+      "question": "What is special about many Inca walls in Cusco?",
+      "choices": [
+        "The stones fit together exactly without mortar",
+        "They are made of fired mud bricks",
+        "They are covered in gold",
+        "They were built from logs"
+      ],
+      "explanation": "The Inca shaped stone blocks so precisely that they fit together seamlessly without mortar."
+    }
+  },
+  {
+    "id": "q-amerika-vorkolumbisch-62",
+    "epochId": "amerika-vorkolumbisch",
+    "difficulty": 2,
+    "answer": 2,
+    "de": {
+      "question": "Wie hieß das Straßennetz der Inka, das ihr Reich von Ecuador bis Chile verband?",
+      "choices": [
+        "Chinampa",
+        "Ayllu",
+        "Qhapaq Ñan",
+        "Tlatoani"
+      ],
+      "explanation": "Der Qhapaq Ñan umfasste über 30.000 Kilometer Wege mit Brücken und Raststationen."
+    },
+    "en": {
+      "question": "What was the road network of the Inca called that connected their empire from Ecuador to Chile?",
+      "choices": [
+        "Chinampa",
+        "Ayllu",
+        "Qhapaq Ñan",
+        "Tlatoani"
+      ],
+      "explanation": "The Qhapaq Ñan comprised more than 30,000 kilometers of roads with bridges and way stations."
+    }
+  },
+  {
+    "id": "q-amerika-vorkolumbisch-63",
+    "epochId": "amerika-vorkolumbisch",
+    "difficulty": 2,
+    "answer": 1,
+    "de": {
+      "question": "Wozu diente Machu Picchu den Inka?",
+      "choices": [
+        "Als Hauptstadt des Reiches",
+        "Als königlicher Landsitz",
+        "Als Hafen am Pazifik",
+        "Als Festung gegen die Spanier"
+      ],
+      "explanation": "Machu Picchu entstand um 1450 als Landsitz des Inka-Herrschers hoch über dem Urubamba-Tal."
+    },
+    "en": {
+      "question": "What did Machu Picchu serve as for the Inca?",
+      "choices": [
+        "The capital of the empire",
+        "A royal estate",
+        "A port on the Pacific",
+        "A fortress against the Spaniards"
+      ],
+      "explanation": "Machu Picchu was built around 1450 as an estate of the Inca ruler high above the Urubamba Valley."
+    }
+  },
+  {
+    "id": "q-amerika-vorkolumbisch-64",
+    "epochId": "amerika-vorkolumbisch",
+    "difficulty": 2,
+    "answer": 3,
+    "de": {
+      "question": "Welcher Inka-Herrscher verwandelte ab 1438 das kleine Königreich von Cusco in ein Großreich?",
+      "choices": [
+        "Atahualpa",
+        "Huáscar",
+        "Huayna Capac",
+        "Pachacútec"
+      ],
+      "explanation": "Pachacútec baute das Reich auf und prägte seine Verwaltung, Straßen und Bauten."
+    },
+    "en": {
+      "question": "Which Inca ruler transformed the small kingdom of Cusco into a great empire from 1438 onward?",
+      "choices": [
+        "Atahualpa",
+        "Huáscar",
+        "Huayna Capac",
+        "Pachacuti"
+      ],
+      "explanation": "Pachacuti built up the empire and shaped its administration, roads and buildings."
+    }
+  },
+  {
+    "id": "q-amerika-vorkolumbisch-65",
+    "epochId": "amerika-vorkolumbisch",
+    "difficulty": 2,
+    "answer": 0,
+    "de": {
+      "question": "In welchem Jahr gründeten die Mexica nach der Überlieferung Tenochtitlan?",
+      "choices": [
+        "1325",
+        "1125",
+        "1492",
+        "1521"
+      ],
+      "explanation": "Nach der Überlieferung gründeten die Mexica ihre Stadt 1325 auf einer Insel im Texcoco-See."
+    },
+    "en": {
+      "question": "In which year, according to tradition, did the Mexica found Tenochtitlan?",
+      "choices": [
+        "1325",
+        "1125",
+        "1492",
+        "1521"
+      ],
+      "explanation": "According to tradition, the Mexica founded their city in 1325 on an island in Lake Texcoco."
+    }
+  },
+  {
+    "id": "q-amerika-vorkolumbisch-66",
+    "epochId": "amerika-vorkolumbisch",
+    "difficulty": 2,
+    "answer": 2,
+    "de": {
+      "question": "Wie hieß die Hauptstadt der Tolteken?",
+      "choices": [
+        "Cholula",
+        "Mitla",
+        "Tula",
+        "Uxmal"
+      ],
+      "explanation": "Tula nördlich des Hochtals von Mexiko war ab etwa 900 das Zentrum der Tolteken."
+    },
+    "en": {
+      "question": "What was the capital of the Toltecs?",
+      "choices": [
+        "Cholula",
+        "Mitla",
+        "Tula",
+        "Uxmal"
+      ],
+      "explanation": "From around 900, Tula, north of the Valley of Mexico, was the center of the Toltecs."
+    }
+  },
+  {
+    "id": "q-amerika-vorkolumbisch-67",
+    "epochId": "amerika-vorkolumbisch",
+    "difficulty": 2,
+    "answer": 1,
+    "de": {
+      "question": "Wer errichtete im Chaco Canyon im Südwesten Nordamerikas vielstöckige Großhäuser?",
+      "choices": [
+        "Die Haudenosaunee",
+        "Die Vorfahren der Pueblo-Völker",
+        "Die Taíno",
+        "Die Hopewell-Kultur"
+      ],
+      "explanation": "Die Vorfahren der heutigen Pueblo-Völker bauten im Chaco Canyon Großhäuser und ein weites Wegenetz."
+    },
+    "en": {
+      "question": "Who built multistory great houses in Chaco Canyon in the American Southwest?",
+      "choices": [
+        "The Haudenosaunee",
+        "The Ancestral Puebloans",
+        "The Taíno",
+        "The Hopewell culture"
+      ],
+      "explanation": "The ancestors of today's Pueblo peoples built great houses and a wide road network in Chaco Canyon."
+    }
+  },
+  {
+    "id": "q-amerika-vorkolumbisch-68",
+    "epochId": "amerika-vorkolumbisch",
+    "difficulty": 2,
+    "answer": 3,
+    "de": {
+      "question": "Wofür ist die Moche-Kultur an der Nordküste Perus besonders berühmt?",
+      "choices": [
+        "Für Steinköpfe aus Basalt",
+        "Für Scharrbilder in der Wüste",
+        "Für Knotenschnüre",
+        "Für meisterhafte Keramik und Goldarbeiten"
+      ],
+      "explanation": "Die Moche schufen lebensnahe Gefäße, Goldschmuck und große Pyramiden aus Lehmziegeln."
+    },
+    "en": {
+      "question": "What is the Moche culture on the north coast of Peru especially famous for?",
+      "choices": [
+        "Basalt heads",
+        "Desert geoglyphs",
+        "Knotted cords",
+        "Masterful ceramics and goldwork"
+      ],
+      "explanation": "The Moche created lifelike vessels, gold jewelry and large pyramids of mud brick."
+    }
+  },
+  {
+    "id": "q-amerika-vorkolumbisch-69",
+    "epochId": "amerika-vorkolumbisch",
+    "difficulty": 2,
+    "answer": 0,
+    "de": {
+      "question": "Welche Sprache sprachen die Inka?",
+      "choices": [
+        "Quechua",
+        "Nahuatl",
+        "Maya",
+        "Guaraní"
+      ],
+      "explanation": "Quechua war die Verwaltungssprache des Inkareiches und wird in den Anden bis heute gesprochen."
+    },
+    "en": {
+      "question": "Which language did the Inca speak?",
+      "choices": [
+        "Quechua",
+        "Nahuatl",
+        "Maya",
+        "Guaraní"
+      ],
+      "explanation": "Quechua was the administrative language of the Inca Empire and is still spoken in the Andes today."
+    }
+  },
+  {
+    "id": "q-amerika-vorkolumbisch-70",
+    "epochId": "amerika-vorkolumbisch",
+    "difficulty": 2,
+    "answer": 2,
+    "de": {
+      "question": "Welche Zahl schrieben die Maya bereits mit einem eigenen Zeichen?",
+      "choices": [
+        "Die Eins",
+        "Die Hundert",
+        "Die Null",
+        "Die Million"
+      ],
+      "explanation": "Die Maya verwendeten ein eigenes Zeichen für die Null, eine der frühesten Nullen der Welt."
+    },
+    "en": {
+      "question": "Which number did the Maya already write with its own sign?",
+      "choices": [
+        "One",
+        "One hundred",
+        "Zero",
+        "One million"
+      ],
+      "explanation": "The Maya used a special sign for zero, one of the earliest zeros in the world."
+    }
+  },
+  {
+    "id": "q-amerika-vorkolumbisch-71",
+    "epochId": "amerika-vorkolumbisch",
+    "difficulty": 2,
+    "answer": 1,
+    "de": {
+      "question": "Wie hieß die Gefiederte Schlange, eine wichtige Gottheit, bei den Azteken?",
+      "choices": [
+        "Tlaloc",
+        "Quetzalcoatl",
+        "Inti",
+        "Viracocha"
+      ],
+      "explanation": "Die Azteken nannten die Gefiederte Schlange Quetzalcoatl, die Maya Kukulkan."
+    },
+    "en": {
+      "question": "What did the Aztecs call the Feathered Serpent, an important deity?",
+      "choices": [
+        "Tlaloc",
+        "Quetzalcoatl",
+        "Inti",
+        "Viracocha"
+      ],
+      "explanation": "The Aztecs called the Feathered Serpent Quetzalcoatl; the Maya called it Kukulkan."
+    }
+  },
+  {
+    "id": "q-amerika-vorkolumbisch-72",
+    "epochId": "amerika-vorkolumbisch",
+    "difficulty": 3,
+    "answer": 3,
+    "de": {
+      "question": "Welche Maya-Großmacht, das „Königreich der Schlange“, besiegte Tikal im Jahr 695?",
+      "choices": [
+        "Palenque",
+        "Copán",
+        "Naranjo",
+        "Calakmul"
+      ],
+      "explanation": "Unter König Jasaw Chan K’awiil gelang Tikal 695 ein entscheidender Sieg über Calakmul."
+    },
+    "en": {
+      "question": "Which Maya great power, the “Kingdom of the Snake,” did Tikal defeat in 695?",
+      "choices": [
+        "Palenque",
+        "Copán",
+        "Naranjo",
+        "Calakmul"
+      ],
+      "explanation": "Under King Jasaw Chan K’awiil, Tikal won a decisive victory over Calakmul in 695."
+    }
+  },
+  {
+    "id": "q-amerika-vorkolumbisch-73",
+    "epochId": "amerika-vorkolumbisch",
+    "difficulty": 3,
+    "answer": 1,
+    "de": {
+      "question": "In welchem Flusstal lag das Zentrum der Hopewell-Kultur mit ihren geometrischen Erdwerken?",
+      "choices": [
+        "Im Tal des Rio Grande",
+        "Im Ohio-Tal",
+        "Im Tal des Colorado",
+        "Im Tal des Sankt-Lorenz-Stroms"
+      ],
+      "explanation": "Im Ohio-Tal bauten die Hopewell-Gemeinschaften Erdwerke und tauschten Rohstoffe über weite Strecken."
+    },
+    "en": {
+      "question": "In which river valley was the center of the Hopewell culture with its geometric earthworks?",
+      "choices": [
+        "The Rio Grande Valley",
+        "The Ohio Valley",
+        "The Colorado Valley",
+        "The St. Lawrence Valley"
+      ],
+      "explanation": "In the Ohio Valley, Hopewell communities built earthworks and traded raw materials over long distances."
+    }
+  },
+  {
+    "id": "q-amerika-vorkolumbisch-74",
+    "epochId": "amerika-vorkolumbisch",
+    "difficulty": 3,
+    "answer": 0,
+    "de": {
+      "question": "Wo lebte die Marajoara-Kultur mit ihren Siedlungen auf künstlichen Erdhügeln?",
+      "choices": [
+        "Auf einer Insel an der Amazonasmündung",
+        "Am Ufer des Titicacasees",
+        "Auf der Halbinsel Yucatán",
+        "In der Atacama-Wüste"
+      ],
+      "explanation": "Die Marajoara-Kultur entstand auf der Insel Marajó an der Mündung des Amazonas."
+    },
+    "en": {
+      "question": "Where did the Marajoara culture live with its settlements on artificial mounds?",
+      "choices": [
+        "On an island at the mouth of the Amazon",
+        "On the shore of Lake Titicaca",
+        "On the Yucatán Peninsula",
+        "In the Atacama Desert"
+      ],
+      "explanation": "The Marajoara culture arose on Marajó Island at the mouth of the Amazon."
+    }
+  },
+  {
+    "id": "q-amerika-vorkolumbisch-75",
+    "epochId": "amerika-vorkolumbisch",
+    "difficulty": 3,
+    "answer": 2,
+    "de": {
+      "question": "An welchem Ort in Guatemala fand man Wandmalereien und Glyphen, die Maya-Schrift schon im 3. Jahrhundert v. Chr. belegen?",
+      "choices": [
+        "Tikal",
+        "Copán",
+        "San Bartolo",
+        "Uxmal"
+      ],
+      "explanation": "Die Funde von San Bartolo zeigen, dass die Maya schon im 3. Jahrhundert v. Chr. schrieben."
+    },
+    "en": {
+      "question": "At which site in Guatemala were murals and glyphs found that prove Maya writing as early as the 3rd century BC?",
+      "choices": [
+        "Tikal",
+        "Copán",
+        "San Bartolo",
+        "Uxmal"
+      ],
+      "explanation": "The finds at San Bartolo show that the Maya were already writing in the 3rd century BC."
+    }
+  },
+  {
+    "id": "q-amerika-vorkolumbisch-76",
+    "epochId": "amerika-vorkolumbisch",
+    "difficulty": 3,
+    "answer": 3,
+    "de": {
+      "question": "Unter welchem Aztekenherrscher dehnte sich das Reich am stärksten aus?",
+      "choices": [
+        "Itzcoatl",
+        "Moctezuma I.",
+        "Nezahualcoyotl",
+        "Ahuitzotl"
+      ],
+      "explanation": "Der kriegerische Ahuitzotl, gestorben 1502, eroberte vor allem im Süden große neue Gebiete."
+    },
+    "en": {
+      "question": "Under which Aztec ruler did the empire expand the most?",
+      "choices": [
+        "Itzcoatl",
+        "Moctezuma I",
+        "Nezahualcoyotl",
+        "Ahuitzotl"
+      ],
+      "explanation": "The warlike Ahuitzotl, who died in 1502, conquered large new territories, above all in the south."
+    }
+  },
+  {
+    "id": "q-amerika-vorkolumbisch-77",
+    "epochId": "amerika-vorkolumbisch",
+    "difficulty": 3,
+    "answer": 0,
+    "de": {
+      "question": "Welcher Herrscher der Mexica besiegte die Tepaneken und begründete den aztekischen Dreibund?",
+      "choices": [
+        "Itzcoatl",
+        "Moctezuma II.",
+        "Ahuitzotl",
+        "Cuauhtémoc"
+      ],
+      "explanation": "Itzcoatl schüttelte die Herrschaft der Tepaneken ab und schloss 1428 den Dreibund."
+    },
+    "en": {
+      "question": "Which ruler of the Mexica defeated the Tepanecs and founded the Aztec Triple Alliance?",
+      "choices": [
+        "Itzcoatl",
+        "Moctezuma II",
+        "Ahuitzotl",
+        "Cuauhtémoc"
+      ],
+      "explanation": "Itzcoatl threw off Tepanec rule and formed the Triple Alliance in 1428."
+    }
+  },
+  {
+    "id": "q-amerika-vorkolumbisch-78",
+    "epochId": "amerika-vorkolumbisch",
+    "difficulty": 3,
+    "answer": 1,
+    "de": {
+      "question": "Welcher Gott war der Stammesgott der Mexica, dem einer der beiden Tempel auf dem Templo Mayor geweiht war?",
+      "choices": [
+        "Kukulkan",
+        "Huitzilopochtli",
+        "Inti",
+        "Pachamama"
+      ],
+      "explanation": "Huitzilopochtli war Sonnen- und Kriegsgott der Mexica; der Templo Mayor war ihm und Tlaloc geweiht."
+    },
+    "en": {
+      "question": "Which god was the patron god of the Mexica, to whom one of the two shrines on the Templo Mayor was dedicated?",
+      "choices": [
+        "Kukulkan",
+        "Huitzilopochtli",
+        "Inti",
+        "Pachamama"
+      ],
+      "explanation": "Huitzilopochtli was the Mexica sun and war god; the Templo Mayor was dedicated to him and Tlaloc."
+    }
+  },
+  {
+    "id": "q-amerika-vorkolumbisch-79",
+    "epochId": "amerika-vorkolumbisch",
+    "difficulty": 3,
+    "answer": 2,
+    "de": {
+      "question": "Auf welcher Grundzahl beruhte das Zahlensystem der Maya?",
+      "choices": [
+        "Auf der 10",
+        "Auf der 12",
+        "Auf der 20",
+        "Auf der 60"
+      ],
+      "explanation": "Die Maya rechneten im Zwanzigersystem, wohl nach der Zahl der Finger und Zehen."
+    },
+    "en": {
+      "question": "Which base was the Maya number system built on?",
+      "choices": [
+        "10",
+        "12",
+        "20",
+        "60"
+      ],
+      "explanation": "The Maya counted in base 20, probably after the number of fingers and toes."
+    }
+  },
+  {
+    "id": "q-amerika-vorkolumbisch-80",
+    "epochId": "amerika-vorkolumbisch",
+    "difficulty": 3,
+    "answer": 3,
+    "de": {
+      "question": "Welchen Titel trug der Herrscher des Inkareiches?",
+      "choices": [
+        "Tlatoani",
+        "Kazike",
+        "Pharao",
+        "Sapa Inka"
+      ],
+      "explanation": "Sapa Inka bedeutet „einziger Inka“; der Herrscher galt als Sohn des Sonnengottes."
+    },
+    "en": {
+      "question": "What title did the ruler of the Inca Empire hold?",
+      "choices": [
+        "Tlatoani",
+        "Cacique",
+        "Pharaoh",
+        "Sapa Inca"
+      ],
+      "explanation": "Sapa Inca means “the only Inca”; the ruler was regarded as the son of the sun god."
+    }
+  }
+]

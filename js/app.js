@@ -4,7 +4,7 @@ import { applyTheme, cycleTheme, themeLabel } from './theme.js';
 import { handleBookmarkClick, showToast, esc } from './ui.js';
 import { READY_LANGS, DEFAULT_LANG, t, setLang, getLang, detectLang } from './i18n.js';
 import { getLangPref, setLangPref } from './store.js';
-import { initAds, onRoute as adsOnRoute } from './ads.js';
+import { initAds, onRoute as adsOnRoute, onRoundFinished } from './ads.js';
 import * as home from './views/home.js';
 import * as epochs from './views/epochs.js';
 import * as epoch from './views/epoch.js';
@@ -24,6 +24,10 @@ import * as hotseat from './views/hotseat.js';
 import * as games from './views/games.js';
 import * as daily from './views/daily.js';
 import * as cards from './views/cards.js';
+import * as achievements from './views/achievements.js';
+
+// Neue Erfolge nach jeder beendeten Runde melden.
+onRoundFinished(achievements.checkAchievements);
 import { AUF_WELLAPPS } from './version.js';
 
 
@@ -59,6 +63,8 @@ addRoute('/duell/lokal', hotseat.render);
 addRoute('/spiel/zeitleiste', games.renderSort);
 addRoute('/spiel/jahr', games.renderYear);
 addRoute('/wer-bin-ich', games.renderWho);
+addRoute('/spiel/wahr-falsch', games.renderTrueFalse);
+addRoute('/erfolge', achievements.render);
 addRoute('/taeglich', daily.render);
 addRoute('/karten', cards.render);
 
@@ -66,7 +72,7 @@ const NAV_KEY = {
   '': 'home', epochen: 'epochen', epoche: 'epochen', ereignis: 'epochen', person: 'epochen',
   zeitleiste: 'zeitleiste', quiz: 'quiz', suche: 'suche', lesezeichen: 'lesezeichen',
   themen: 'themen', thema: 'themen', glossar: 'glossar', regionen: 'mehr', region: 'mehr', mehr: 'mehr',
-  duell: 'quiz', spiel: 'quiz', 'wer-bin-ich': 'quiz', taeglich: 'quiz', karten: 'quiz',
+  duell: 'quiz', spiel: 'quiz', erfolge: 'home', 'wer-bin-ich': 'quiz', taeglich: 'quiz', karten: 'quiz',
 };
 // Auf dem Handy liegen Themen/Glossar/Suche/Lesezeichen unter "Mehr".
 const MOBILE_MORE = new Set(['themen', 'glossar', 'suche', 'lesezeichen', 'mehr']);

@@ -1,0 +1,730 @@
+[
+  {
+    "id": "q-wikinger-nordeuropa-53",
+    "epochId": "wikinger-nordeuropa",
+    "difficulty": 1,
+    "answer": 3,
+    "de": {
+      "question": "Welcher nordische Gott war der Gott des Donners?",
+      "choices": [
+        "Odin",
+        "Loki",
+        "Freyr",
+        "Thor"
+      ],
+      "explanation": "Thor schleuderte nach dem Glauben der Nordleute seinen Hammer und ließ es donnern; nach ihm ist der Donnerstag benannt."
+    },
+    "en": {
+      "question": "Which Norse god was the god of thunder?",
+      "choices": [
+        "Odin",
+        "Loki",
+        "Freyr",
+        "Thor"
+      ],
+      "explanation": "The Norse believed Thor's thrown hammer caused thunder; Thursday is named after him."
+    }
+  },
+  {
+    "id": "q-wikinger-nordeuropa-54",
+    "epochId": "wikinger-nordeuropa",
+    "difficulty": 1,
+    "answer": 2,
+    "de": {
+      "question": "Wie heißt in der nordischen Mythologie die Halle Odins, in die gefallene Krieger gelangen?",
+      "choices": [
+        "Asgard",
+        "Midgard",
+        "Walhall",
+        "Hel"
+      ],
+      "explanation": "Nach dem Glauben der Nordleute holten die Walküren gefallene Krieger nach Walhall, in die Halle Odins."
+    },
+    "en": {
+      "question": "In Norse mythology, what is the hall of Odin where fallen warriors go called?",
+      "choices": [
+        "Asgard",
+        "Midgard",
+        "Valhalla",
+        "Hel"
+      ],
+      "explanation": "The Norse believed the Valkyries brought fallen warriors to Valhalla, the hall of Odin."
+    }
+  },
+  {
+    "id": "q-wikinger-nordeuropa-55",
+    "epochId": "wikinger-nordeuropa",
+    "difficulty": 1,
+    "answer": 1,
+    "de": {
+      "question": "Welche moderne Funktechnik ist nach dem dänischen König Harald Blauzahn benannt?",
+      "choices": [
+        "WLAN",
+        "Bluetooth",
+        "GPS",
+        "Radio"
+      ],
+      "explanation": "Die Funktechnik Bluetooth trägt den englischen Beinamen Haralds, weil er dänische Gebiete vereinte – so wie die Technik Geräte verbindet."
+    },
+    "en": {
+      "question": "Which modern wireless technology is named after the Danish king Harald Bluetooth?",
+      "choices": [
+        "Wi-Fi",
+        "Bluetooth",
+        "GPS",
+        "Radio"
+      ],
+      "explanation": "Bluetooth bears Harald's English nickname because he united Danish lands, just as the technology connects devices."
+    }
+  },
+  {
+    "id": "q-wikinger-nordeuropa-56",
+    "epochId": "wikinger-nordeuropa",
+    "difficulty": 1,
+    "answer": 0,
+    "de": {
+      "question": "Woher hatte Erik der Rote seinen Beinamen?",
+      "choices": [
+        "Von seinem roten Haar",
+        "Von einem roten Segel",
+        "Von seinem roten Schild",
+        "Von der roten Erde Grönlands"
+      ],
+      "explanation": "Erik Thorvaldsson wurde nach seinem roten Haar „der Rote“ genannt."
+    },
+    "en": {
+      "question": "Where did Erik the Red get his nickname?",
+      "choices": [
+        "From his red hair",
+        "From a red sail",
+        "From his red shield",
+        "From Greenland's red soil"
+      ],
+      "explanation": "Erik Thorvaldsson was called \"the Red\" because of his red hair."
+    }
+  },
+  {
+    "id": "q-wikinger-nordeuropa-57",
+    "epochId": "wikinger-nordeuropa",
+    "difficulty": 1,
+    "answer": 3,
+    "de": {
+      "question": "Warum soll Erik der Rote der Insel den Namen Grönland, „Grünes Land“, gegeben haben?",
+      "choices": [
+        "Weil sie ganz mit Wald bedeckt war",
+        "Weil das Meer dort grün war",
+        "Zu Ehren seines Vaters",
+        "Um Siedler anzulocken"
+      ],
+      "explanation": "Nach den Sagas wählte Erik den freundlichen Namen, damit möglichst viele Menschen mit ihm dorthin zogen."
+    },
+    "en": {
+      "question": "Why is Erik the Red said to have called the island Greenland?",
+      "choices": [
+        "Because it was covered in forest",
+        "Because the sea there was green",
+        "To honor his father",
+        "To attract settlers"
+      ],
+      "explanation": "According to the sagas, Erik chose an appealing name so that as many people as possible would go there with him."
+    }
+  },
+  {
+    "id": "q-wikinger-nordeuropa-58",
+    "epochId": "wikinger-nordeuropa",
+    "difficulty": 1,
+    "answer": 2,
+    "de": {
+      "question": "Wer war der Vater des Seefahrers Leif Eriksson?",
+      "choices": [
+        "Harald Blauzahn",
+        "Olav Tryggvason",
+        "Erik der Rote",
+        "Ingólfr Arnarson"
+      ],
+      "explanation": "Leif war der Sohn Eriks des Roten und wuchs auf Island und Grönland auf."
+    },
+    "en": {
+      "question": "Who was the father of the seafarer Leif Erikson?",
+      "choices": [
+        "Harald Bluetooth",
+        "Olaf Tryggvason",
+        "Erik the Red",
+        "Ingólfr Arnarson"
+      ],
+      "explanation": "Leif was the son of Erik the Red and grew up in Iceland and Greenland."
+    }
+  },
+  {
+    "id": "q-wikinger-nordeuropa-59",
+    "epochId": "wikinger-nordeuropa",
+    "difficulty": 1,
+    "answer": 1,
+    "de": {
+      "question": "An der Stelle welcher heutigen Stadt ließ sich Islands erster Siedler Ingólfr Arnarson um 874 nieder?",
+      "choices": [
+        "Akureyri",
+        "Reykjavík",
+        "Nuuk",
+        "Tórshavn"
+      ],
+      "explanation": "Nach dem Landnahmebuch siedelte Ingólfr Arnarson um 874 dort, wo heute Islands Hauptstadt Reykjavík liegt."
+    },
+    "en": {
+      "question": "On the site of which present-day city did Iceland's first settler Ingólfr Arnarson settle around 874?",
+      "choices": [
+        "Akureyri",
+        "Reykjavík",
+        "Nuuk",
+        "Tórshavn"
+      ],
+      "explanation": "According to the Book of Settlements, Ingólfr Arnarson settled around 874 where Iceland's capital Reykjavík stands today."
+    }
+  },
+  {
+    "id": "q-wikinger-nordeuropa-60",
+    "epochId": "wikinger-nordeuropa",
+    "difficulty": 1,
+    "answer": 0,
+    "de": {
+      "question": "Aus welcher Region Europas stammten die Wikinger?",
+      "choices": [
+        "Aus Skandinavien",
+        "Aus dem Baltikum",
+        "Aus Schottland",
+        "Aus Friesland"
+      ],
+      "explanation": "Die Wikinger kamen aus den Gebieten der heutigen Länder Dänemark, Norwegen und Schweden."
+    },
+    "en": {
+      "question": "From which region of Europe did the Vikings come?",
+      "choices": [
+        "Scandinavia",
+        "The Baltic states",
+        "Scotland",
+        "Frisia"
+      ],
+      "explanation": "The Vikings came from the lands of present-day Denmark, Norway and Sweden."
+    }
+  },
+  {
+    "id": "q-wikinger-nordeuropa-61",
+    "epochId": "wikinger-nordeuropa",
+    "difficulty": 1,
+    "answer": 3,
+    "de": {
+      "question": "Womit wurden die Langschiffe der Wikinger angetrieben?",
+      "choices": [
+        "Nur mit Dampfkraft",
+        "Nur mit Rudern",
+        "Von Pferden an Land gezogen",
+        "Mit Segel und Rudern"
+      ],
+      "explanation": "Langschiffe hatten ein großes Rahsegel und konnten bei Flaute gerudert werden; so erreichten sie auch Flüsse."
+    },
+    "en": {
+      "question": "How were Viking longships propelled?",
+      "choices": [
+        "By steam power only",
+        "By oars only",
+        "Towed by horses on land",
+        "By sail and oars"
+      ],
+      "explanation": "Longships had a large square sail and could be rowed when the wind dropped, which also let them travel up rivers."
+    }
+  },
+  {
+    "id": "q-wikinger-nordeuropa-62",
+    "epochId": "wikinger-nordeuropa",
+    "difficulty": 2,
+    "answer": 2,
+    "de": {
+      "question": "Wie hieß das bauchige Handelsschiff der Wikinger, mit dem auch Siedler nach Island und Grönland fuhren?",
+      "choices": [
+        "Kogge",
+        "Karavelle",
+        "Knorr",
+        "Galeere"
+      ],
+      "explanation": "Anders als das schlanke Langschiff war die Knorr breit und tief und konnte viel Ladung, Vieh und Menschen tragen."
+    },
+    "en": {
+      "question": "What was the broad Viking trading ship, also used by settlers sailing to Iceland and Greenland, called?",
+      "choices": [
+        "Cog",
+        "Caravel",
+        "Knarr",
+        "Galley"
+      ],
+      "explanation": "Unlike the slender longship, the knarr was broad and deep and could carry much cargo, livestock and people."
+    }
+  },
+  {
+    "id": "q-wikinger-nordeuropa-63",
+    "epochId": "wikinger-nordeuropa",
+    "difficulty": 2,
+    "answer": 1,
+    "de": {
+      "question": "Wie heißt der Weltuntergang in der nordischen Mythologie?",
+      "choices": [
+        "Midgard",
+        "Ragnarök",
+        "Yggdrasil",
+        "Asgard"
+      ],
+      "explanation": "Snorri Sturluson erzählt in der Prosa-Edda von der Erschaffung der Welt bis zum Weltuntergang Ragnarök."
+    },
+    "en": {
+      "question": "What is the end of the world called in Norse mythology?",
+      "choices": [
+        "Midgard",
+        "Ragnarök",
+        "Yggdrasil",
+        "Asgard"
+      ],
+      "explanation": "In the Prose Edda, Snorri Sturluson tells the myths from the creation of the world to its end, Ragnarök."
+    }
+  },
+  {
+    "id": "q-wikinger-nordeuropa-64",
+    "epochId": "wikinger-nordeuropa",
+    "difficulty": 2,
+    "answer": 0,
+    "de": {
+      "question": "Zu wessen Ehren ließ Harald Blauzahn den großen Runenstein von Jelling aufstellen?",
+      "choices": [
+        "Zu Ehren seiner Eltern Gorm und Thyra",
+        "Zu Ehren Odins",
+        "Zu Ehren Kaiser Ottos I.",
+        "Zu Ehren seines Sohnes Sven"
+      ],
+      "explanation": "Harald ließ den Stein in Jelling für seine Eltern Gorm und Thyra errichten und rühmte sich darauf seiner Taten."
+    },
+    "en": {
+      "question": "In whose honor did Harald Bluetooth erect the great runestone of Jelling?",
+      "choices": [
+        "His parents Gorm and Thyra",
+        "Odin",
+        "Emperor Otto I",
+        "His son Sweyn"
+      ],
+      "explanation": "Harald raised the stone at Jelling for his parents Gorm and Thyra and boasted of his own deeds on it."
+    }
+  },
+  {
+    "id": "q-wikinger-nordeuropa-65",
+    "epochId": "wikinger-nordeuropa",
+    "difficulty": 2,
+    "answer": 3,
+    "de": {
+      "question": "Welcher dänische König eroberte 1013 England und war der Vater Knuts des Großen?",
+      "choices": [
+        "Harald Blauzahn",
+        "Gorm der Alte",
+        "Waldemar IV.",
+        "Sven Gabelbart"
+      ],
+      "explanation": "Sven Gabelbart eroberte England 1013, starb aber schon 1014; sein Sohn Knut wurde 1016 König ganz Englands."
+    },
+    "en": {
+      "question": "Which Danish king conquered England in 1013 and was the father of Cnut the Great?",
+      "choices": [
+        "Harald Bluetooth",
+        "Gorm the Old",
+        "Valdemar IV",
+        "Sweyn Forkbeard"
+      ],
+      "explanation": "Sweyn Forkbeard conquered England in 1013 but died in 1014; his son Cnut became king of all England in 1016."
+    }
+  },
+  {
+    "id": "q-wikinger-nordeuropa-66",
+    "epochId": "wikinger-nordeuropa",
+    "difficulty": 2,
+    "answer": 2,
+    "de": {
+      "question": "Welches Erzbistum erhielt der Missionar Ansgar 831?",
+      "choices": [
+        "Lund",
+        "Bremen",
+        "Hamburg",
+        "Köln"
+      ],
+      "explanation": "831 wurde Ansgar Erzbischof des neu gegründeten Hamburg, das Wikinger 845 zerstörten."
+    },
+    "en": {
+      "question": "Which archbishopric did the missionary Ansgar receive in 831?",
+      "choices": [
+        "Lund",
+        "Bremen",
+        "Hamburg",
+        "Cologne"
+      ],
+      "explanation": "In 831 Ansgar became archbishop of newly founded Hamburg, which Vikings destroyed in 845."
+    }
+  },
+  {
+    "id": "q-wikinger-nordeuropa-67",
+    "epochId": "wikinger-nordeuropa",
+    "difficulty": 2,
+    "answer": 1,
+    "de": {
+      "question": "Mit welcher „Ware“ trieben die Wikinger von Dublin aus besonders viel Handel?",
+      "choices": [
+        "Mit Wein",
+        "Mit Sklaven",
+        "Mit Seide",
+        "Mit Gewürzen"
+      ],
+      "explanation": "Die Wikinger in Dublin handelten besonders mit Sklaven, die sie bei Raubzügen in Irland erbeuteten."
+    },
+    "en": {
+      "question": "Which \"goods\" did the Vikings of Dublin trade in especially heavily?",
+      "choices": [
+        "Wine",
+        "Enslaved people",
+        "Silk",
+        "Spices"
+      ],
+      "explanation": "The Dublin Vikings traded especially in enslaved people whom they captured on raids in Ireland."
+    }
+  },
+  {
+    "id": "q-wikinger-nordeuropa-68",
+    "epochId": "wikinger-nordeuropa",
+    "difficulty": 2,
+    "answer": 0,
+    "de": {
+      "question": "Warum musste Erik der Rote Island für drei Jahre verlassen?",
+      "choices": [
+        "Er war wegen Totschlags verbannt worden",
+        "Er war zum Christentum übergetreten",
+        "Eine Hungersnot zwang ihn dazu",
+        "Der König von Norwegen hatte ihn gerufen"
+      ],
+      "explanation": "Erik wurde wegen Totschlags für drei Jahre verbannt und erkundete in dieser Zeit die Westküste Grönlands."
+    },
+    "en": {
+      "question": "Why did Erik the Red have to leave Iceland for three years?",
+      "choices": [
+        "He had been outlawed for killings",
+        "He had converted to Christianity",
+        "A famine forced him to",
+        "The king of Norway had summoned him"
+      ],
+      "explanation": "Erik was outlawed for three years for killings and used the time to explore Greenland's west coast."
+    }
+  },
+  {
+    "id": "q-wikinger-nordeuropa-69",
+    "epochId": "wikinger-nordeuropa",
+    "difficulty": 2,
+    "answer": 3,
+    "de": {
+      "question": "Was war eine Aufgabe des Gesetzessprechers auf dem isländischen Althing?",
+      "choices": [
+        "Er befehligte das Heer",
+        "Er sammelte die Steuern für den König",
+        "Er krönte die Könige",
+        "Er trug das geltende Recht auswendig vor"
+      ],
+      "explanation": "Island hatte lange kein geschriebenes Gesetzbuch; der gewählte Gesetzessprecher trug das Recht auswendig vor."
+    },
+    "en": {
+      "question": "What was one task of the lawspeaker at the Icelandic Althing?",
+      "choices": [
+        "To command the army",
+        "To collect taxes for the king",
+        "To crown the kings",
+        "To recite the law from memory"
+      ],
+      "explanation": "Iceland long had no written law code; the elected lawspeaker recited the law from memory."
+    }
+  },
+  {
+    "id": "q-wikinger-nordeuropa-70",
+    "epochId": "wikinger-nordeuropa",
+    "difficulty": 2,
+    "answer": 2,
+    "de": {
+      "question": "In welchem Jahr griffen Rus erstmals Konstantinopel an?",
+      "choices": [
+        "793",
+        "911",
+        "860",
+        "1066"
+      ],
+      "explanation": "Über die russischen Flüsse gelangten skandinavische Rus bis ans Schwarze Meer und griffen 860 erstmals Konstantinopel an."
+    },
+    "en": {
+      "question": "In what year did the Rus first attack Constantinople?",
+      "choices": [
+        "793",
+        "911",
+        "860",
+        "1066"
+      ],
+      "explanation": "Via the Russian rivers, Scandinavian Rus reached the Black Sea and first attacked Constantinople in 860."
+    }
+  },
+  {
+    "id": "q-wikinger-nordeuropa-71",
+    "epochId": "wikinger-nordeuropa",
+    "difficulty": 2,
+    "answer": 1,
+    "de": {
+      "question": "Wessen Tochter war Margarete I., die Gründerin der Kalmarer Union?",
+      "choices": [
+        "Knuts des Großen",
+        "Waldemars IV. Atterdag",
+        "Haralds Blauzahn",
+        "Erik von Pommerns"
+      ],
+      "explanation": "Margarete war die Tochter des dänischen Königs Waldemar IV. und wurde mit Håkon VI. von Norwegen verheiratet."
+    },
+    "en": {
+      "question": "Whose daughter was Margaret I, founder of the Kalmar Union?",
+      "choices": [
+        "Cnut the Great",
+        "Valdemar IV Atterdag",
+        "Harald Bluetooth",
+        "Eric of Pomerania"
+      ],
+      "explanation": "Margaret was the daughter of the Danish king Valdemar IV and was married to Haakon VI of Norway."
+    }
+  },
+  {
+    "id": "q-wikinger-nordeuropa-72",
+    "epochId": "wikinger-nordeuropa",
+    "difficulty": 3,
+    "answer": 0,
+    "de": {
+      "question": "Welcher Geistliche soll nach dem Chronisten Widukind Harald Blauzahn durch eine Feuerprobe zum Christentum bewegt haben?",
+      "choices": [
+        "Poppo",
+        "Ansgar",
+        "Rimbert",
+        "Willibrord"
+      ],
+      "explanation": "Nach Widukind bestand ein Geistlicher namens Poppo eine Feuerprobe, worauf Harald um 965 Christ wurde."
+    },
+    "en": {
+      "question": "According to the chronicler Widukind, which cleric moved Harald Bluetooth to become Christian by passing an ordeal by fire?",
+      "choices": [
+        "Poppo",
+        "Ansgar",
+        "Rimbert",
+        "Willibrord"
+      ],
+      "explanation": "According to Widukind, a cleric named Poppo passed an ordeal by fire, after which Harald became Christian around 965."
+    }
+  },
+  {
+    "id": "q-wikinger-nordeuropa-73",
+    "epochId": "wikinger-nordeuropa",
+    "difficulty": 3,
+    "answer": 3,
+    "de": {
+      "question": "Welche angeblichen Söhne Ragnar Lodbroks führten nach späterer Überlieferung das Große Heidnische Heer?",
+      "choices": [
+        "Rollo und Guthrum",
+        "Erik und Leif",
+        "Sven und Knut",
+        "Ivar und Halfdan"
+      ],
+      "explanation": "Spätere Überlieferung sieht Ivar und Halfdan an der Spitze des Heeres, das 865 in East Anglia landete."
+    },
+    "en": {
+      "question": "According to later tradition, which supposed sons of Ragnar Lodbrok led the Great Heathen Army?",
+      "choices": [
+        "Rollo and Guthrum",
+        "Erik and Leif",
+        "Sweyn and Cnut",
+        "Ivar and Halfdan"
+      ],
+      "explanation": "Later tradition places Ivar and Halfdan at the head of the army that landed in East Anglia in 865."
+    }
+  },
+  {
+    "id": "q-wikinger-nordeuropa-74",
+    "epochId": "wikinger-nordeuropa",
+    "difficulty": 3,
+    "answer": 2,
+    "de": {
+      "question": "Wohin musste sich König Alfred Anfang 878 vor Guthrums Heer zurückziehen?",
+      "choices": [
+        "Auf die Insel Lindisfarne",
+        "Nach York",
+        "In die Sümpfe von Athelney",
+        "Nach Dublin"
+      ],
+      "explanation": "Von Athelney aus sammelte Alfred ein neues Heer und besiegte die Wikinger im Mai 878 bei Edington."
+    },
+    "en": {
+      "question": "Where did King Alfred have to retreat from Guthrum's army in early 878?",
+      "choices": [
+        "To the island of Lindisfarne",
+        "To York",
+        "To the marshes of Athelney",
+        "To Dublin"
+      ],
+      "explanation": "From Athelney Alfred gathered a new army and defeated the Vikings at Edington in May 878."
+    }
+  },
+  {
+    "id": "q-wikinger-nordeuropa-75",
+    "epochId": "wikinger-nordeuropa",
+    "difficulty": 3,
+    "answer": 1,
+    "de": {
+      "question": "Welchen angelsächsischen König besiegte Knut 1016 bei Assandun?",
+      "choices": [
+        "Alfred den Großen",
+        "Edmund Eisenseite",
+        "Harald Godwinson",
+        "Eduard den Bekenner"
+      ],
+      "explanation": "Knut besiegte Edmund Eisenseite 1016 bei Assandun und wurde nach dessen Tod König ganz Englands."
+    },
+    "en": {
+      "question": "Which Anglo-Saxon king did Cnut defeat at Assandun in 1016?",
+      "choices": [
+        "Alfred the Great",
+        "Edmund Ironside",
+        "Harold Godwinson",
+        "Edward the Confessor"
+      ],
+      "explanation": "Cnut defeated Edmund Ironside at Assandun in 1016 and became king of all England after Edmund's death."
+    }
+  },
+  {
+    "id": "q-wikinger-nordeuropa-76",
+    "epochId": "wikinger-nordeuropa",
+    "difficulty": 3,
+    "answer": 0,
+    "de": {
+      "question": "Welchen Gegner besiegte Margarete I. 1389, um auch Schweden zu gewinnen?",
+      "choices": [
+        "Albrecht von Mecklenburg",
+        "Waldemar IV.",
+        "Erik von Pommern",
+        "Håkon VI."
+      ],
+      "explanation": "Mit dem Sieg über König Albrecht von Mecklenburg 1389 gewann Margarete zu Dänemark und Norwegen auch Schweden."
+    },
+    "en": {
+      "question": "Which opponent did Margaret I defeat in 1389 in order to win Sweden as well?",
+      "choices": [
+        "Albert of Mecklenburg",
+        "Valdemar IV",
+        "Eric of Pomerania",
+        "Haakon VI"
+      ],
+      "explanation": "By defeating King Albert of Mecklenburg in 1389, Margaret added Sweden to Denmark and Norway."
+    }
+  },
+  {
+    "id": "q-wikinger-nordeuropa-77",
+    "epochId": "wikinger-nordeuropa",
+    "difficulty": 3,
+    "answer": 3,
+    "de": {
+      "question": "Wie hieß der Sohn Gudrids, der nach den Sagas als erstes Kind europäischer Eltern in Amerika zur Welt kam?",
+      "choices": [
+        "Leif",
+        "Thorvald",
+        "Ingólfr",
+        "Snorri"
+      ],
+      "explanation": "Gudrid begleitete Thorfinn Karlsefni nach Vinland; dort wurde nach der Überlieferung ihr Sohn Snorri geboren."
+    },
+    "en": {
+      "question": "What was the name of Gudrid's son who, according to the sagas, was the first child of European parents born in America?",
+      "choices": [
+        "Leif",
+        "Thorvald",
+        "Ingólfr",
+        "Snorri"
+      ],
+      "explanation": "Gudrid went with Thorfinn Karlsefni to Vinland, where according to tradition her son Snorri was born."
+    }
+  },
+  {
+    "id": "q-wikinger-nordeuropa-78",
+    "epochId": "wikinger-nordeuropa",
+    "difficulty": 3,
+    "answer": 2,
+    "de": {
+      "question": "Welchen Namen gaben die Sagas dem „Waldland“, das Leif Eriksson vor Vinland erreichte?",
+      "choices": [
+        "Helluland",
+        "Vinland",
+        "Markland",
+        "Svalbard"
+      ],
+      "explanation": "Die Sagas nennen Helluland, das Steinplattenland, Markland, das Waldland, und Vinland; Markland war vermutlich Labrador."
+    },
+    "en": {
+      "question": "What did the sagas call the \"forest land\" that Leif Erikson reached before Vinland?",
+      "choices": [
+        "Helluland",
+        "Vinland",
+        "Markland",
+        "Svalbard"
+      ],
+      "explanation": "The sagas name Helluland (land of flat stones), Markland (forest land) and Vinland; Markland was probably Labrador."
+    }
+  },
+  {
+    "id": "q-wikinger-nordeuropa-79",
+    "epochId": "wikinger-nordeuropa",
+    "difficulty": 3,
+    "answer": 1,
+    "de": {
+      "question": "Wie hieß das Bündnis der Hansestädte, das 1368/69 Dänemark angriff?",
+      "choices": [
+        "Rheinischer Städtebund",
+        "Kölner Konföderation",
+        "Kalmarer Union",
+        "Schwäbischer Bund"
+      ],
+      "explanation": "Die in der Kölner Konföderation verbündeten Städte eroberten Kopenhagen und erzwangen 1370 den Frieden von Stralsund."
+    },
+    "en": {
+      "question": "What was the alliance of Hanseatic towns that attacked Denmark in 1368–69 called?",
+      "choices": [
+        "The Rhenish League",
+        "The Confederation of Cologne",
+        "The Kalmar Union",
+        "The Swabian League"
+      ],
+      "explanation": "The towns allied in the Confederation of Cologne captured Copenhagen and forced the Peace of Stralsund in 1370."
+    }
+  },
+  {
+    "id": "q-wikinger-nordeuropa-80",
+    "epochId": "wikinger-nordeuropa",
+    "difficulty": 3,
+    "answer": 0,
+    "de": {
+      "question": "Welcher König von East Anglia wurde 869 von Wikingern getötet und danach als Heiliger verehrt?",
+      "choices": [
+        "Edmund",
+        "Alfred",
+        "Æthelred",
+        "Guthrum"
+      ],
+      "explanation": "Das Große Heidnische Heer tötete 869 König Edmund von East Anglia, der danach als Heiliger verehrt wurde."
+    },
+    "en": {
+      "question": "Which king of East Anglia was killed by Vikings in 869 and afterward venerated as a saint?",
+      "choices": [
+        "Edmund",
+        "Alfred",
+        "Æthelred",
+        "Guthrum"
+      ],
+      "explanation": "The Great Heathen Army killed King Edmund of East Anglia in 869; he was afterward venerated as a saint."
+    }
+  }
+]
