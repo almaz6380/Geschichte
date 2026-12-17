@@ -48,9 +48,10 @@ try {
 
   console.log('Startseite');
   await page.goto(BASE + '#/', { waitUntil: 'networkidle' });
-  await page.waitForSelector('.epoch-tile');
-  check((await count(page, '.epoch-tile')) >= 25, 'Startseite zeigt ≥ 25 Epochen-Kacheln');
-  check((await count(page, '.region-tile')) === 7, 'Startseite zeigt 7 Regionen');
+  await page.waitForSelector('.epoch-card');
+  check((await count(page, '.epoch-card')) === 25, 'Startseite zeigt 25 Epochen-Karten (Zeitreise)');
+  check(!!(await page.$('.home-hero .btn-primary')), 'Startseite hat den Knopf „Zeitreise starten“');
+  check(!!(await page.$('.rank-card')), 'Startseite zeigt den Rang');
   await page.screenshot({ path: path.join(OUT, 'home-mobile.png') });
 
   console.log('Epochen');
@@ -90,6 +91,18 @@ try {
   check((await count(page, '.person-card')) >= 1, 'Ereignis zeigt beteiligte Personen');
   await page.click('.person-card'); await page.waitForSelector('.person-head h1');
   check((await page.textContent('.person-head h1')).length > 3, 'Personenseite rendert');
+
+  console.log('Rang & Erfolge');
+  await page.goto(BASE + '#/erfolge'); await page.waitForSelector('.ach');
+  check((await count(page, '.ach')) === 14, 'Erfolge-Seite zeigt 14 Erfolge');
+  check((await count(page, '.rank-list li')) === 7, 'Erfolge-Seite zeigt 7 Ränge');
+
+  console.log('Wahr oder falsch');
+  await page.goto(BASE + '#/spiel/wahr-falsch'); await page.waitForSelector('#game-start');
+  await page.click('#game-start'); await page.waitForSelector('.tf-claim');
+  const vorher = await page.textContent('.tf-claim');
+  await page.click('#tf-yes'); await page.waitForTimeout(1500);
+  check(!!(await page.$('.tf-claim')) && (await page.textContent('.tf-claim')) !== vorher, 'Wahr oder falsch zeigt nach der Antwort eine neue Aussage');
 
   console.log('Zeitleiste');
   await page.goto(BASE + '#/zeitleiste'); await page.waitForSelector('.tl-event');
@@ -292,12 +305,12 @@ try {
   }
   await desk.setViewportSize({ width: 1280, height: 800 });
   await desk.screenshot({ path: path.join(OUT, 'epoch-desktop.png') });
-  await desk.goto(BASE + '#/'); await desk.waitForSelector('.epoch-tile');
+  await desk.goto(BASE + '#/'); await desk.waitForSelector('.epoch-card');
   await desk.screenshot({ path: path.join(OUT, 'home-desktop.png') });
 
   console.log('Kein horizontales Scrollen (360px)');
   const narrow = await browser.newPage({ viewport: { width: 360, height: 740 }, locale: LOCALE });
-  for (const route of ['#/', '#/epoche/rom', '#/zeitleiste', '#/quiz', '#/suche?q=rom', '#/glossar', '#/regionen', '#/mehr', '#/themen', '#/duell', '#/duell/lokal', '#/taeglich', '#/karten', '#/spiel/zeitleiste', '#/spiel/jahr', '#/wer-bin-ich']) {
+  for (const route of ['#/', '#/epoche/rom', '#/zeitleiste', '#/quiz', '#/suche?q=rom', '#/glossar', '#/regionen', '#/mehr', '#/themen', '#/duell', '#/duell/lokal', '#/taeglich', '#/karten', '#/spiel/zeitleiste', '#/spiel/jahr', '#/wer-bin-ich', '#/spiel/wahr-falsch', '#/erfolge']) {
     await narrow.goto(BASE + route); await narrow.waitForTimeout(400);
     const over = await narrow.evaluate(() => document.documentElement.scrollWidth > document.documentElement.clientWidth + 1);
     check(!over, `kein horizontaler Overflow auf ${route}`);

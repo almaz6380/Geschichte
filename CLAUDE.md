@@ -80,6 +80,30 @@ Bei neuer Version: Versionshinweise in `docs/store-texte.md` und `store/whatsnew
 
 ## Release-Stand
 
+- **1.6.0 (vorbereitet 16./17.12.2026, Zweig `claude/zealous-planck-ix3dj2`, noch NICHT veröffentlicht):** Josefs Wahl:
+  neues Aussehen mit Bildern, Fortschritt zum Sammeln, Spiel „Wahr oder falsch“, mehr Quizfragen, App teilen = 24 h ohne Werbung.
+  - **Startseite** (`js/views/home.js`): großes Bild (`.home-hero`, Klasse `.hero` ist der Epochen-Kopf!) mit „Zeitreise starten“,
+    Rangkarte, Tägliche Challenge, Zufallsereignis, Epochen als waagrechte Bildkarten (`epochCard` in `js/ui.js`).
+    Themen/Regionen nur noch unter „Mehr“.
+  - **Bilder:** Gemini-Aufträge in `tools/vorlagen/epochen/PROMPTS.md` (00 = Startbild, 01–25 = Epochen). Rohbilder dort als
+    `NN.jpg` ablegen, dann `python3 -I tools/epochen-bilder.py` (3:2, 1200×800 WebP nach `images/`, trägt die vorhandenen
+    in `js/images.js` und in `sw.js` zwischen `BILDER-START/END` ein) und `VERSION` in `sw.js` erhöhen.
+    Ohne Bild zeigt die App die Epochenfarbe. `images/` geht in Web- und App-Paket (`build-web.mjs`, `build-www.mjs`).
+  - **Fortschritt** (`js/progress.js`, DOM-frei; Ansicht `js/views/achievements.js`, Route `#/erfolge`): Sterne je Epoche aus dem
+    besten Quiz (50/80/100 %), 7 Ränge nach Gesamtsternen (max. 75), 14 Erfolge, alles aus vorhandenen Spielständen abgeleitet.
+    Gemeldet wird nach jeder Runde über `onRoundFinished` (ads.js) → `checkAchievements`; beim allerersten Mal still (`ach.seen`).
+  - **Wahr oder falsch** (`tfStatement` in `js/games.js`, Ansicht in `js/views/games.js`, Route `#/spiel/wahr-falsch`, Bestwert `tf`):
+    Aussagen werden aus den Daten gebaut (Jahr, Reihenfolge, Person↔Epoche). Falsche Epoche nur, wenn sie zeitlich mind. 50 Jahre
+    neben dem Leben liegt (Epochen überlappen sich).
+  - **Quiz:** 700 neue Fragen (`tools/neu-fragen/`, Prüfen `pruefen.mjs`, Einbauen `einbauen.mjs`), jetzt 2.000 = 80 je Epoche,
+    in allen 15 Sprachen (Blöcke `translate/src/quiz.600–617.json`). ⚠ Kalter Krieg hatte schon die Nummern 53/54 → neue ab 55.
+  - **App teilen** (Ansicht „Mehr“, nur in den Store-Apps): einmal am Ortstag 24 h ohne Werbung (`adFreeUntil`, `shareDay` in
+    `store.js`); in der Zeit kein Banner, kein Vollbild, 50:50-Joker ohne Video. Link `get.html` (iPhone → App Store, Android → Play,
+    sonst WELLapps).
+  - **Mehr von WellApps:** + Batak, Chess University, Worm Attack, LoonPop, Calcumeter, Tagebuch (ohne iOS-ID, auf Apple ausgeblendet).
+  - Versionshinweise `store/whatsnew-1.6.0.json`, Store-Beschreibungen nennen 2.000 Fragen und die neuen Funktionen.
+  - Geprüft: `npm test` (59), `npm run validate`, Smoke-Test DE + EN. Am Gerät ungetestet. Fehlt noch: Josefs 26 Bilder.
+
 - **1.5.3 neu eingereicht (01.12.2026, nur iOS):** Apple hat Build 31 am 01.12. abgelehnt. (1) 5.1.1(iv): Der DSGVO-Dialog
   (UMP) bat nach abgelehnter Tracking-Abfrage noch einmal um Einwilligung. Jetzt wartet `js/ads.js` auf iOS zuerst auf die
   ATT-Antwort und zeigt den UMP-Dialog nur nach „Erlauben“ (`consentFormAllowed`, Test in `test/ads.test.mjs`).
